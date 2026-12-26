@@ -57,7 +57,6 @@ The repository root is found from the installed package (or set `LANGGAP_ROOT`).
 # 1. data, per-language tokenizers, configs and the task list
 langgap data build_cluster_experiments
 langgap tokenizers train_controlled_tokenizers --help
-langgap tokenizers validate_controlled_tokenizer_setup
 
 # 2. training (one run; the cluster runs the full grid through the worker)
 langgap train --data data/processed/massive8/bn-BD.jsonl --config configs/cluster/fp32/A.json --dry-run
