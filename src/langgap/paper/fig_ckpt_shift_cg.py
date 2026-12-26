@@ -2,7 +2,7 @@
 (a) Mean English-minus-target Macro-F1 gap from random weights (B+) and from the checkpoint (A+), four models,
     seed-aware 95% intervals (table3_cg_final.json).
 (b) Per-language checkpoint shift (A+ gap - B+ gap), seed-aware 95% intervals; filled markers survive Holm's
-    correction over the 28 language-level tests with seed-aware p-values (decomposition_cg.json review_checks).
+    correction over the 28 language-level tests with seed-aware p-values (decomposition_cg.json holm_checks).
 Output: paper/submission_v2/figures/fig_ckpt_shift_cg.pdf"""
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ ROOT = REPO_ROOT
 S = ROOT / "results/cluster/stats"
 T3 = json.loads((S / "table3_cg_final.json").read_text(encoding="utf-8"))["gaps"]
 C = json.loads((S / "contrasts_cg.json").read_text(encoding="utf-8"))
-SURV = set(json.loads((S / "decomposition_cg.json").read_text(encoding="utf-8"))["review_checks"]["seed_aware_holm"]["survivors"])
+SURV = set(json.loads((S / "decomposition_cg.json").read_text(encoding="utf-8"))["holm_checks"]["seed_aware_holm"]["survivors"])
 MOD = [("gemma", "Gemma-3-270M", "#257de0", "o"), ("qwen", "Qwen3-0.6B", "#f47230", "s"),
        ("xlmr", "XLM-R", "#00b894", "^"), ("muril", "MuRIL", "#f2a600", "D")]
 

@@ -13,7 +13,7 @@
    change can be compared across independent control samples. Configs of the original control are reused
    (sizes are identical).
 
-Run on the cluster from ~/acling:  langgap cluster build_review_tasks
+Run on the cluster from ~/acling:  langgap cluster build_factorial_tasks
 """
 from __future__ import annotations
 
@@ -108,7 +108,7 @@ def main() -> None:
     for name in ("tasks.tsv", "tasks_later.tsv"):
         path = b.ROOT / "cluster" / name
         if path.exists():
-            path.with_suffix(".tsv.pre_review.bak").write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
+            path.with_suffix(".tsv.pre_factorial.bak").write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
             insert_after_grid(path, new)
 
 

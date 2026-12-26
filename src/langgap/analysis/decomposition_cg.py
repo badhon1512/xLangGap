@@ -81,6 +81,6 @@ for i, k in enumerate(sorted(pv, key=pv.get)):
     else:
         break
 chk["seed_aware_holm"] = {"tests": len(pv), "survivors": surv, "p": {k: round(v, 4) for k, v in sorted(pv.items(), key=lambda x: x[1])}}
-out["review_checks"] = chk
+out["holm_checks"] = chk
 (R / "decomposition_cg.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
 print(chk["seed_aware_holm"]["survivors"], chk["dec_random_mean_by_lang_BBplusCCplus"])

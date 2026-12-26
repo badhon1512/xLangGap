@@ -1,7 +1,7 @@
 """Robustness checks: (1) main decoder gaps and contrasts without the tuning seed (seeds 43, 44 only);
 (2) Kendall's W of the language order with and without the barely-trained B and C conditions;
 (3) training time of all runs, from the train_end events of every training_metrics.jsonl.
-Output: results/cluster/stats/review9_checks.json
+Output: results/cluster/stats/seed_exclusion_checks.json
 """
 from __future__ import annotations
 
@@ -86,7 +86,7 @@ def main() -> None:
     res["compute"] = compute()
     print(res["compute"], flush=True)
     res["seeds_43_44"] = seeds_wo_tuning()
-    (bg.ROOT / "results/cluster/stats/review9_checks.json").write_text(json.dumps(res, indent=1))
+    (bg.ROOT / "results/cluster/stats/seed_exclusion_checks.json").write_text(json.dumps(res, indent=1))
 
 
 if __name__ == "__main__":

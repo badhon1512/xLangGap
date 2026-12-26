@@ -8,7 +8,7 @@
    Also the per-language correlation of the seven mean gaps between A+ and B+.
 3. Test-side strict (judge-approved) removal for all seven languages under A+ and B+ (item-only intervals,
    as in the original analysis): gap on approved items, and excess of strict over random removal.
-Output: results/cluster/stats/review_reanalysis.json
+Output: results/cluster/stats/original_grid_reanalysis.json
 """
 from __future__ import annotations
 
@@ -118,7 +118,7 @@ def main() -> None:
             out["approved"][f"{fam}|{cond}|mean7"] = {"gap_approved": bg._stat(np.mean(ap_pt), np.mean(ap_bs, axis=0)),
                                                       "excess": bg._stat(np.mean(ex_pt), np.mean(ex_bs, axis=0))}
             print(fam, cond, out["approved"][f"{fam}|{cond}|mean7"], flush=True)
-    path = bg.ROOT / "results/cluster/stats/review_reanalysis.json"
+    path = bg.ROOT / "results/cluster/stats/original_grid_reanalysis.json"
     path.write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("wrote", path)
 
