@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "locale": "hi-IN",
+  "algorithm": "sentencepiece_unigram",
+  "requested_vocabulary_size": 4000,
+  "character_coverage": 1.0,
+  "byte_fallback": true,
+  "normalization": "nfkc",
+  "lowercasing": false,
+  "training_split": "train",
+  "training_examples": 11514,
+  "training_rows_sha256": "de0e6215c53c7efdf2122bd9f6456ae9ad0526e7f0d644ea5d5ae50a1bccf6d1",
+  "training_characters_nfkc": 413266,
+  "training_utf8_bytes_nfkc": 1071098,
+  "trainer_threads": 1,
+  "shuffle_input_sentence": false,
+  "special_tokens": {
+    "pad_token": "<pad>",
+    "pad_token_id": 0,
+    "unk_token": "<unk>",
+    "unk_token_id": 1,
+    "bos_token": "<s>",
+    "bos_token_id": 2,
+    "eos_token": "</s>",
+    "eos_token_id": 3
+  },
+  "actual_vocabulary_size": 4000,
+  "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/hi-IN/sentencepiece_source/controlled.model",
+  "sentencepiece_model_sha256": "5fa201bd566f92a2b044eac86f0d3535c91eb91894b9f2c872e96ba6e77070b2",
+  "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+  "split_statistics": {
+    "train": {
+      "examples": 11514,
+      "mean_tokens": 10.25473336807365,
+      "median_tokens": 9.0,
+      "p95_tokens": 18,
+      "maximum_tokens": 42,
+      "unknown_tokens": 0,
+      "examples_over_max_length": 0,
+      "truncation_rate": 0.0
+    },
+    "dev": {
+      "examples": 2033,
+      "mean_tokens": 10.483521888834234,
+      "median_tokens": 10,
+      "p95_tokens": 19,
+      "maximum_tokens": 43,
+      "unknown_tokens": 0,
+      "examples_over_max_length": 0,
+      "truncation_rate": 0.0
+    },
+    "test": {
+      "examples": 2974,
+      "mean_tokens": 10.605245460659045,
+      "median_tokens": 10.0,
+      "p95_tokens": 20,
+      "maximum_tokens": 115,
+      "unknown_tokens": 0,
+      "examples_over_max_length": 0,
+      "truncation_rate": 0.0
+    }
+  }
+}

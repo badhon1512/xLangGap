@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "locales": [
+    "bn-BD",
+    "en-US",
+    "hi-IN",
+    "ur-PK",
+    "kn-IN",
+    "ml-IN",
+    "te-IN",
+    "ta-IN"
+  ],
+  "aligned_id_intent_split_inventory": true,
+  "tokenizers": {
+    "bn-BD": {
+      "schema_version": 1,
+      "locale": "bn-BD",
+      "algorithm": "sentencepiece_unigram",
+      "requested_vocabulary_size": 4000,
+      "character_coverage": 1.0,
+      "byte_fallback": true,
+      "normalization": "nfkc",
+      "lowercasing": false,
+      "training_split": "train",
+      "training_examples": 11514,
+      "training_rows_sha256": "1e454b918e60ff90642dc91048f65ae6e40af77ae49b9ba57f3d367e05e31172",
+      "training_characters_nfkc": 400699,
+      "training_utf8_bytes_nfkc": 1074399,
+      "trainer_threads": 1,
+      "shuffle_input_sentence": false,
+      "special_tokens": {
+        "pad_token": "<pad>",
+        "pad_token_id": 0,
+        "unk_token": "<unk>",
+        "unk_token_id": 1,
+        "bos_token": "<s>",
+        "bos_token_id": 2,
+        "eos_token": "</s>",
+        "eos_token_id": 3
+      },
+      "actual_vocabulary_size": 4000,
+      "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/bn-BD/sentencepiece_source/controlled.model",
+      "sentencepiece_model_sha256": "b7f3a15106a417d792bdbcd27abe87ab04d7736c40b4130a5382abd1ef0a8b68",
+      "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+      "split_statistics": {
+        "train": {
+          "examples": 11514,
+          "mean_tokens": 8.954316484280007,
+          "median_tokens": 8.0,
+          "p95_tokens": 16,
+          "maximum_tokens": 47,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "dev": {
+          "examples": 2033,
+          "mean_tokens": 9.246925725528776,
+          "median_tokens": 8,
+          "p95_tokens": 17,
+          "maximum_tokens": 35,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "test": {
+          "examples": 2974,
+          "mean_tokens": 9.289845326160053,
+          "median_tokens": 8.0,
+          "p95_tokens": 17,
+          "maximum_tokens": 113,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "en-US": {
+      "schema_version": 1,
+      "locale": "en-US",
+      "algorithm": "sentencepiece_unigram",
+      "requested_vocabulary_size": 4000,
+      "character_coverage": 1.0,
+      "byte_fallback": true,
+      "normalization": "nfkc",
+      "lowercasing": false,
+      "training_split": "train",
+      "training_examples": 11514,
+      "training_rows_sha256": "98b3d16f5fafed2e4a3c205203932278e6ca90771d560ba68fd1fd8887eb4fd2",
+      "training_characters_nfkc": 403436,
+      "training_utf8_bytes_nfkc": 403436,
+      "trainer_threads": 1,
+      "shuffle_input_sentence": false,
+      "special_tokens": {
+        "pad_token": "<pad>",
+        "pad_token_id": 0,
+        "unk_token": "<unk>",
+        "unk_token_id": 1,
+        "bos_token": "<s>",
+        "bos_token_id": 2,
+        "eos_token": "</s>",
+        "eos_token_id": 3
+      },
+      "actual_vocabulary_size": 4000,
+      "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/en-US/sentencepiece_source/controlled.model",
+      "sentencepiece_model_sha256": "80ca69b8cb26da14a7e2b3d1f916f85f799a6df17687eb3e4175c559029de8e7",
+      "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+      "split_statistics": {
+        "train": {
+          "examples": 11514,
+          "mean_tokens": 9.544641306235887,
+          "median_tokens": 9.0,
+          "p95_tokens": 17,
+          "maximum_tokens": 42,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "dev": {
+          "examples": 2033,
+          "mean_tokens": 9.761928184948353,
+          "median_tokens": 9,
+          "p95_tokens": 17,
+          "maximum_tokens": 36,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "test": {
+          "examples": 2974,
+          "mean_tokens": 9.744451916610625,
+          "median_tokens": 9.0,
+          "p95_tokens": 17,
+          "maximum_tokens": 97,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "hi-IN": {
+      "schema_version": 1,
+      "locale": "hi-IN",
+      "algorithm": "sentencepiece_unigram",
+      "requested_vocabulary_size": 4000,
+      "character_coverage": 1.0,
+      "byte_fallback": true,
+      "normalization": "nfkc",
+      "lowercasing": false,
+      "training_split": "train",
+      "training_examples": 11514,
+      "training_rows_sha256": "de0e6215c53c7efdf2122bd9f6456ae9ad0526e7f0d644ea5d5ae50a1bccf6d1",
+      "training_characters_nfkc": 413266,
+      "training_utf8_bytes_nfkc": 1071098,
+      "trainer_threads": 1,
+      "shuffle_input_sentence": false,
+      "special_tokens": {
+        "pad_token": "<pad>",
+        "pad_token_id": 0,
+        "unk_token": "<unk>",
+        "unk_token_id": 1,
+        "bos_token": "<s>",
+        "bos_token_id": 2,
+        "eos_token": "</s>",
+        "eos_token_id": 3
+      },
+      "actual_vocabulary_size": 4000,
+      "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/hi-IN/sentencepiece_source/controlled.model",
+      "sentencepiece_model_sha256": "5fa201bd566f92a2b044eac86f0d3535c91eb91894b9f2c872e96ba6e77070b2",
+      "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+      "split_statistics": {
+        "train": {
+          "examples": 11514,
+          "mean_tokens": 10.25473336807365,
+          "median_tokens": 9.0,
+          "p95_tokens": 18,
+          "maximum_tokens": 42,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "dev": {
+          "examples": 2033,
+          "mean_tokens": 10.483521888834234,
+          "median_tokens": 10,
+          "p95_tokens": 19,
+          "maximum_tokens": 43,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "test": {
+          "examples": 2974,
+          "mean_tokens": 10.605245460659045,
+          "median_tokens": 10.0,
+          "p95_tokens": 20,
+          "maximum_tokens": 115,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "ur-PK": {
+      "schema_version": 1,
+      "locale": "ur-PK",
+      "algorithm": "sentencepiece_unigram",
+      "requested_vocabulary_size": 4000,
+      "character_coverage": 1.0,
+      "byte_fallback": true,
+      "normalization": "nfkc",
+      "lowercasing": false,
+      "training_split": "train",
+      "training_examples": 11514,
+      "training_rows_sha256": "368df69acab8ad431286391dbaa364180be04bac3d99c8c76484ab4668576434",
+      "training_characters_nfkc": 407008,
+      "training_utf8_bytes_nfkc": 729676,
+      "trainer_threads": 1,
+      "shuffle_input_sentence": false,
+      "special_tokens": {
+        "pad_token": "<pad>",
+        "pad_token_id": 0,
+        "unk_token": "<unk>",
+        "unk_token_id": 1,
+        "bos_token": "<s>",
+        "bos_token_id": 2,
+        "eos_token": "</s>",
+        "eos_token_id": 3
+      },
+      "actual_vocabulary_size": 4000,
+      "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/ur-PK/sentencepiece_source/controlled.model",
+      "sentencepiece_model_sha256": "a877b0bfd067578ceba10b642b97f53c9453239ea69f0ac66ec7b82889f37061",
+      "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+      "split_statistics": {
+        "train": {
+          "examples": 11514,
+          "mean_tokens": 10.417839152336287,
+          "median_tokens": 10.0,
+          "p95_tokens": 18,
+          "maximum_tokens": 45,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "dev": {
+          "examples": 2033,
+          "mean_tokens": 10.489424495818987,
+          "median_tokens": 10,
+          "p95_tokens": 19,
+          "maximum_tokens": 48,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "test": {
+          "examples": 2974,
+          "mean_tokens": 10.584734364492267,
+          "median_tokens": 10.0,
+          "p95_tokens": 19,
+          "maximum_tokens": 44,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "kn-IN": {
+      "schema_version": 1,
+      "locale": "kn-IN",
+      "algorithm": "sentencepiece_unigram",
+      "requested_vocabulary_size": 4000,
+      "character_coverage": 1.0,
+      "byte_fallback": true,
+      "normalization": "nfkc",
+      "lowercasing": false,
+      "training_split": "train",
+      "training_examples": 11514,
+      "training_rows_sha256": "4cb9611cc568fc4c40acfbb0453ba6fa91a8735948baeed3e44e64bf722f01a6",
+      "training_characters_nfkc": 445612,
+      "training_utf8_bytes_nfkc": 1228449,
+      "trainer_threads": 1,
+      "shuffle_input_sentence": false,
+      "special_tokens": {
+        "pad_token": "<pad>",
+        "pad_token_id": 0,
+        "unk_token": "<unk>",
+        "unk_token_id": 1,
+        "bos_token": "<s>",
+        "bos_token_id": 2,
+        "eos_token": "</s>",
+        "eos_token_id": 3
+      },
+      "actual_vocabulary_size": 4000,
+      "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/kn-IN/sentencepiece_source/controlled.model",
+      "sentencepiece_model_sha256": "60522f381e7e41e56d85981e8799d2b81906ed72c30be189eb2bf1aeeb838ce9",
+      "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+      "split_statistics": {
+        "train": {
+          "examples": 11514,
+          "mean_tokens": 8.891523362862602,
+          "median_tokens": 8.0,
+          "p95_tokens": 16,
+          "maximum_tokens": 46,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "dev": {
+          "examples": 2033,
+          "mean_tokens": 9.36350221347762,
+          "median_tokens": 8,
+          "p95_tokens": 18,
+          "maximum_tokens": 49,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "test": {
+          "examples": 2974,
+          "mean_tokens": 9.395427034297242,
+          "median_tokens": 8.0,
+          "p95_tokens": 17,
+          "maximum_tokens": 112,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "ml-IN": {
+      "schema_version": 1,
+      "locale": "ml-IN",
+      "algorithm": "sentencepiece_unigram",
+      "requested_vocabulary_size": 4000,
+      "character_coverage": 1.0,
+      "byte_fallback": true,
+      "normalization": "nfkc",
+      "lowercasing": false,
+      "training_split": "train",
+      "training_examples": 11514,
+      "training_rows_sha256": "66d225c2ce98075ef6f1f63d4c65c5b10da63a274e76332722faed182eee4656",
+      "training_characters_nfkc": 499764,
+      "training_utf8_bytes_nfkc": 1397114,
+      "trainer_threads": 1,
+      "shuffle_input_sentence": false,
+      "special_tokens": {
+        "pad_token": "<pad>",
+        "pad_token_id": 0,
+        "unk_token": "<unk>",
+        "unk_token_id": 1,
+        "bos_token": "<s>",
+        "bos_token_id": 2,
+        "eos_token": "</s>",
+        "eos_token_id": 3
+      },
+      "actual_vocabulary_size": 4000,
+      "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/ml-IN/sentencepiece_source/controlled.model",
+      "sentencepiece_model_sha256": "751aca105e610620f743a18c175e63339e22bb0059e5c79f646caaa7eaf13fbc",
+      "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+      "split_statistics": {
+        "train": {
+          "examples": 11514,
+          "mean_tokens": 9.396734410283134,
+          "median_tokens": 8.0,
+          "p95_tokens": 18,
+          "maximum_tokens": 58,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "dev": {
+          "examples": 2033,
+          "mean_tokens": 9.866699458927693,
+          "median_tokens": 9,
+          "p95_tokens": 19,
+          "maximum_tokens": 53,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "test": {
+          "examples": 2974,
+          "mean_tokens": 9.845662407531943,
+          "median_tokens": 9.0,
+          "p95_tokens": 19,
+          "maximum_tokens": 57,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "te-IN": {
+      "schema_version": 1,
+      "locale": "te-IN",
+      "algorithm": "sentencepiece_unigram",
+      "requested_vocabulary_size": 4000,
+      "character_coverage": 1.0,
+      "byte_fallback": true,
+      "normalization": "nfkc",
+      "lowercasing": false,
+      "training_split": "train",
+      "training_examples": 11514,
+      "training_rows_sha256": "c895bad659f4db01295a4604ef7c465d3135cb02a44f773f2630c21d45ffb623",
+      "training_characters_nfkc": 443461,
+      "training_utf8_bytes_nfkc": 1213947,
+      "trainer_threads": 1,
+      "shuffle_input_sentence": false,
+      "special_tokens": {
+        "pad_token": "<pad>",
+        "pad_token_id": 0,
+        "unk_token": "<unk>",
+        "unk_token_id": 1,
+        "bos_token": "<s>",
+        "bos_token_id": 2,
+        "eos_token": "</s>",
+        "eos_token_id": 3
+      },
+      "actual_vocabulary_size": 4000,
+      "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/te-IN/sentencepiece_source/controlled.model",
+      "sentencepiece_model_sha256": "ae01ee1be694815d156ee89590310a788bba8138a241aa97a1c4735c5a7a1596",
+      "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+      "split_statistics": {
+        "train": {
+          "examples": 11514,
+          "mean_tokens": 9.431995831162064,
+          "median_tokens": 8.0,
+          "p95_tokens": 17,
+          "maximum_tokens": 51,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "dev": {
+          "examples": 2033,
+          "mean_tokens": 9.904082636497787,
+          "median_tokens": 9,
+          "p95_tokens": 19,
+          "maximum_tokens": 40,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "test": {
+          "examples": 2974,
+          "mean_tokens": 9.93813046402152,
+          "median_tokens": 9.0,
+          "p95_tokens": 18,
+          "maximum_tokens": 129,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "ta-IN": {
+      "schema_version": 1,
+      "locale": "ta-IN",
+      "algorithm": "sentencepiece_unigram",
+      "requested_vocabulary_size": 4000,
+      "character_coverage": 1.0,
+      "byte_fallback": true,
+      "normalization": "nfkc",
+      "lowercasing": false,
+      "training_split": "train",
+      "training_examples": 11514,
+      "training_rows_sha256": "fdb6da4e2e7deb6ca4de7fddc4609d6b2ca6bd77dc2901b8bf01b19958b6feab",
+      "training_characters_nfkc": 490978,
+      "training_utf8_bytes_nfkc": 1371940,
+      "trainer_threads": 1,
+      "shuffle_input_sentence": false,
+      "special_tokens": {
+        "pad_token": "<pad>",
+        "pad_token_id": 0,
+        "unk_token": "<unk>",
+        "unk_token_id": 1,
+        "bos_token": "<s>",
+        "bos_token_id": 2,
+        "eos_token": "</s>",
+        "eos_token_id": 3
+      },
+      "actual_vocabulary_size": 4000,
+      "sentencepiece_model": "/mnt/d/Papers/AcLing Paper/artifacts/controlled_tokenizers/ta-IN/sentencepiece_source/controlled.model",
+      "sentencepiece_model_sha256": "79a8dabb73c7285f7cf2045c703c70b3fe579d4a5c922b92f97de611afe3065c",
+      "tokenizer_config_sha256": "4f77261afa2f33aa964cf0859e95f066caff751c2fb1cc8bc596a1fb3c0fbee4",
+      "split_statistics": {
+        "train": {
+          "examples": 11514,
+          "mean_tokens": 8.810404724682995,
+          "median_tokens": 8.0,
+          "p95_tokens": 16,
+          "maximum_tokens": 47,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "dev": {
+          "examples": 2033,
+          "mean_tokens": 9.289719626168225,
+          "median_tokens": 8,
+          "p95_tokens": 17,
+          "maximum_tokens": 37,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        },
+        "test": {
+          "examples": 2974,
+          "mean_tokens": 9.262273032952253,
+          "median_tokens": 8.0,
+          "p95_tokens": 17,
+          "maximum_tokens": 116,
+          "unknown_tokens": 0,
+          "examples_over_max_length": 0,
+          "truncation_rate": 0.0
+        }
+      }
+    }
+  }
+}
