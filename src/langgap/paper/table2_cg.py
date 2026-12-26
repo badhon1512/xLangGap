@@ -20,6 +20,10 @@ SA, EN, LOCS, R = t3.SA, t3.EN, t3.LOCS, t3.R
 NAMES = {"gemma": "Gemma", "qwen": "Qwen3", "xlmr": "XLM-R", "muril": "MuRIL"}
 
 
+# 30-epoch B+ cells scored in this pass; the other models' cells are added by table2_ep30_merge. The seed-aware
+# bootstrap shares one random stream, so this order fixes the published intervals.
+EP30_FIRST_PASS = ("gemma",)
+
 def main() -> None:
     bg.SEED_BOOT = True
     rng = np.random.default_rng(bg.SEED + 1202)
@@ -45,7 +49,8 @@ def main() -> None:
     for fam in t3.FAMS:
         out[f"{fam}|B_plus"] = summary(encode({l: t3.model_dir(t3.main_dir(fam, "B_plus"), l, fam) for l in LOCS}))
         out[f"{fam}|B_plus_shared"] = summary(encode(t3.shared_dirs(fam, "B_plus")))
-        out[f"{fam}|B_plus_ep30"] = summary(encode({l: R / "fp32/ep30/B_plus_cg" / l / fam for l in LOCS}))
+        out[f"{fam}|B_plus_ep30"] = (summary(encode({l: R / "fp32/ep30/B_plus_cg" / l / fam for l in LOCS}))
+                                     if fam in EP30_FIRST_PASS else None)
         out[f"{fam}|A_plus"] = summary(encode({l: t3.model_dir(t3.main_dir(fam, "A_plus"), l, fam) for l in LOCS}))
         print(fam, {k: (v["gap"]["point"] if v else None) for k, v in out.items() if k.startswith(fam)}, flush=True)
     for feat in ("word", "char"):
