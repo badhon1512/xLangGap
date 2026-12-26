@@ -30,6 +30,9 @@ def main() -> None:
     assert t.count(bt) == 1
     t = t.replace(bt, "\\emph{Target vs.\\ BT English}: gap on the target-language text minus gap on its back-translation "
                   "into English (Appendix~\\ref{app:bt}).")
+    note = "$^\\dagger$MuRIL does not train under A."
+    assert t.count(note) == 1
+    t = t.replace(note, note + " Rows use separate bootstrap draws; bold intervals are unadjusted.")
     DST.write_text(t, encoding="utf-8")
     print(row)
     print("wrote", DST)
