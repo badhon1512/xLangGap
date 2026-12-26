@@ -1,4 +1,4 @@
-# Allowlist: only the code, configs and setup files of the MASSIVE experiments are tracked.
+# Allowlist: code, configs, setup files and the results the paper reports are tracked.
 /*
 !/.gitignore
 !/README.md
@@ -10,6 +10,20 @@
 !/data/
 /data/*
 !/data/README.md
+!/results/
+/results/*
+!/results/cluster/
+/results/cluster/*
+!/results/cluster/stats/
+!/results/cluster/tfidf/
+!/analysis/
+/analysis/*
+!/analysis/southasian/
+!/analysis/southasian_fp32/
+!/artifacts/
+/artifacts/*
+!/artifacts/controlled_tokenizers/
+!/artifacts/vocab_sweep_fertility.json
 
 # never tracked, even inside allowed folders
 .env
@@ -53,5 +67,5 @@ AGENTS*
 *NOTES*
 
 # kept locally only (already excluded by the allowlist; listed for clarity):
-# _isolated/ (legacy code and other projects), slurm/, results/, analysis/, artifacts/, cluster/, paper/, release/,
+# _isolated/ (legacy code and other projects), slurm/, run directories under results/, cluster/, paper/, release/,
 # local notes

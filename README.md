@@ -78,7 +78,9 @@ under `paper/submission_v2/`. On a Slurm cluster, start several `langgap cluster
 
 ## Results layout
 
-Runs, predictions and statistics are not tracked; the paper's numbers are read from:
+Tracked: the statistics and analysis outputs the paper reports (`results/cluster/stats/`, `analysis/southasian*/`),
+the TF-IDF predictions (`results/cluster/tfidf/`) and the per-language tokenizers (`artifacts/`). Run directories
+(checkpoints, per-seed predictions) are not tracked. Locations:
 
 ```
 results/cluster/fp32/<cond>/<locale>/{gemma,qwen}/         decoder runs (FP32 master weights); scopes delex/, lc25/,
