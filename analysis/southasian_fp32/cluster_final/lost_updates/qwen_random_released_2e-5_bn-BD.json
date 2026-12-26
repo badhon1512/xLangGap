@@ -1,0 +1,28 @@
+{
+ "qwen|random_released|2e-05|bn-BD": {
+  "warmup|embedding": {
+   "lost_pct": 96.936,
+   "lost_magnitude_pct": 92.884,
+   "active_elements": 13260526
+  },
+  "warmup|other": {
+   "lost_pct": 97.183,
+   "lost_magnitude_pct": 94.354,
+   "active_elements": 79295200176
+  },
+  "after_warmup|embedding": {
+   "lost_pct": 94.351,
+   "lost_magnitude_pct": 89.178,
+   "active_elements": 8874462
+  },
+  "after_warmup|other": {
+   "lost_pct": 94.894,
+   "lost_magnitude_pct": 91.834,
+   "active_elements": 52863466846
+  },
+  "loss_first10": 4.275,
+  "loss_last10": 3.4203,
+  "seconds": 99.6,
+  "steps": 300
+ }
+}

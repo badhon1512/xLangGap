@@ -1,0 +1,28 @@
+{
+ "gemma|checkpoint|0.0003|ml-IN": {
+  "warmup|embedding": {
+   "lost_pct": 66.656,
+   "lost_magnitude_pct": 33.502,
+   "active_elements": 19792415
+  },
+  "warmup|other": {
+   "lost_pct": 74.269,
+   "lost_magnitude_pct": 52.363,
+   "active_elements": 18058221410
+  },
+  "after_warmup|embedding": {
+   "lost_pct": 55.418,
+   "lost_magnitude_pct": 21.339,
+   "active_elements": 12868401
+  },
+  "after_warmup|other": {
+   "lost_pct": 65.736,
+   "lost_magnitude_pct": 43.001,
+   "active_elements": 12038814447
+  },
+  "loss_first10": 26.75,
+  "loss_last10": 2.0359,
+  "seconds": 68.1,
+  "steps": 300
+ }
+}

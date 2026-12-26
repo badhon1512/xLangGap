@@ -1,0 +1,28 @@
+{
+ "gemma|random_perlang|2e-05|hi-IN": {
+  "warmup|embedding": {
+   "lost_pct": 94.375,
+   "lost_magnitude_pct": 86.398,
+   "active_elements": 11646703
+  },
+  "warmup|other": {
+   "lost_pct": 97.109,
+   "lost_magnitude_pct": 94.125,
+   "active_elements": 18065594547
+  },
+  "after_warmup|embedding": {
+   "lost_pct": 89.407,
+   "lost_magnitude_pct": 79.463,
+   "active_elements": 7568881
+  },
+  "after_warmup|other": {
+   "lost_pct": 94.809,
+   "lost_magnitude_pct": 91.609,
+   "active_elements": 12043729679
+  },
+  "loss_first10": 4.0766,
+  "loss_last10": 3.4141,
+  "seconds": 56.8,
+  "steps": 300
+ }
+}

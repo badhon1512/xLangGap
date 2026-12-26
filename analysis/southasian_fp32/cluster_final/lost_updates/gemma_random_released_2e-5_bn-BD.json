@@ -1,0 +1,28 @@
+{
+ "gemma|random_released|2e-05|bn-BD": {
+  "warmup|embedding": {
+   "lost_pct": 94.47,
+   "lost_magnitude_pct": 86.527,
+   "active_elements": 13702305
+  },
+  "warmup|other": {
+   "lost_pct": 97.108,
+   "lost_magnitude_pct": 94.14,
+   "active_elements": 18065594583
+  },
+  "after_warmup|embedding": {
+   "lost_pct": 89.417,
+   "lost_magnitude_pct": 79.508,
+   "active_elements": 8984494
+  },
+  "after_warmup|other": {
+   "lost_pct": 94.871,
+   "lost_magnitude_pct": 91.678,
+   "active_elements": 12043729687
+  },
+  "loss_first10": 4.2125,
+  "loss_last10": 3.6203,
+  "seconds": 70.2,
+  "steps": 300
+ }
+}

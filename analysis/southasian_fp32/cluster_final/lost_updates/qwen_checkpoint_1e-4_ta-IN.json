@@ -1,0 +1,28 @@
+{
+ "qwen|checkpoint|0.0001|ta-IN": {
+  "warmup|embedding": {
+   "lost_pct": 90.411,
+   "lost_magnitude_pct": 78.897,
+   "active_elements": 10686678
+  },
+  "warmup|other": {
+   "lost_pct": 88.314,
+   "lost_magnitude_pct": 75.388,
+   "active_elements": 79294850481
+  },
+  "after_warmup|embedding": {
+   "lost_pct": 84.648,
+   "lost_magnitude_pct": 71.901,
+   "active_elements": 7101629
+  },
+  "after_warmup|other": {
+   "lost_pct": 82.43,
+   "lost_magnitude_pct": 68.961,
+   "active_elements": 52863146130
+  },
+  "loss_first10": 6.4313,
+  "loss_last10": 2.0352,
+  "seconds": 96.1,
+  "steps": 300
+ }
+}
