@@ -1,0 +1,447 @@
+{
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "delex": {
+  "gemma|A_plus": {
+   "original": {
+    "point": 5.79,
+    "lo": 4.77,
+    "hi": 6.74,
+    "p_le_0": 0.0
+   },
+   "delex": {
+    "point": 5.61,
+    "lo": 4.64,
+    "hi": 6.54,
+    "p_le_0": 0.0
+   },
+   "original_minus_delex": {
+    "point": 0.18,
+    "lo": -0.88,
+    "hi": 1.16,
+    "p_le_0": 0.3934
+   }
+  },
+  "gemma|B_plus": {
+   "original": {
+    "point": 4.18,
+    "lo": 2.87,
+    "hi": 5.67,
+    "p_le_0": 0.0
+   },
+   "delex": {
+    "point": 2.94,
+    "lo": 1.19,
+    "hi": 4.52,
+    "p_le_0": 0.0006
+   },
+   "original_minus_delex": {
+    "point": 1.24,
+    "lo": -0.0,
+    "hi": 2.72,
+    "p_le_0": 0.0256
+   }
+  },
+  "qwen|A_plus": {
+   "original": {
+    "point": 6.22,
+    "lo": 5.16,
+    "hi": 7.35,
+    "p_le_0": 0.0
+   },
+   "delex": {
+    "point": 5.28,
+    "lo": 4.26,
+    "hi": 6.46,
+    "p_le_0": 0.0
+   },
+   "original_minus_delex": {
+    "point": 0.94,
+    "lo": -0.2,
+    "hi": 2.01,
+    "p_le_0": 0.054
+   }
+  },
+  "qwen|B_plus": {
+   "original": {
+    "point": 6.18,
+    "lo": 4.55,
+    "hi": 7.73,
+    "p_le_0": 0.0
+   },
+   "delex": {
+    "point": 4.6,
+    "lo": 3.0,
+    "hi": 6.23,
+    "p_le_0": 0.0
+   },
+   "original_minus_delex": {
+    "point": 1.58,
+    "lo": 0.16,
+    "hi": 2.97,
+    "p_le_0": 0.015
+   }
+  }
+ },
+ "lc": {
+  "gemma|25": {
+   "A_plus": {
+    "point": 9.18,
+    "lo": 8.09,
+    "hi": 10.29,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 4.74,
+    "lo": 3.39,
+    "hi": 6.16,
+    "p_le_0": 0.0
+   },
+   "A_plus_minus_B_plus": {
+    "point": 4.44,
+    "lo": 2.84,
+    "hi": 6.03,
+    "p_le_0": 0.0
+   }
+  },
+  "gemma|50": {
+   "A_plus": {
+    "point": 7.48,
+    "lo": 6.25,
+    "hi": 8.61,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 5.43,
+    "lo": 3.84,
+    "hi": 6.83,
+    "p_le_0": 0.0
+   },
+   "A_plus_minus_B_plus": {
+    "point": 2.05,
+    "lo": 0.6,
+    "hi": 3.57,
+    "p_le_0": 0.0026
+   }
+  },
+  "gemma|100": {
+   "A_plus": {
+    "point": 5.79,
+    "lo": 4.77,
+    "hi": 6.74,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 4.18,
+    "lo": 2.87,
+    "hi": 5.67,
+    "p_le_0": 0.0
+   },
+   "A_plus_minus_B_plus": {
+    "point": 1.61,
+    "lo": 0.12,
+    "hi": 2.94,
+    "p_le_0": 0.016
+   }
+  },
+  "qwen|25": {
+   "A_plus": {
+    "point": 11.1,
+    "lo": 9.88,
+    "hi": 12.29,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 12.54,
+    "lo": 11.09,
+    "hi": 14.09,
+    "p_le_0": 0.0
+   },
+   "A_plus_minus_B_plus": {
+    "point": -1.44,
+    "lo": -3.38,
+    "hi": 0.26,
+    "p_le_0": 0.9502
+   }
+  },
+  "qwen|50": {
+   "A_plus": {
+    "point": 8.16,
+    "lo": 6.91,
+    "hi": 9.4,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 8.58,
+    "lo": 7.14,
+    "hi": 10.02,
+    "p_le_0": 0.0
+   },
+   "A_plus_minus_B_plus": {
+    "point": -0.42,
+    "lo": -1.77,
+    "hi": 0.95,
+    "p_le_0": 0.7142
+   }
+  },
+  "qwen|100": {
+   "A_plus": {
+    "point": 6.22,
+    "lo": 5.16,
+    "hi": 7.35,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 6.18,
+    "lo": 4.55,
+    "hi": 7.73,
+    "p_le_0": 0.0
+   },
+   "A_plus_minus_B_plus": {
+    "point": 0.04,
+    "lo": -1.41,
+    "hi": 1.65,
+    "p_le_0": 0.4516
+   }
+  }
+ },
+ "cg": {
+  "gemma": {
+   "A_plus_cg": {
+    "point": 5.79,
+    "lo": 4.77,
+    "hi": 6.74,
+    "p_le_0": 0.0
+   },
+   "B_plus_cg": {
+    "point": 4.18,
+    "lo": 2.87,
+    "hi": 5.67,
+    "p_le_0": 0.0
+   },
+   "A_plus_minus_B_plus": {
+    "point": 1.61,
+    "lo": 0.12,
+    "hi": 2.94,
+    "p_le_0": 0.016
+   }
+  },
+  "qwen": {
+   "A_plus_cg": {
+    "point": 6.22,
+    "lo": 5.16,
+    "hi": 7.35,
+    "p_le_0": 0.0
+   },
+   "B_plus_cg": {
+    "point": 5.63,
+    "lo": 3.91,
+    "hi": 7.39,
+    "p_le_0": 0.0
+   },
+   "A_plus_minus_B_plus": {
+    "point": 0.59,
+    "lo": -1.13,
+    "hi": 2.34,
+    "p_le_0": 0.2608
+   }
+  }
+ },
+ "ref": {
+  "gemma|A_plus_cg": {
+   "south_asian_mean": {
+    "point": 5.79,
+    "lo": 4.77,
+    "hi": 6.74,
+    "p_le_0": 0.0
+   },
+   "de-DE": {
+    "point": 6.43,
+    "lo": 4.9,
+    "hi": 8.08,
+    "p_le_0": 0.0
+   },
+   "de-DE_minus_sa": {
+    "point": 0.64,
+    "lo": -0.62,
+    "hi": 1.99,
+    "p_le_0": 0.1528
+   },
+   "ru-RU": {
+    "point": 2.91,
+    "lo": 1.62,
+    "hi": 4.27,
+    "p_le_0": 0.0
+   },
+   "ru-RU_minus_sa": {
+    "point": -2.88,
+    "lo": -4.12,
+    "hi": -1.57,
+    "p_le_0": 1.0
+   }
+  },
+  "gemma|B_plus_cg": {
+   "south_asian_mean": {
+    "point": 4.18,
+    "lo": 2.87,
+    "hi": 5.67,
+    "p_le_0": 0.0
+   },
+   "de-DE": {
+    "point": 4.36,
+    "lo": 2.74,
+    "hi": 6.08,
+    "p_le_0": 0.0
+   },
+   "de-DE_minus_sa": {
+    "point": 0.18,
+    "lo": -1.29,
+    "hi": 1.56,
+    "p_le_0": 0.4218
+   },
+   "ru-RU": {
+    "point": 1.96,
+    "lo": 0.32,
+    "hi": 3.77,
+    "p_le_0": 0.0106
+   },
+   "ru-RU_minus_sa": {
+    "point": -2.22,
+    "lo": -3.71,
+    "hi": -0.69,
+    "p_le_0": 0.998
+   }
+  },
+  "gemma|C_plus_ne": {
+   "south_asian_mean": {
+    "point": 5.46,
+    "lo": 3.97,
+    "hi": 6.71,
+    "p_le_0": 0.0
+   },
+   "de-DE": {
+    "point": 4.38,
+    "lo": 2.75,
+    "hi": 5.9,
+    "p_le_0": 0.0
+   },
+   "de-DE_minus_sa": {
+    "point": -1.08,
+    "lo": -2.46,
+    "hi": 0.34,
+    "p_le_0": 0.9304
+   },
+   "ru-RU": {
+    "point": 2.96,
+    "lo": 0.91,
+    "hi": 4.78,
+    "p_le_0": 0.0018
+   },
+   "ru-RU_minus_sa": {
+    "point": -2.49,
+    "lo": -3.98,
+    "hi": -1.13,
+    "p_le_0": 0.9992
+   }
+  },
+  "qwen|A_plus_cg": {
+   "south_asian_mean": {
+    "point": 6.22,
+    "lo": 5.16,
+    "hi": 7.35,
+    "p_le_0": 0.0
+   },
+   "de-DE": {
+    "point": 4.73,
+    "lo": 3.42,
+    "hi": 6.16,
+    "p_le_0": 0.0
+   },
+   "de-DE_minus_sa": {
+    "point": -1.49,
+    "lo": -2.73,
+    "hi": -0.23,
+    "p_le_0": 0.989
+   },
+   "ru-RU": {
+    "point": 1.93,
+    "lo": 0.44,
+    "hi": 3.3,
+    "p_le_0": 0.0044
+   },
+   "ru-RU_minus_sa": {
+    "point": -4.29,
+    "lo": -5.67,
+    "hi": -3.05,
+    "p_le_0": 1.0
+   }
+  },
+  "qwen|B_plus_cg": {
+   "south_asian_mean": {
+    "point": 5.63,
+    "lo": 3.91,
+    "hi": 7.39,
+    "p_le_0": 0.0
+   },
+   "de-DE": {
+    "point": 2.97,
+    "lo": 1.12,
+    "hi": 4.84,
+    "p_le_0": 0.001
+   },
+   "de-DE_minus_sa": {
+    "point": -2.66,
+    "lo": -4.05,
+    "hi": -1.33,
+    "p_le_0": 1.0
+   },
+   "ru-RU": {
+    "point": 0.13,
+    "lo": -1.88,
+    "hi": 2.07,
+    "p_le_0": 0.4368
+   },
+   "ru-RU_minus_sa": {
+    "point": -5.5,
+    "lo": -7.03,
+    "hi": -4.08,
+    "p_le_0": 1.0
+   }
+  },
+  "qwen|C_plus_ne": {
+   "south_asian_mean": {
+    "point": 5.21,
+    "lo": 3.71,
+    "hi": 6.56,
+    "p_le_0": 0.0
+   },
+   "de-DE": {
+    "point": 4.38,
+    "lo": 2.37,
+    "hi": 6.28,
+    "p_le_0": 0.0
+   },
+   "de-DE_minus_sa": {
+    "point": -0.83,
+    "lo": -2.39,
+    "hi": 0.78,
+    "p_le_0": 0.8474
+   },
+   "ru-RU": {
+    "point": 2.76,
+    "lo": 0.81,
+    "hi": 4.5,
+    "p_le_0": 0.003
+   },
+   "ru-RU_minus_sa": {
+    "point": -2.44,
+    "lo": -3.88,
+    "hi": -1.11,
+    "p_le_0": 1.0
+   }
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "hi-IN": {
+  "items": 2974,
+  "strict": {
+   "unanimous_pct": 54.5,
+   "fleiss_kappa": 0.091,
+   "fail_by_one_judge_only_pct": 34.6
+  },
+  "intent": {
+   "unanimous_pct": 79.7,
+   "fleiss_kappa": 0.01,
+   "fail_by_one_judge_only_pct": 18.5
+  }
+ },
+ "bn-BD": {
+  "items": 2974,
+  "strict": {
+   "unanimous_pct": 71.8,
+   "fleiss_kappa": 0.166,
+   "fail_by_one_judge_only_pct": 22.6
+  },
+  "intent": {
+   "unanimous_pct": 92.2,
+   "fleiss_kappa": 0.168,
+   "fail_by_one_judge_only_pct": 6.9
+  }
+ },
+ "ur-PK": {
+  "items": 2974,
+  "strict": {
+   "unanimous_pct": 95.1,
+   "fleiss_kappa": 0.041,
+   "fail_by_one_judge_only_pct": 4.7
+  },
+  "intent": {
+   "unanimous_pct": 99.2,
+   "fleiss_kappa": 0.071,
+   "fail_by_one_judge_only_pct": 0.8
+  }
+ },
+ "ta-IN": {
+  "items": 2974,
+  "strict": {
+   "unanimous_pct": 52.3,
+   "fleiss_kappa": 0.04,
+   "fail_by_one_judge_only_pct": 36.7
+  },
+  "intent": {
+   "unanimous_pct": 65.2,
+   "fleiss_kappa": 0.033,
+   "fail_by_one_judge_only_pct": 29.7
+  }
+ },
+ "te-IN": {
+  "items": 2974,
+  "strict": {
+   "unanimous_pct": 58.9,
+   "fleiss_kappa": 0.085,
+   "fail_by_one_judge_only_pct": 30.8
+  },
+  "intent": {
+   "unanimous_pct": 91.5,
+   "fleiss_kappa": 0.033,
+   "fail_by_one_judge_only_pct": 8.2
+  }
+ },
+ "kn-IN": {
+  "items": 2974,
+  "strict": {
+   "unanimous_pct": 92.6,
+   "fleiss_kappa": 0.01,
+   "fail_by_one_judge_only_pct": 7.2
+  },
+  "intent": {
+   "unanimous_pct": 95.2,
+   "fleiss_kappa": 0.005,
+   "fail_by_one_judge_only_pct": 4.7
+  }
+ },
+ "ml-IN": {
+  "items": 2972,
+  "strict": {
+   "unanimous_pct": 80.5,
+   "fleiss_kappa": 0.103,
+   "fail_by_one_judge_only_pct": 16.3
+  },
+  "intent": {
+   "unanimous_pct": 96.0,
+   "fleiss_kappa": 0.011,
+   "fail_by_one_judge_only_pct": 3.9
+  }
+ },
+ "de-DE": {
+  "items": 2967,
+  "strict": {
+   "unanimous_pct": 76.3,
+   "fleiss_kappa": 0.216,
+   "fail_by_one_judge_only_pct": 17.5
+  },
+  "intent": {
+   "unanimous_pct": 90.2,
+   "fleiss_kappa": 0.164,
+   "fail_by_one_judge_only_pct": 7.8
+  }
+ },
+ "ru-RU": {
+  "items": 2974,
+  "strict": {
+   "unanimous_pct": 83.9,
+   "fleiss_kappa": 0.155,
+   "fail_by_one_judge_only_pct": 13.4
+  },
+  "intent": {
+   "unanimous_pct": 92.6,
+   "fleiss_kappa": 0.102,
+   "fail_by_one_judge_only_pct": 6.7
+  }
+ }
+}

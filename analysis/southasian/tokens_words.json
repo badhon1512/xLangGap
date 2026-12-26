@@ -1,0 +1,214 @@
+{
+  "word_stats": {
+    "en-US": {
+      "test_oov_token_rate": 3.51,
+      "train_type_token_ratio": 0.0665,
+      "train_types": 5302,
+      "words_per_test_utterance": 6.82
+    },
+    "hi-IN": {
+      "test_oov_token_rate": 3.88,
+      "train_type_token_ratio": 0.0733,
+      "train_types": 6406,
+      "words_per_test_utterance": 7.53
+    },
+    "bn-BD": {
+      "test_oov_token_rate": 5.83,
+      "train_type_token_ratio": 0.1054,
+      "train_types": 7424,
+      "words_per_test_utterance": 6.04
+    },
+    "ur-PK": {
+      "test_oov_token_rate": 3.27,
+      "train_type_token_ratio": 0.0623,
+      "train_types": 5744,
+      "words_per_test_utterance": 7.87
+    },
+    "ta-IN": {
+      "test_oov_token_rate": 10.37,
+      "train_type_token_ratio": 0.1689,
+      "train_types": 10275,
+      "words_per_test_utterance": 5.22
+    },
+    "te-IN": {
+      "test_oov_token_rate": 9.03,
+      "train_type_token_ratio": 0.153,
+      "train_types": 10195,
+      "words_per_test_utterance": 5.77
+    },
+    "kn-IN": {
+      "test_oov_token_rate": 10.13,
+      "train_type_token_ratio": 0.1609,
+      "train_types": 9954,
+      "words_per_test_utterance": 5.32
+    },
+    "ml-IN": {
+      "test_oov_token_rate": 11.71,
+      "train_type_token_ratio": 0.1844,
+      "train_types": 11157,
+      "words_per_test_utterance": 5.18
+    }
+  },
+  "fertility": {
+    "gemma|en-US": {
+      "tokens_per_word": 1.075,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "gemma|hi-IN": {
+      "tokens_per_word": 1.192,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "gemma|bn-BD": {
+      "tokens_per_word": 1.443,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "gemma|ur-PK": {
+      "tokens_per_word": 1.398,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "gemma|ta-IN": {
+      "tokens_per_word": 2.091,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "gemma|te-IN": {
+      "tokens_per_word": 2.424,
+      "words_with_subchar_or_unk_pct": 0.01
+    },
+    "gemma|kn-IN": {
+      "tokens_per_word": 2.682,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "gemma|ml-IN": {
+      "tokens_per_word": 2.716,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "qwen|en-US": {
+      "tokens_per_word": 1.08,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "qwen|hi-IN": {
+      "tokens_per_word": 4.292,
+      "words_with_subchar_or_unk_pct": 15.71
+    },
+    "qwen|bn-BD": {
+      "tokens_per_word": 5.958,
+      "words_with_subchar_or_unk_pct": 30.34
+    },
+    "qwen|ur-PK": {
+      "tokens_per_word": 3.013,
+      "words_with_subchar_or_unk_pct": 0.01
+    },
+    "qwen|ta-IN": {
+      "tokens_per_word": 8.97,
+      "words_with_subchar_or_unk_pct": 70.44
+    },
+    "qwen|te-IN": {
+      "tokens_per_word": 9.946,
+      "words_with_subchar_or_unk_pct": 97.54
+    },
+    "qwen|kn-IN": {
+      "tokens_per_word": 10.077,
+      "words_with_subchar_or_unk_pct": 97.66
+    },
+    "qwen|ml-IN": {
+      "tokens_per_word": 11.139,
+      "words_with_subchar_or_unk_pct": 95.29
+    },
+    "xlmr|en-US": {
+      "tokens_per_word": 1.177,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "xlmr|hi-IN": {
+      "tokens_per_word": 1.292,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "xlmr|bn-BD": {
+      "tokens_per_word": 1.707,
+      "words_with_subchar_or_unk_pct": 0.03
+    },
+    "xlmr|ur-PK": {
+      "tokens_per_word": 1.259,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "xlmr|ta-IN": {
+      "tokens_per_word": 2.01,
+      "words_with_subchar_or_unk_pct": 0.02
+    },
+    "xlmr|te-IN": {
+      "tokens_per_word": 1.904,
+      "words_with_subchar_or_unk_pct": 0.01
+    },
+    "xlmr|kn-IN": {
+      "tokens_per_word": 2.04,
+      "words_with_subchar_or_unk_pct": 0.04
+    },
+    "xlmr|ml-IN": {
+      "tokens_per_word": 2.118,
+      "words_with_subchar_or_unk_pct": 0.03
+    },
+    "controlled|en-US": {
+      "tokens_per_word": 1.135,
+      "words_with_subchar_or_unk_pct": 0.01
+    },
+    "controlled|hi-IN": {
+      "tokens_per_word": 1.142,
+      "words_with_subchar_or_unk_pct": 0.04
+    },
+    "controlled|bn-BD": {
+      "tokens_per_word": 1.207,
+      "words_with_subchar_or_unk_pct": 0.03
+    },
+    "controlled|ur-PK": {
+      "tokens_per_word": 1.091,
+      "words_with_subchar_or_unk_pct": 0.03
+    },
+    "controlled|ta-IN": {
+      "tokens_per_word": 1.393,
+      "words_with_subchar_or_unk_pct": 0.17
+    },
+    "controlled|te-IN": {
+      "tokens_per_word": 1.377,
+      "words_with_subchar_or_unk_pct": 0.1
+    },
+    "controlled|kn-IN": {
+      "tokens_per_word": 1.389,
+      "words_with_subchar_or_unk_pct": 0.07
+    },
+    "controlled|ml-IN": {
+      "tokens_per_word": 1.514,
+      "words_with_subchar_or_unk_pct": 0.27
+    },
+    "muril|en-US": {
+      "tokens_per_word": 1.121,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "muril|hi-IN": {
+      "tokens_per_word": 1.121,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "muril|bn-BD": {
+      "tokens_per_word": 1.231,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "muril|ur-PK": {
+      "tokens_per_word": 1.136,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "muril|ta-IN": {
+      "tokens_per_word": 1.521,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "muril|te-IN": {
+      "tokens_per_word": 1.718,
+      "words_with_subchar_or_unk_pct": 0.01
+    },
+    "muril|kn-IN": {
+      "tokens_per_word": 1.628,
+      "words_with_subchar_or_unk_pct": 0.0
+    },
+    "muril|ml-IN": {
+      "tokens_per_word": 1.824,
+      "words_with_subchar_or_unk_pct": 0.0
+    }
+  }
+}
