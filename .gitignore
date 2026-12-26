@@ -1,0 +1,57 @@
+# Allowlist: only the code, configs and setup files of the MASSIVE experiments are tracked.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/pyproject.toml
+!/src/
+!/configs/
+!/tests/
+!/data/
+/data/*
+!/data/README.md
+
+# never tracked, even inside allowed folders
+.env
+*.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*.log
+*.pre_*
+# LaTeX sources and build files never go into git
+*.tex
+*.bib
+*.bst
+*.sty
+*.cls
+*.aux
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.pdf
+
+# notes, notebooks and editor/assistant files never go into git, even inside allowed folders
+*.md
+!/README.md
+!/data/README.md
+*.txt
+*.ipynb
+.ipynb_checkpoints/
+.claude/
+.cursor/
+.vscode/
+.idea/
+CLAUDE*
+AGENTS*
+*HANDOFF*
+*NOTES*
+
+# kept locally only (already excluded by the allowlist; listed for clarity):
+# _isolated/ (legacy code and other projects), slurm/, results/, analysis/, artifacts/, cluster/, paper/, release/,
+# local notes
