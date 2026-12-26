@@ -1,0 +1,192 @@
+{
+ "W": {
+  "all": 0.271,
+  "ckpt": 0.541,
+  "rand": 0.428,
+  "all_but_muril_A": 0.271,
+  "per_language_tokenizer": 0.737
+ },
+ "n_settings": {
+  "all": 23,
+  "ckpt": 7,
+  "rand": 16,
+  "all_but_muril_A": 23,
+  "per_language_tokenizer": 8
+ },
+ "mean_rank": {
+  "all": {
+   "hi-IN": 2.3,
+   "bn-BD": 3.0,
+   "ur-PK": 3.74,
+   "ta-IN": 5.74,
+   "te-IN": 4.65,
+   "kn-IN": 4.43,
+   "ml-IN": 4.13
+  },
+  "ckpt": {
+   "hi-IN": 1.14,
+   "bn-BD": 3.57,
+   "ur-PK": 6.43,
+   "ta-IN": 4.43,
+   "te-IN": 3.57,
+   "kn-IN": 4.14,
+   "ml-IN": 4.71
+  },
+  "rand": {
+   "hi-IN": 2.81,
+   "bn-BD": 2.75,
+   "ur-PK": 2.56,
+   "ta-IN": 6.31,
+   "te-IN": 5.12,
+   "kn-IN": 4.56,
+   "ml-IN": 3.88
+  }
+ },
+ "mean_gap": {
+  "hi-IN": 4.94,
+  "bn-BD": 5.46,
+  "ur-PK": 5.78,
+  "ta-IN": 7.56,
+  "te-IN": 6.78,
+  "kn-IN": 6.76,
+  "ml-IN": 6.51
+ },
+ "smallest": {
+  "hi-IN": 9,
+  "bn-BD": 5,
+  "ur-PK": 7,
+  "ta-IN": 0,
+  "te-IN": 0,
+  "kn-IN": 0,
+  "ml-IN": 2
+ },
+ "largest": {
+  "hi-IN": 0,
+  "bn-BD": 2,
+  "ur-PK": 5,
+  "ta-IN": 10,
+  "te-IN": 2,
+  "kn-IN": 2,
+  "ml-IN": 2
+ },
+ "dr_gt_ia": {
+  "count": 21,
+  "of": 23,
+  "exceptions": [
+   "qwen|B",
+   "qwen|B_plus"
+  ]
+ },
+ "ia_dr_means": {
+  "gemma|A": [
+   5.71,
+   7.48
+  ],
+  "gemma|A_plus": [
+   5.15,
+   6.27
+  ],
+  "gemma|B": [
+   5.51,
+   7.0
+  ],
+  "gemma|B_plus": [
+   4.05,
+   4.28
+  ],
+  "gemma|C": [
+   6.08,
+   11.2
+  ],
+  "gemma|C_plus": [
+   4.37,
+   6.27
+  ],
+  "qwen|A": [
+   6.82,
+   8.62
+  ],
+  "qwen|A_plus": [
+   5.75,
+   6.58
+  ],
+  "qwen|B": [
+   7.33,
+   5.56
+  ],
+  "qwen|B_plus": [
+   6.32,
+   5.12
+  ],
+  "qwen|C": [
+   6.86,
+   10.7
+  ],
+  "qwen|C_plus": [
+   4.42,
+   5.8
+  ],
+  "xlmr|A": [
+   7.25,
+   7.34
+  ],
+  "xlmr|A_plus": [
+   4.91,
+   5.05
+  ],
+  "xlmr|B": [
+   5.05,
+   6.94
+  ],
+  "xlmr|B_plus": [
+   7.27,
+   7.99
+  ],
+  "xlmr|C": [
+   4.33,
+   8.63
+  ],
+  "xlmr|C_plus": [
+   6.33,
+   7.64
+  ],
+  "muril|A_plus": [
+   2.82,
+   3.41
+  ],
+  "muril|B": [
+   4.7,
+   7.02
+  ],
+  "muril|B_plus": [
+   4.11,
+   5.49
+  ],
+  "muril|C": [
+   4.25,
+   8.17
+  ],
+  "muril|C_plus": [
+   4.61,
+   6.26
+  ]
+ },
+ "unseen_pct": {
+  "hi-IN": 3.88,
+  "bn-BD": 5.83,
+  "ur-PK": 3.27,
+  "ta-IN": 10.37,
+  "te-IN": 9.03,
+  "kn-IN": 10.13,
+  "ml-IN": 11.71
+ },
+ "flagged_pct": {
+  "hi-IN": 47.8,
+  "bn-BD": 29.9,
+  "ur-PK": 5.0,
+  "ta-IN": 49.1,
+  "te-IN": 42.3,
+  "kn-IN": 7.4,
+  "ml-IN": 19.9
+ }
+}

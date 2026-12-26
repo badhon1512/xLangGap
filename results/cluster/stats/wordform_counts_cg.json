@@ -1,0 +1,42 @@
+{
+ "en-US": {
+  "tokens": 79727,
+  "types": 5246,
+  "tokens_per_type": 15.2
+ },
+ "hi-IN": {
+  "tokens": 87420,
+  "types": 6359,
+  "tokens_per_type": 13.75
+ },
+ "bn-BD": {
+  "tokens": 70417,
+  "types": 7344,
+  "tokens_per_type": 9.59
+ },
+ "ur-PK": {
+  "tokens": 92205,
+  "types": 5720,
+  "tokens_per_type": 16.12
+ },
+ "ta-IN": {
+  "tokens": 60840,
+  "types": 10209,
+  "tokens_per_type": 5.96
+ },
+ "te-IN": {
+  "tokens": 66638,
+  "types": 10012,
+  "tokens_per_type": 6.66
+ },
+ "kn-IN": {
+  "tokens": 61853,
+  "types": 9796,
+  "tokens_per_type": 6.31
+ },
+ "ml-IN": {
+  "tokens": 60499,
+  "types": 10965,
+  "tokens_per_type": 5.52
+ }
+}

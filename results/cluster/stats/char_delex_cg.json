@@ -1,0 +1,134 @@
+{
+ "char": {
+  "gemma": {
+   "gap_4k": 6.77,
+   "gap_char": 5.4,
+   "diff": {
+    "point": -1.37,
+    "lo": -3.7,
+    "hi": 0.4,
+    "p_le_0": 0.9438
+   },
+   "d_en": -1.16,
+   "d_tgt": 0.21
+  },
+  "qwen": {
+   "gap_4k": 6.3,
+   "gap_char": 5.46,
+   "diff": {
+    "point": -0.84,
+    "lo": -2.74,
+    "hi": 1.13,
+    "p_le_0": 0.815
+   },
+   "d_en": -0.91,
+   "d_tgt": -0.08
+  },
+  "xlmr": {
+   "gap_4k": 7.08,
+   "gap_char": 0.6,
+   "diff": {
+    "point": -6.48,
+    "lo": -8.87,
+    "hi": -4.08,
+    "p_le_0": 1.0
+   },
+   "d_en": -10.6,
+   "d_tgt": -4.12
+  },
+  "muril": {
+   "gap_4k": 5.56,
+   "gap_char": 4.05,
+   "diff": {
+    "point": -1.51,
+    "lo": -3.31,
+    "hi": -0.01,
+    "p_le_0": 0.9764
+   },
+   "d_en": -0.63,
+   "d_tgt": 0.88
+  }
+ },
+ "delex": {
+  "gemma|A_plus": {
+   "gap_orig": 5.79,
+   "gap_delex": 5.61,
+   "diff": {
+    "point": 0.18,
+    "lo": -1.87,
+    "hi": 2.04,
+    "p_le_0": 0.434
+   }
+  },
+  "gemma|B_plus": {
+   "gap_orig": 4.18,
+   "gap_delex": 2.94,
+   "diff": {
+    "point": 1.24,
+    "lo": -0.42,
+    "hi": 3.09,
+    "p_le_0": 0.061
+   }
+  },
+  "qwen|A_plus": {
+   "gap_orig": 6.22,
+   "gap_delex": 5.28,
+   "diff": {
+    "point": 0.94,
+    "lo": -0.96,
+    "hi": 2.69,
+    "p_le_0": 0.1618
+   }
+  },
+  "qwen|B_plus": {
+   "gap_orig": 5.63,
+   "gap_delex": 4.4,
+   "diff": {
+    "point": 1.23,
+    "lo": -1.17,
+    "hi": 3.77,
+    "p_le_0": 0.1538
+   }
+  },
+  "xlmr|A_plus": {
+   "gap_orig": 4.99,
+   "gap_delex": 4.7,
+   "diff": {
+    "point": 0.29,
+    "lo": -1.21,
+    "hi": 2.01,
+    "p_le_0": 0.3248
+   }
+  },
+  "xlmr|B_plus": {
+   "gap_orig": 7.68,
+   "gap_delex": 4.84,
+   "diff": {
+    "point": 2.84,
+    "lo": 1.27,
+    "hi": 4.5,
+    "p_le_0": 0.0004
+   }
+  },
+  "muril|A_plus": {
+   "gap_orig": 3.16,
+   "gap_delex": 3.09,
+   "diff": {
+    "point": 0.06,
+    "lo": -1.62,
+    "hi": 1.78,
+    "p_le_0": 0.4612
+   }
+  },
+  "muril|B_plus": {
+   "gap_orig": 4.9,
+   "gap_delex": 4.33,
+   "diff": {
+    "point": 0.58,
+    "lo": -1.43,
+    "hi": 2.7,
+    "p_le_0": 0.2638
+   }
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "gemma|B_plus": {
+  "gap_ep30": 3.63,
+  "gap_ep15": 4.18,
+  "diff": -0.55,
+  "runs_best_in_last3": 6
+ },
+ "qwen|B_plus": {
+  "gap_ep30": 5.93,
+  "gap_ep15": 5.63,
+  "diff": 0.3,
+  "runs_best_in_last3": 5
+ },
+ "xlmr|B_plus": {
+  "gap_ep30": 6.75,
+  "gap_ep15": 7.68,
+  "diff": -0.93,
+  "runs_best_in_last3": 10
+ },
+ "muril|B_plus": {
+  "gap_ep30": 5.35,
+  "gap_ep15": 4.9,
+  "diff": 0.44,
+  "runs_best_in_last3": 17
+ },
+ "gemma|C_plus": {
+  "gap_ep30": 3.31,
+  "gap_ep15": 5.46,
+  "diff": -2.14,
+  "runs_best_in_last3": 2
+ },
+ "qwen|C_plus": {
+  "gap_ep30": 4.94,
+  "gap_ep15": 5.21,
+  "diff": -0.26,
+  "runs_best_in_last3": 1
+ },
+ "xlmr|C_plus": {
+  "gap_ep30": 4.89,
+  "gap_ep15": 7.08,
+  "diff": -2.18,
+  "runs_best_in_last3": 11
+ },
+ "muril|C_plus": {
+  "gap_ep30": 5.99,
+  "gap_ep15": 5.56,
+  "diff": 0.44,
+  "runs_best_in_last3": 9
+ },
+ "total": {
+  "runs": 192,
+  "best_in_last3": 61,
+  "max_abs_diff": 2.18
+ }
+}

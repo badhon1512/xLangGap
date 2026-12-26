@@ -1,0 +1,71 @@
+{
+ "n": 105,
+ "shrinks": 100,
+ "mean_strict": 1.17,
+ "mean_random": 0.01,
+ "mean_intent": 0.5,
+ "mean_excess": 1.17,
+ "excess_sig": 51,
+ "by_setting": {
+  "gemma|A": {
+   "mean_excess": 0.97,
+   "sig": 2
+  },
+  "gemma|A_plus": {
+   "mean_excess": 0.95,
+   "sig": 3
+  },
+  "gemma|B_plus": {
+   "mean_excess": 1.25,
+   "sig": 3
+  },
+  "gemma|C_plus": {
+   "mean_excess": 1.49,
+   "sig": 6
+  },
+  "qwen|A": {
+   "mean_excess": 1.13,
+   "sig": 3
+  },
+  "qwen|A_plus": {
+   "mean_excess": 0.67,
+   "sig": 2
+  },
+  "qwen|B_plus": {
+   "mean_excess": 1.27,
+   "sig": 4
+  },
+  "qwen|C_plus": {
+   "mean_excess": 1.59,
+   "sig": 4
+  },
+  "xlmr|A": {
+   "mean_excess": 1.06,
+   "sig": 5
+  },
+  "xlmr|A_plus": {
+   "mean_excess": 1.08,
+   "sig": 3
+  },
+  "xlmr|B_plus": {
+   "mean_excess": 1.46,
+   "sig": 4
+  },
+  "xlmr|C_plus": {
+   "mean_excess": 1.37,
+   "sig": 3
+  },
+  "muril|A_plus": {
+   "mean_excess": 0.71,
+   "sig": 2
+  },
+  "muril|B_plus": {
+   "mean_excess": 0.94,
+   "sig": 2
+  },
+  "muril|C_plus": {
+   "mean_excess": 1.55,
+   "sig": 5
+  }
+ }
+}

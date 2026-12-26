@@ -1,0 +1,82 @@
+{
+ "gemma": {
+  "contrast_common": {
+   "point": 1.61,
+   "lo": -0.29,
+   "hi": 3.26,
+   "p_le_0": 0.0452
+  },
+  "contrast_extended_A": {
+   "point": 3.11,
+   "lo": 1.28,
+   "hi": 4.99,
+   "p_le_0": 0.0004
+  },
+  "B_plus_at_2e-5": []
+ },
+ "qwen": {
+  "contrast_common": {
+   "point": 0.59,
+   "lo": -1.8,
+   "hi": 2.97,
+   "p_le_0": 0.3226
+  },
+  "contrast_extended_A": {
+   "point": 1.19,
+   "lo": -1.16,
+   "hi": 3.26,
+   "p_le_0": 0.1676
+  },
+  "B_plus_at_2e-5": [
+   "en-US",
+   "ur-PK",
+   "bn-BD",
+   "ta-IN"
+  ]
+ },
+ "xlmr": {
+  "contrast_common": {
+   "point": -2.69,
+   "lo": -4.36,
+   "hi": -1.01,
+   "p_le_0": 0.9986
+  },
+  "contrast_extended_A": {
+   "point": -2.69,
+   "lo": -4.33,
+   "hi": -1.0,
+   "p_le_0": 0.9992
+  },
+  "B_plus_at_2e-5": [
+   "en-US",
+   "ur-PK",
+   "kn-IN",
+   "ml-IN",
+   "bn-BD",
+   "te-IN",
+   "hi-IN",
+   "ta-IN"
+  ]
+ },
+ "muril": {
+  "contrast_common": {
+   "point": -1.75,
+   "lo": -3.88,
+   "hi": 0.35,
+   "p_le_0": 0.9502
+  },
+  "contrast_extended_A": {
+   "point": -1.75,
+   "lo": -3.84,
+   "hi": 0.34,
+   "p_le_0": 0.9488
+  },
+  "B_plus_at_2e-5": [
+   "ur-PK",
+   "ml-IN",
+   "bn-BD",
+   "te-IN",
+   "ta-IN"
+  ]
+ }
+}

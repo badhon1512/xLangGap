@@ -1,0 +1,114 @@
+{
+ "word|all": {
+  "n": 46,
+  "en_residual": 3.47,
+  "en_rank_from_top": 1,
+  "top5": [
+   [
+    "en-US",
+    3.47
+   ],
+   [
+    "pl-PL",
+    2.77
+   ],
+   [
+    "ko-KR",
+    2.73
+   ],
+   [
+    "lv-LV",
+    2.5
+   ],
+   [
+    "az-AZ",
+    2.41
+   ]
+  ],
+  "residual_sd": 1.67
+ },
+ "word|indo_european": {
+  "n": 26,
+  "en_residual": 4.31,
+  "en_rank_from_top": 1,
+  "top5": [
+   [
+    "en-US",
+    4.31
+   ],
+   [
+    "pl-PL",
+    2.3
+   ],
+   [
+    "lv-LV",
+    1.93
+   ],
+   [
+    "pt-PT",
+    1.21
+   ],
+   [
+    "it-IT",
+    1.12
+   ]
+  ],
+  "residual_sd": 1.61
+ },
+ "char|all": {
+  "n": 46,
+  "en_residual": 0.41,
+  "en_rank_from_top": 18,
+  "top5": [
+   [
+    "az-AZ",
+    3.83
+   ],
+   [
+    "ru-RU",
+    3.6
+   ],
+   [
+    "pl-PL",
+    3.2
+   ],
+   [
+    "lv-LV",
+    3.07
+   ],
+   [
+    "ca-ES",
+    2.8
+   ]
+  ],
+  "residual_sd": 1.92
+ },
+ "char|indo_european": {
+  "n": 26,
+  "en_residual": 0.95,
+  "en_rank_from_top": 8,
+  "top5": [
+   [
+    "ca-ES",
+    2.98
+   ],
+   [
+    "ru-RU",
+    2.05
+   ],
+   [
+    "pt-PT",
+    1.86
+   ],
+   [
+    "pl-PL",
+    1.71
+   ],
+   [
+    "lv-LV",
+    1.43
+   ]
+  ],
+  "residual_sd": 1.56
+ }
+}

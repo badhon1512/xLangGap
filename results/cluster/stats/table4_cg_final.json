@@ -1,0 +1,146 @@
+{
+ "gemma|approved_gap|A_plus": {
+  "point": 4.76,
+  "lo": 3.84,
+  "hi": 5.74,
+  "p_le_0": 0.0
+ },
+ "gemma|excess|A_plus": {
+  "point": 0.96,
+  "lo": 0.53,
+  "hi": 1.43,
+  "p_le_0": 0.0
+ },
+ "gemma|approved_gap|B_plus": {
+  "point": 2.94,
+  "lo": 1.54,
+  "hi": 4.48,
+  "p_le_0": 0.0
+ },
+ "gemma|excess|B_plus": {
+  "point": 1.27,
+  "lo": 0.78,
+  "hi": 1.81,
+  "p_le_0": 0.0
+ },
+ "gemma|rt_gap": {
+  "point": 3.7,
+  "lo": 2.39,
+  "hi": 5.17,
+  "p_le_0": 0.0
+ },
+ "gemma|t_minus_rt": {
+  "point": 0.48,
+  "lo": -0.7,
+  "hi": 1.72,
+  "p_le_0": 0.2164
+ },
+ "qwen|approved_gap|A_plus": {
+  "point": 5.65,
+  "lo": 4.6,
+  "hi": 6.77,
+  "p_le_0": 0.0
+ },
+ "qwen|excess|A_plus": {
+  "point": 0.67,
+  "lo": 0.24,
+  "hi": 1.26,
+  "p_le_0": 0.0022
+ },
+ "qwen|approved_gap|B_plus": {
+  "point": 4.3,
+  "lo": 2.7,
+  "hi": 5.97,
+  "p_le_0": 0.0
+ },
+ "qwen|excess|B_plus": {
+  "point": 1.29,
+  "lo": 0.72,
+  "hi": 1.88,
+  "p_le_0": 0.0
+ },
+ "qwen|rt_gap": {
+  "point": 2.37,
+  "lo": 0.37,
+  "hi": 4.4,
+  "p_le_0": 0.0104
+ },
+ "qwen|t_minus_rt": {
+  "point": 3.26,
+  "lo": 2.06,
+  "hi": 4.55,
+  "p_le_0": 0.0
+ },
+ "xlmr|approved_gap|A_plus": {
+  "point": 4.07,
+  "lo": 3.18,
+  "hi": 5.06,
+  "p_le_0": 0.0
+ },
+ "xlmr|excess|A_plus": {
+  "point": 1.09,
+  "lo": 0.74,
+  "hi": 1.64,
+  "p_le_0": 0.0
+ },
+ "xlmr|approved_gap|B_plus": {
+  "point": 6.02,
+  "lo": 4.83,
+  "hi": 7.39,
+  "p_le_0": 0.0
+ },
+ "xlmr|excess|B_plus": {
+  "point": 1.48,
+  "lo": 0.98,
+  "hi": 2.0,
+  "p_le_0": 0.0
+ },
+ "xlmr|rt_gap": {
+  "point": 5.09,
+  "lo": 3.42,
+  "hi": 6.64,
+  "p_le_0": 0.0
+ },
+ "xlmr|t_minus_rt": {
+  "point": 2.6,
+  "lo": 1.53,
+  "hi": 3.76,
+  "p_le_0": 0.0
+ },
+ "muril|approved_gap|A_plus": {
+  "point": 2.39,
+  "lo": 1.35,
+  "hi": 3.38,
+  "p_le_0": 0.0
+ },
+ "muril|excess|A_plus": {
+  "point": 0.71,
+  "lo": 0.41,
+  "hi": 1.22,
+  "p_le_0": 0.0
+ },
+ "muril|approved_gap|B_plus": {
+  "point": 3.94,
+  "lo": 2.62,
+  "hi": 5.18,
+  "p_le_0": 0.0
+ },
+ "muril|excess|B_plus": {
+  "point": 0.94,
+  "lo": 0.48,
+  "hi": 1.59,
+  "p_le_0": 0.0
+ },
+ "muril|rt_gap": {
+  "point": 3.03,
+  "lo": 1.23,
+  "hi": 4.87,
+  "p_le_0": 0.0004
+ },
+ "muril|t_minus_rt": {
+  "point": 1.88,
+  "lo": 0.67,
+  "hi": 2.97,
+  "p_le_0": 0.0008
+ }
+}

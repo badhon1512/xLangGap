@@ -1,0 +1,63 @@
+{
+ "A_plus-B_plus": {
+  "tests": 28,
+  "item": 12,
+  "holm": 8,
+  "seed": 9,
+  "seed_holm": 3,
+  "seed_holm_survivors": [
+   "gemma|A_plus-B_plus|ml-IN",
+   "xlmr|A_plus-B_plus|ta-IN",
+   "xlmr|A_plus-B_plus|te-IN"
+  ]
+ },
+ "B_plus-C_plus": {
+  "tests": 28,
+  "item": 9,
+  "holm": 1,
+  "seed": 1,
+  "seed_holm": 0,
+  "seed_holm_survivors": []
+ },
+ "A_plus-C_plus": {
+  "tests": 28,
+  "item": 10,
+  "holm": 4,
+  "seed": 5,
+  "seed_holm": 1,
+  "seed_holm_survivors": [
+   "xlmr|A_plus-C_plus|ml-IN"
+  ]
+ },
+ "A-A_plus": {
+  "tests": 21,
+  "item": 10,
+  "holm": 7,
+  "seed": 5,
+  "seed_holm": 0,
+  "seed_holm_survivors": []
+ },
+ "B-B_plus": {
+  "tests": 28,
+  "item": 9,
+  "holm": 2,
+  "seed": 3,
+  "seed_holm": 0,
+  "seed_holm_survivors": []
+ },
+ "C-C_plus": {
+  "tests": 28,
+  "item": 15,
+  "holm": 12,
+  "seed": 12,
+  "seed_holm": 6,
+  "seed_holm_survivors": [
+   "gemma|C-C_plus|ta-IN",
+   "gemma|C-C_plus|te-IN",
+   "qwen|C-C_plus|ta-IN",
+   "qwen|C-C_plus|te-IN",
+   "qwen|C-C_plus|ml-IN",
+   "xlmr|C-C_plus|ur-PK"
+  ]
+ }
+}

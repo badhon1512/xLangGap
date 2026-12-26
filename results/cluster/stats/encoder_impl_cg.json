@@ -1,0 +1,20 @@
+{
+ "gap_xlmr_C_plus": {
+  "point": 7.08,
+  "lo": 5.52,
+  "hi": 8.76,
+  "p_le_0": 0.0
+ },
+ "gap_muril_C_plus": {
+  "point": 5.56,
+  "lo": 4.07,
+  "hi": 7.16,
+  "p_le_0": 0.0
+ },
+ "xlmr_minus_muril_C_plus": {
+  "point": 1.52,
+  "lo": -0.24,
+  "hi": 3.23,
+  "p_le_0": 0.0404
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "choice": {
+  "gemma|ckpt|en-US": "A",
+  "gemma|ckpt|ur-PK": "A",
+  "gemma|ckpt|kn-IN": "A_plus",
+  "gemma|ckpt|ml-IN": "A",
+  "gemma|ckpt|bn-BD": "A_plus",
+  "gemma|ckpt|te-IN": "A_plus",
+  "gemma|ckpt|hi-IN": "A",
+  "gemma|ckpt|ta-IN": "A_plus",
+  "gemma|rand|en-US": "B_plus",
+  "gemma|rand|ur-PK": "B_plus",
+  "gemma|rand|kn-IN": "B_plus",
+  "gemma|rand|ml-IN": "B_plus",
+  "gemma|rand|bn-BD": "B_plus",
+  "gemma|rand|te-IN": "B_plus",
+  "gemma|rand|hi-IN": "B_plus",
+  "gemma|rand|ta-IN": "B_plus",
+  "qwen|ckpt|en-US": "A",
+  "qwen|ckpt|ur-PK": "A_plus",
+  "qwen|ckpt|kn-IN": "A_plus",
+  "qwen|ckpt|ml-IN": "A_plus",
+  "qwen|ckpt|bn-BD": "A_plus",
+  "qwen|ckpt|te-IN": "A_plus",
+  "qwen|ckpt|hi-IN": "A",
+  "qwen|ckpt|ta-IN": "A",
+  "qwen|rand|en-US": "B_plus",
+  "qwen|rand|ur-PK": "B_plus",
+  "qwen|rand|kn-IN": "B_plus",
+  "qwen|rand|ml-IN": "B_plus",
+  "qwen|rand|bn-BD": "B",
+  "qwen|rand|te-IN": "B_plus",
+  "qwen|rand|hi-IN": "B_plus",
+  "qwen|rand|ta-IN": "B_plus",
+  "xlmr|ckpt|en-US": "A_plus",
+  "xlmr|ckpt|ur-PK": "A_plus",
+  "xlmr|ckpt|kn-IN": "A_plus",
+  "xlmr|ckpt|ml-IN": "A_plus",
+  "xlmr|ckpt|bn-BD": "A_plus",
+  "xlmr|ckpt|te-IN": "A_plus",
+  "xlmr|ckpt|hi-IN": "A_plus",
+  "xlmr|ckpt|ta-IN": "A_plus",
+  "xlmr|rand|en-US": "B_plus",
+  "xlmr|rand|ur-PK": "B_plus",
+  "xlmr|rand|kn-IN": "B_plus",
+  "xlmr|rand|ml-IN": "B_plus",
+  "xlmr|rand|bn-BD": "B_plus",
+  "xlmr|rand|te-IN": "B_plus",
+  "xlmr|rand|hi-IN": "B_plus",
+  "xlmr|rand|ta-IN": "B_plus",
+  "muril|ckpt|en-US": "A_plus",
+  "muril|ckpt|ur-PK": "A_plus",
+  "muril|ckpt|kn-IN": "A_plus",
+  "muril|ckpt|ml-IN": "A_plus",
+  "muril|ckpt|bn-BD": "A_plus",
+  "muril|ckpt|te-IN": "A_plus",
+  "muril|ckpt|hi-IN": "A_plus",
+  "muril|ckpt|ta-IN": "A_plus",
+  "muril|rand|en-US": "B_plus",
+  "muril|rand|ur-PK": "B_plus",
+  "muril|rand|kn-IN": "B_plus",
+  "muril|rand|ml-IN": "B_plus",
+  "muril|rand|bn-BD": "B_plus",
+  "muril|rand|te-IN": "B_plus",
+  "muril|rand|hi-IN": "B_plus",
+  "muril|rand|ta-IN": "B_plus"
+ },
+ "counts": {
+  "gemma|ckpt": {
+   "15_epochs": 4,
+   "of": 8
+  },
+  "gemma|rand": {
+   "15_epochs": 8,
+   "of": 8
+  },
+  "qwen|ckpt": {
+   "15_epochs": 5,
+   "of": 8
+  },
+  "qwen|rand": {
+   "15_epochs": 7,
+   "of": 8
+  },
+  "xlmr|ckpt": {
+   "15_epochs": 8,
+   "of": 8
+  },
+  "xlmr|rand": {
+   "15_epochs": 8,
+   "of": 8
+  },
+  "muril|ckpt": {
+   "15_epochs": 8,
+   "of": 8
+  },
+  "muril|rand": {
+   "15_epochs": 8,
+   "of": 8
+  }
+ },
+ "contrast": {
+  "gemma": {
+   "point": 2.57,
+   "lo": 0.69,
+   "hi": 4.35,
+   "p_le_0": 0.003
+  },
+  "qwen": {
+   "point": 1.73,
+   "lo": -0.67,
+   "hi": 3.93,
+   "p_le_0": 0.075
+  },
+  "xlmr": {
+   "point": -2.69,
+   "lo": -4.37,
+   "hi": -0.98,
+   "p_le_0": 0.999
+  },
+  "muril": {
+   "point": -1.75,
+   "lo": -3.9,
+   "hi": 0.38,
+   "p_le_0": 0.9476
+  }
+ }
+}

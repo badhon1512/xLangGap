@@ -1,0 +1,289 @@
+{
+ "en_bt_per_lang": {
+  "ur-PK": 5.52,
+  "kn-IN": 4.97,
+  "ml-IN": 3.74,
+  "bn-BD": 4.44,
+  "te-IN": 4.48,
+  "hi-IN": 2.46,
+  "ta-IN": 7.19
+ },
+ "en_bt_dravidian": 5.09,
+ "en_bt_indo_aryan": 4.14,
+ "chrf": {
+  "hi-IN": 66.0,
+  "bn-BD": 60.2,
+  "ur-PK": 59.2,
+  "ta-IN": 59.9,
+  "te-IN": 64.8,
+  "kn-IN": 67.5,
+  "ml-IN": 60.0
+ },
+ "spearman_chrf_en_bt": -0.46,
+ "bt_target_range": [
+  -3.11,
+  3.77
+ ],
+ "bt_target_top5": [
+  [
+   3.77,
+   "qwen|B_plus|hi-IN"
+  ],
+  [
+   3.35,
+   "qwen|A_plus|ml-IN"
+  ],
+  [
+   3.32,
+   "muril|B_plus|hi-IN"
+  ],
+  [
+   3.29,
+   "gemma|A_plus|ml-IN"
+  ],
+  [
+   3.19,
+   "qwen|B_plus|bn-BD"
+  ]
+ ],
+ "bt_target_bottom3": [
+  [
+   -2.36,
+   "muril|A_plus|ur-PK"
+  ],
+  [
+   -2.91,
+   "muril|A_plus|ta-IN"
+  ],
+  [
+   -3.11,
+   "gemma|B_plus|bn-BD"
+  ]
+ ],
+ "cells": {
+  "gemma|A_plus|ur-PK": {
+   "en_bt": 5.1,
+   "bt_target": 2.44
+  },
+  "gemma|A_plus|kn-IN": {
+   "en_bt": 6.54,
+   "bt_target": 0.55
+  },
+  "gemma|A_plus|ml-IN": {
+   "en_bt": 3.95,
+   "bt_target": 3.29
+  },
+  "gemma|A_plus|bn-BD": {
+   "en_bt": 4.11,
+   "bt_target": -0.35
+  },
+  "gemma|A_plus|te-IN": {
+   "en_bt": 3.92,
+   "bt_target": 1.7
+  },
+  "gemma|A_plus|hi-IN": {
+   "en_bt": 3.46,
+   "bt_target": 0.7
+  },
+  "gemma|A_plus|ta-IN": {
+   "en_bt": 7.37,
+   "bt_target": -2.23
+  },
+  "gemma|B_plus|ur-PK": {
+   "en_bt": 5.08,
+   "bt_target": -0.51
+  },
+  "gemma|B_plus|kn-IN": {
+   "en_bt": 5.2,
+   "bt_target": -0.94
+  },
+  "gemma|B_plus|ml-IN": {
+   "en_bt": 3.66,
+   "bt_target": -0.28
+  },
+  "gemma|B_plus|bn-BD": {
+   "en_bt": 6.15,
+   "bt_target": -3.11
+  },
+  "gemma|B_plus|te-IN": {
+   "en_bt": 5.36,
+   "bt_target": -1.62
+  },
+  "gemma|B_plus|hi-IN": {
+   "en_bt": 2.09,
+   "bt_target": 2.47
+  },
+  "gemma|B_plus|ta-IN": {
+   "en_bt": 6.4,
+   "bt_target": -0.65
+  },
+  "qwen|A_plus|ur-PK": {
+   "en_bt": 5.37,
+   "bt_target": 1.98
+  },
+  "qwen|A_plus|kn-IN": {
+   "en_bt": 5.2,
+   "bt_target": 1.62
+  },
+  "qwen|A_plus|ml-IN": {
+   "en_bt": 3.76,
+   "bt_target": 3.35
+  },
+  "qwen|A_plus|bn-BD": {
+   "en_bt": 4.87,
+   "bt_target": 0.53
+  },
+  "qwen|A_plus|te-IN": {
+   "en_bt": 3.92,
+   "bt_target": 2.93
+  },
+  "qwen|A_plus|hi-IN": {
+   "en_bt": 2.99,
+   "bt_target": 1.51
+  },
+  "qwen|A_plus|ta-IN": {
+   "en_bt": 7.03,
+   "bt_target": -1.52
+  },
+  "qwen|B_plus|ur-PK": {
+   "en_bt": 4.58,
+   "bt_target": 1.07
+  },
+  "qwen|B_plus|kn-IN": {
+   "en_bt": 3.48,
+   "bt_target": 1.04
+  },
+  "qwen|B_plus|ml-IN": {
+   "en_bt": 1.33,
+   "bt_target": 2.02
+  },
+  "qwen|B_plus|bn-BD": {
+   "en_bt": 4.24,
+   "bt_target": 3.19
+  },
+  "qwen|B_plus|te-IN": {
+   "en_bt": 3.43,
+   "bt_target": 2.64
+  },
+  "qwen|B_plus|hi-IN": {
+   "en_bt": 2.1,
+   "bt_target": 3.77
+  },
+  "qwen|B_plus|ta-IN": {
+   "en_bt": 5.69,
+   "bt_target": 0.83
+  },
+  "xlmr|A_plus|ur-PK": {
+   "en_bt": 5.28,
+   "bt_target": 0.87
+  },
+  "xlmr|A_plus|kn-IN": {
+   "en_bt": 5.67,
+   "bt_target": -0.07
+  },
+  "xlmr|A_plus|ml-IN": {
+   "en_bt": 4.22,
+   "bt_target": 0.48
+  },
+  "xlmr|A_plus|bn-BD": {
+   "en_bt": 4.2,
+   "bt_target": 1.6
+  },
+  "xlmr|A_plus|te-IN": {
+   "en_bt": 4.47,
+   "bt_target": -0.2
+  },
+  "xlmr|A_plus|hi-IN": {
+   "en_bt": 2.9,
+   "bt_target": -0.12
+  },
+  "xlmr|A_plus|ta-IN": {
+   "en_bt": 8.0,
+   "bt_target": -2.36
+  },
+  "xlmr|B_plus|ur-PK": {
+   "en_bt": 8.78,
+   "bt_target": -1.07
+  },
+  "xlmr|B_plus|kn-IN": {
+   "en_bt": 6.07,
+   "bt_target": 0.54
+  },
+  "xlmr|B_plus|ml-IN": {
+   "en_bt": 6.39,
+   "bt_target": 0.94
+  },
+  "xlmr|B_plus|bn-BD": {
+   "en_bt": 5.16,
+   "bt_target": 2.59
+  },
+  "xlmr|B_plus|te-IN": {
+   "en_bt": 5.81,
+   "bt_target": 2.19
+  },
+  "xlmr|B_plus|hi-IN": {
+   "en_bt": 3.23,
+   "bt_target": 3.13
+  },
+  "xlmr|B_plus|ta-IN": {
+   "en_bt": 9.29,
+   "bt_target": 0.72
+  },
+  "muril|A_plus|ur-PK": {
+   "en_bt": 5.5,
+   "bt_target": -2.36
+  },
+  "muril|A_plus|kn-IN": {
+   "en_bt": 4.25,
+   "bt_target": -1.37
+  },
+  "muril|A_plus|ml-IN": {
+   "en_bt": 3.38,
+   "bt_target": -0.32
+  },
+  "muril|A_plus|bn-BD": {
+   "en_bt": 4.29,
+   "bt_target": -0.88
+  },
+  "muril|A_plus|te-IN": {
+   "en_bt": 4.14,
+   "bt_target": -0.95
+  },
+  "muril|A_plus|hi-IN": {
+   "en_bt": 2.0,
+   "bt_target": -0.09
+  },
+  "muril|A_plus|ta-IN": {
+   "en_bt": 7.42,
+   "bt_target": -2.91
+  },
+  "muril|B_plus|ur-PK": {
+   "en_bt": 4.48,
+   "bt_target": 0.18
+  },
+  "muril|B_plus|kn-IN": {
+   "en_bt": 3.35,
+   "bt_target": 2.58
+  },
+  "muril|B_plus|ml-IN": {
+   "en_bt": 3.21,
+   "bt_target": 1.62
+  },
+  "muril|B_plus|bn-BD": {
+   "en_bt": 2.46,
+   "bt_target": 1.02
+  },
+  "muril|B_plus|te-IN": {
+   "en_bt": 4.79,
+   "bt_target": 0.64
+  },
+  "muril|B_plus|hi-IN": {
+   "en_bt": 0.88,
+   "bt_target": 3.32
+  },
+  "muril|B_plus|ta-IN": {
+   "en_bt": 6.28,
+   "bt_target": -0.49
+  }
+ }
+}

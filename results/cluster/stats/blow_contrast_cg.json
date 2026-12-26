@@ -1,0 +1,134 @@
+{
+ "gemma": {
+  "gap_B_plus_common": {
+   "point": 4.18,
+   "lo": 2.64,
+   "hi": 5.91,
+   "p_le_0": 0.0
+  },
+  "gap_B_plus_extended": {
+   "point": 4.18,
+   "lo": 2.59,
+   "hi": 5.88,
+   "p_le_0": 0.0
+  },
+  "contrast_common": {
+   "point": 1.61,
+   "lo": -0.3,
+   "hi": 3.36,
+   "p_le_0": 0.0474
+  },
+  "contrast_extended_A": {
+   "point": 3.11,
+   "lo": 1.29,
+   "hi": 5.0,
+   "p_le_0": 0.0006
+  },
+  "contrast_extended_both": {
+   "point": 3.11,
+   "lo": 1.36,
+   "hi": 4.97,
+   "p_le_0": 0.0004
+  },
+  "B_plus_selects_1e-5": []
+ },
+ "qwen": {
+  "gap_B_plus_common": {
+   "point": 5.63,
+   "lo": 3.48,
+   "hi": 7.88,
+   "p_le_0": 0.0
+  },
+  "gap_B_plus_extended": {
+   "point": 5.63,
+   "lo": 3.48,
+   "hi": 7.91,
+   "p_le_0": 0.0
+  },
+  "contrast_common": {
+   "point": 0.59,
+   "lo": -1.79,
+   "hi": 3.01,
+   "p_le_0": 0.322
+  },
+  "contrast_extended_A": {
+   "point": 1.19,
+   "lo": -1.27,
+   "hi": 3.27,
+   "p_le_0": 0.1702
+  },
+  "contrast_extended_both": {
+   "point": 1.19,
+   "lo": -1.12,
+   "hi": 3.25,
+   "p_le_0": 0.1748
+  },
+  "B_plus_selects_1e-5": []
+ },
+ "xlmr": {
+  "gap_B_plus_common": {
+   "point": 7.68,
+   "lo": 6.21,
+   "hi": 9.27,
+   "p_le_0": 0.0
+  },
+  "gap_B_plus_extended": {
+   "point": 7.68,
+   "lo": 6.22,
+   "hi": 9.25,
+   "p_le_0": 0.0
+  },
+  "contrast_common": {
+   "point": -2.69,
+   "lo": -4.36,
+   "hi": -0.98,
+   "p_le_0": 0.9988
+  },
+  "contrast_extended_A": {
+   "point": -2.69,
+   "lo": -4.32,
+   "hi": -1.0,
+   "p_le_0": 0.9986
+  },
+  "contrast_extended_both": {
+   "point": -2.69,
+   "lo": -4.41,
+   "hi": -0.96,
+   "p_le_0": 0.9982
+  },
+  "B_plus_selects_1e-5": []
+ },
+ "muril": {
+  "gap_B_plus_common": {
+   "point": 4.9,
+   "lo": 3.11,
+   "hi": 6.71,
+   "p_le_0": 0.0
+  },
+  "gap_B_plus_extended": {
+   "point": 4.9,
+   "lo": 3.17,
+   "hi": 6.65,
+   "p_le_0": 0.0
+  },
+  "contrast_common": {
+   "point": -1.75,
+   "lo": -3.91,
+   "hi": 0.4,
+   "p_le_0": 0.9446
+  },
+  "contrast_extended_A": {
+   "point": -1.75,
+   "lo": -3.87,
+   "hi": 0.41,
+   "p_le_0": 0.9442
+  },
+  "contrast_extended_both": {
+   "point": -1.75,
+   "lo": -3.91,
+   "hi": 0.38,
+   "p_le_0": 0.9424
+  },
+  "B_plus_selects_1e-5": []
+ }
+}
