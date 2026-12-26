@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgap"
+version = "0.1.0"
+description = "English vs. seven South Asian languages on MASSIVE 1.1 intent classification, read against a no-pretraining baseline"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "scikit-learn>=1.4",
+  "joblib>=1.3",
+  "psutil>=5.9",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# training and evaluation of the four models (checkpoint and random-weight conditions)
+train = [
+  "torch>=2.2",
+  "transformers>=4.55",
+  "accelerate>=1.0",
+  "tokenizers>=0.20",
+  "sentencepiece>=0.2",
+  "protobuf>=4.25",
+]
+# NLLB back-translation and chrF
+translation = ["torch>=2.2", "transformers>=4.55", "sentencepiece>=0.2", "sacrebleu>=2.4"]
+# lexical-richness measures used by two diagnostics
+analysis = ["lexicalrichness>=0.5"]
+dev = ["pytest>=8", "ruff>=0.9"]
+all = ["langgap[train,translation,analysis,dev]"]
+
+[project.scripts]
+langgap = "langgap.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["langgap*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
