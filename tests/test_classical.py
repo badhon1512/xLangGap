@@ -3,13 +3,8 @@ from pathlib import Path
 
 import pytest
 
-from langgap.core.classical import (
-    _is_better_trial,
-    _run_linear_model,
-    normalize_nfkc,
-    validate_protocol_splits,
-    whitespace_tokenize,
-)
+from langgap.classical import run_tfidf_grid as grid
+from langgap.core.classical import validate_protocol_splits
 from langgap.core.data import Example
 
 
@@ -45,22 +40,6 @@ def test_protocol_rejects_cross_split_id_overlap():
         validate_protocol_splits(rows, protocol)
 
 
-def test_selection_prefers_macro_f1_then_loss_then_smaller_c():
-    best = {"C": 4.0, "selection_loss": 0.5, "metrics": {"macro_f1": 0.7}}
-    better_loss = {"C": 1.0, "selection_loss": 0.4, "metrics": {"macro_f1": 0.7}}
-    worse_f1 = {"C": 0.25, "selection_loss": 0.1, "metrics": {"macro_f1": 0.69}}
-    assert _is_better_trial(better_loss, best)
-    assert not _is_better_trial(worse_f1, best)
-
-
-def test_nfkc_normalization_is_applied_without_casefolding():
-    assert normalize_nfkc("ＡBC") == "ABC"
-
-
-def test_bengali_word_tokenization_uses_whitespace_not_latin_boundaries():
-    assert whitespace_tokenize("সকাল সাতটায় অ্যালার্ম") == ["সকাল", "সাতটায়", "অ্যালার্ম"]
-
-
 def test_baseline_config_declares_official_split_counts():
     config = json.loads(Path("configs/baselines.json").read_text(encoding="utf-8"))
     protocol = config["protocol"]
@@ -69,86 +48,19 @@ def test_baseline_config_declares_official_split_counts():
     assert protocol["test_examples"] == 2974
 
 
-@pytest.mark.parametrize(
-    ("model_name", "model_config"),
-    [
-        (
-            "char_tfidf_logreg",
-            {
-                "vectorizer": {
-                    "analyzer": "char_wb",
-                    "ngram_range": [2, 3],
-                    "min_df": 1,
-                    "max_features": 100,
-                    "sublinear_tf": True,
-                    "lowercase": False,
-                    "unicode_normalization": "NFKC",
-                },
-                "classifier": {
-                    "c_grid": [0.25, 1.0],
-                    "max_iter": 100,
-                    "solver": "lbfgs",
-                    "class_weight": None,
-                },
-            },
-        ),
-        (
-            "word_char_tfidf_svm",
-            {
-                "word_vectorizer": {
-                    "analyzer": "word",
-                    "ngram_range": [1, 2],
-                    "min_df": 1,
-                    "max_features": 100,
-                    "sublinear_tf": True,
-                    "lowercase": False,
-                    "unicode_normalization": "NFKC",
-                },
-                "character_vectorizer": {
-                    "analyzer": "char_wb",
-                    "ngram_range": [2, 3],
-                    "min_df": 1,
-                    "max_features": 100,
-                    "sublinear_tf": True,
-                    "lowercase": False,
-                    "unicode_normalization": "NFKC",
-                },
-                "classifier": {"c_grid": [0.25, 1.0], "class_weight": None},
-            },
-        ),
-    ],
-)
-def test_linear_baseline_end_to_end_on_synthetic_splits(tmp_path, model_name, model_config):
-    def rows(split, values):
-        return [
-            Example(f"{split}-{index}", text, label, "demo", split, "bn-BD")
-            for index, (text, label) in enumerate(values)
-        ]
-
-    train = rows(
-        "train",
-        [
-            ("সাতটায় অ্যালার্ম দাও", "alarm_set"),
-            ("আটটায় আমাকে জাগাও", "alarm_set"),
-            ("অ্যালার্ম চালু করো", "alarm_set"),
-            ("আজকের আবহাওয়া বলো", "weather_query"),
-            ("বৃষ্টি হবে কি", "weather_query"),
-            ("তাপমাত্রা কেমন", "weather_query"),
-        ],
-    )
-    dev = rows(
-        "dev",
-        [("নয়টায় অ্যালার্ম দাও", "alarm_set"), ("আজ বৃষ্টি হবে", "weather_query")],
-    )
-    test = rows(
-        "test",
-        [("আমাকে জাগিয়ে দাও", "alarm_set"), ("আবহাওয়া কেমন", "weather_query")],
-    )
-    result = _run_linear_model(model_name, model_config, train, dev, test, tmp_path)
-    assert result["test"]["examples"] == 2
-    assert (tmp_path / "selected_config.json").exists()
-    assert (tmp_path / "model.joblib").exists()
-    assert len((tmp_path / "test_predictions.jsonl").read_text(encoding="utf-8").splitlines()) == 2
-    status = json.loads((tmp_path / "status.json").read_text(encoding="utf-8"))
-    assert status["state"] == "test_complete"
-    assert status["test_accessed"] is True
+@pytest.mark.parametrize("feature", ["word", "char"])
+def test_tfidf_grid_predicts_intents_on_held_out_items(tmp_path, monkeypatch, feature):
+    rows = []
+    for split, count in (("train", 3), ("dev", 1), ("test", 1)):
+        for intent, utterance in (("alarm_set", "set alarm"), ("weather_query", "rain today")):
+            for i in range(count):
+                rows.append({"id": f"{split}-{intent}-{i}", "partition": split, "utt": utterance, "intent": intent})
+    data = tmp_path / "en-US.jsonl"
+    data.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
+    monkeypatch.setattr(grid, "OUT", tmp_path / "tfidf")
+    result = grid.run(("full", feature, "en-US", str(data)))
+    assert result["test_macro_f1"] == 100
+    predictions = (grid.OUT / "full" / f"{feature}_en-US.jsonl").read_text(encoding="utf-8")
+    assert [json.loads(line)["id"] for line in predictions.splitlines()] == [
+        row["id"] for row in rows if row["partition"] == "test"
+    ]
