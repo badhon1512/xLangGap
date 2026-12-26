@@ -98,6 +98,10 @@ release/predictions/                                       anonymized per-item p
 Each run directory holds `*/final/seed{42,43,44}/test_predictions.jsonl`, `test_metrics.json`, the selected
 configuration and the run manifest.
 
+The tables and figures are written by `langgap paper ...` and `langgap analysis ...`. Four tables (data statistics,
+learning-rate selection, precision comparison, TF-IDF feature sweep) and the method overview figure were made by
+hand from these outputs; no script regenerates them.
+
 ## Layout
 
 ```
