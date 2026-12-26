@@ -1,0 +1,103 @@
+{
+ "W_all": 0.27,
+ "W_ckpt": 0.46,
+ "W_random": 0.35,
+ "W_without_BC": 0.34,
+ "W_random_without_BC": 0.32,
+ "W_C_Cplus": 0.67,
+ "smallest": {
+  "hi-IN": 10,
+  "bn-BD": 6,
+  "ur-PK": 6,
+  "ml-IN": 2,
+  "kn-IN": 0,
+  "te-IN": 0,
+  "ta-IN": 0
+ },
+ "largest": {
+  "hi-IN": 0,
+  "bn-BD": 2,
+  "ur-PK": 6,
+  "ml-IN": 2,
+  "kn-IN": 2,
+  "te-IN": 1,
+  "ta-IN": 11
+ },
+ "dravidian_gt_indoaryan": 22,
+ "mean_rank_ckpt": {
+  "hi-IN": 1.12,
+  "bn-BD": 3.62,
+  "ur-PK": 5.88,
+  "ml-IN": 4.5,
+  "kn-IN": 4.38,
+  "te-IN": 3.75,
+  "ta-IN": 4.75
+ },
+ "mean_rank_random": {
+  "hi-IN": 2.69,
+  "bn-BD": 2.69,
+  "ur-PK": 3.12,
+  "ml-IN": 4.06,
+  "kn-IN": 4.44,
+  "te-IN": 4.88,
+  "ta-IN": 6.12
+ },
+ "rho_extgap_unseen_token_rate": [
+  0.39,
+  0.383
+ ],
+ "rho_extgap_type_token_ratio": [
+  0.39,
+  0.383
+ ],
+ "rho_extgap_words_per_utterance": [
+  -0.39,
+  0.383
+ ],
+ "rho_extgap_flagged_share": [
+  -0.18,
+  0.702
+ ],
+ "rho_meangap_fertility": {
+  "gemma": 0.64,
+  "qwen": 0.57,
+  "xlmr": 0.64,
+  "muril": 0.61,
+  "controlled": 0.68
+ },
+ "tokens_fig": {
+  "rho": 0.08,
+  "p": 0.54,
+  "rho_centered": -0.24,
+  "p_centered": 0.08,
+  "n": 56
+ },
+ "muril_bplus_range": [
+  3.48,
+  5.93
+ ],
+ "approved": {
+  "shrinks": 54,
+  "cases": 56,
+  "mean_full": 6.4,
+  "mean_approved": 5.28,
+  "shrink_by_language": {
+   "hi-IN": 1.85,
+   "bn-BD": 1.44,
+   "ur-PK": 0.52,
+   "ml-IN": 0.58,
+   "kn-IN": 0.22,
+   "te-IN": 1.57,
+   "ta-IN": 1.68
+  },
+  "rho_shrink_flagged": 0.93,
+  "median_within_setting_rho": 0.88,
+  "dravidian_gt_full": 8,
+  "dravidian_gt_approved": 8,
+  "W_full": 0.56,
+  "W_approved": 0.69
+ },
+ "W_clean_trained": 0.61,
+ "W_char": 0.79,
+ "char_dravidian_gt": 4
+}

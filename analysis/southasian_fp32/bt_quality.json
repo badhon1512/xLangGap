@@ -1,0 +1,44 @@
+{
+ "hi-IN": {
+  "n": 2974,
+  "chrf": 66.0,
+  "bleu": 43.7,
+  "exact_pct": 15.7
+ },
+ "bn-BD": {
+  "n": 2974,
+  "chrf": 60.2,
+  "bleu": 36.3,
+  "exact_pct": 10.1
+ },
+ "ur-PK": {
+  "n": 2974,
+  "chrf": 59.2,
+  "bleu": 35.6,
+  "exact_pct": 11.1
+ },
+ "ta-IN": {
+  "n": 2974,
+  "chrf": 59.9,
+  "bleu": 35.6,
+  "exact_pct": 11.6
+ },
+ "te-IN": {
+  "n": 2974,
+  "chrf": 64.8,
+  "bleu": 40.9,
+  "exact_pct": 16.0
+ },
+ "kn-IN": {
+  "n": 2974,
+  "chrf": 67.5,
+  "bleu": 43.3,
+  "exact_pct": 16.1
+ },
+ "ml-IN": {
+  "n": 2974,
+  "chrf": 60.0,
+  "bleu": 36.2,
+  "exact_pct": 11.0
+ }
+}

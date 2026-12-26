@@ -1,0 +1,702 @@
+{
+ "partner": {
+  "gemma": "C_plus",
+  "qwen": "C_plus",
+  "xlmr": "C_plus_cg",
+  "muril": "C_plus_cg"
+ },
+ "gap": {
+  "gemma|char|ur-PK": {
+   "point": 5.84,
+   "lo": 4.26,
+   "hi": 7.56,
+   "p_le_0": 0.0
+  },
+  "gemma|char|kn-IN": {
+   "point": 5.2,
+   "lo": 3.44,
+   "hi": 6.98,
+   "p_le_0": 0.0
+  },
+  "gemma|char|ml-IN": {
+   "point": 6.33,
+   "lo": 4.64,
+   "hi": 8.12,
+   "p_le_0": 0.0
+  },
+  "gemma|char|bn-BD": {
+   "point": 4.6,
+   "lo": 3.03,
+   "hi": 6.15,
+   "p_le_0": 0.0
+  },
+  "gemma|char|te-IN": {
+   "point": 6.22,
+   "lo": 4.32,
+   "hi": 8.08,
+   "p_le_0": 0.0
+  },
+  "gemma|char|hi-IN": {
+   "point": 3.85,
+   "lo": 2.31,
+   "hi": 5.49,
+   "p_le_0": 0.0
+  },
+  "gemma|char|ta-IN": {
+   "point": 6.28,
+   "lo": 4.38,
+   "hi": 7.92,
+   "p_le_0": 0.0
+  },
+  "gemma|char|mean": {
+   "point": 5.47,
+   "lo": 4.28,
+   "hi": 6.68,
+   "p_le_0": 0.0
+  },
+  "gemma|subword|ur-PK": {
+   "point": 6.27,
+   "lo": 4.61,
+   "hi": 8.13,
+   "p_le_0": 0.0
+  },
+  "gemma|subword|kn-IN": {
+   "point": 7.49,
+   "lo": 5.73,
+   "hi": 9.28,
+   "p_le_0": 0.0
+  },
+  "gemma|subword|ml-IN": {
+   "point": 8.32,
+   "lo": 6.58,
+   "hi": 10.17,
+   "p_le_0": 0.0
+  },
+  "gemma|subword|bn-BD": {
+   "point": 5.56,
+   "lo": 3.79,
+   "hi": 7.36,
+   "p_le_0": 0.0
+  },
+  "gemma|subword|te-IN": {
+   "point": 6.7,
+   "lo": 4.67,
+   "hi": 8.66,
+   "p_le_0": 0.0
+  },
+  "gemma|subword|hi-IN": {
+   "point": 6.08,
+   "lo": 4.51,
+   "hi": 7.95,
+   "p_le_0": 0.0
+  },
+  "gemma|subword|ta-IN": {
+   "point": 6.97,
+   "lo": 5.13,
+   "hi": 8.81,
+   "p_le_0": 0.0
+  },
+  "gemma|subword|mean": {
+   "point": 6.77,
+   "lo": 5.51,
+   "hi": 8.15,
+   "p_le_0": 0.0
+  },
+  "qwen|char|ur-PK": {
+   "point": 5.04,
+   "lo": 3.26,
+   "hi": 6.99,
+   "p_le_0": 0.0
+  },
+  "qwen|char|kn-IN": {
+   "point": 4.9,
+   "lo": 3.3,
+   "hi": 6.53,
+   "p_le_0": 0.0
+  },
+  "qwen|char|ml-IN": {
+   "point": 6.88,
+   "lo": 5.15,
+   "hi": 8.67,
+   "p_le_0": 0.0
+  },
+  "qwen|char|bn-BD": {
+   "point": 5.1,
+   "lo": 3.5,
+   "hi": 6.82,
+   "p_le_0": 0.0
+  },
+  "qwen|char|te-IN": {
+   "point": 5.48,
+   "lo": 3.76,
+   "hi": 7.11,
+   "p_le_0": 0.0
+  },
+  "qwen|char|hi-IN": {
+   "point": 4.86,
+   "lo": 3.12,
+   "hi": 6.74,
+   "p_le_0": 0.0
+  },
+  "qwen|char|ta-IN": {
+   "point": 5.97,
+   "lo": 4.03,
+   "hi": 7.68,
+   "p_le_0": 0.0
+  },
+  "qwen|char|mean": {
+   "point": 5.46,
+   "lo": 4.24,
+   "hi": 6.68,
+   "p_le_0": 0.0
+  },
+  "qwen|subword|ur-PK": {
+   "point": 6.92,
+   "lo": 5.2,
+   "hi": 8.74,
+   "p_le_0": 0.0
+  },
+  "qwen|subword|kn-IN": {
+   "point": 6.4,
+   "lo": 4.81,
+   "hi": 8.09,
+   "p_le_0": 0.0
+  },
+  "qwen|subword|ml-IN": {
+   "point": 6.91,
+   "lo": 5.32,
+   "hi": 8.66,
+   "p_le_0": 0.0
+  },
+  "qwen|subword|bn-BD": {
+   "point": 5.86,
+   "lo": 4.24,
+   "hi": 7.47,
+   "p_le_0": 0.0
+  },
+  "qwen|subword|te-IN": {
+   "point": 5.86,
+   "lo": 3.91,
+   "hi": 7.67,
+   "p_le_0": 0.0
+  },
+  "qwen|subword|hi-IN": {
+   "point": 5.36,
+   "lo": 3.69,
+   "hi": 7.01,
+   "p_le_0": 0.0
+  },
+  "qwen|subword|ta-IN": {
+   "point": 6.77,
+   "lo": 5.01,
+   "hi": 8.36,
+   "p_le_0": 0.0
+  },
+  "qwen|subword|mean": {
+   "point": 6.3,
+   "lo": 5.08,
+   "hi": 7.48,
+   "p_le_0": 0.0
+  },
+  "xlmr|char|ur-PK": {
+   "point": 0.85,
+   "lo": -1.09,
+   "hi": 2.69,
+   "p_le_0": 0.1996
+  },
+  "xlmr|char|kn-IN": {
+   "point": -0.17,
+   "lo": -2.05,
+   "hi": 1.8,
+   "p_le_0": 0.5566
+  },
+  "xlmr|char|ml-IN": {
+   "point": 1.32,
+   "lo": -0.47,
+   "hi": 3.18,
+   "p_le_0": 0.0764
+  },
+  "xlmr|char|bn-BD": {
+   "point": 0.23,
+   "lo": -1.83,
+   "hi": 2.49,
+   "p_le_0": 0.3898
+  },
+  "xlmr|char|te-IN": {
+   "point": 0.81,
+   "lo": -1.22,
+   "hi": 2.76,
+   "p_le_0": 0.2224
+  },
+  "xlmr|char|hi-IN": {
+   "point": -1.6,
+   "lo": -3.63,
+   "hi": 0.32,
+   "p_le_0": 0.949
+  },
+  "xlmr|char|ta-IN": {
+   "point": 2.74,
+   "lo": 0.79,
+   "hi": 4.54,
+   "p_le_0": 0.0036
+  },
+  "xlmr|char|mean": {
+   "point": 0.6,
+   "lo": -0.88,
+   "hi": 2.03,
+   "p_le_0": 0.2164
+  },
+  "xlmr|subword|ur-PK": {
+   "point": 7.82,
+   "lo": 6.1,
+   "hi": 9.61,
+   "p_le_0": 0.0
+  },
+  "xlmr|subword|kn-IN": {
+   "point": 7.27,
+   "lo": 5.49,
+   "hi": 9.17,
+   "p_le_0": 0.0
+  },
+  "xlmr|subword|ml-IN": {
+   "point": 8.52,
+   "lo": 6.96,
+   "hi": 10.16,
+   "p_le_0": 0.0
+  },
+  "xlmr|subword|bn-BD": {
+   "point": 6.2,
+   "lo": 4.39,
+   "hi": 8.13,
+   "p_le_0": 0.0
+  },
+  "xlmr|subword|te-IN": {
+   "point": 6.67,
+   "lo": 4.76,
+   "hi": 8.6,
+   "p_le_0": 0.0
+  },
+  "xlmr|subword|hi-IN": {
+   "point": 4.98,
+   "lo": 3.08,
+   "hi": 6.77,
+   "p_le_0": 0.0
+  },
+  "xlmr|subword|ta-IN": {
+   "point": 8.09,
+   "lo": 6.19,
+   "hi": 9.96,
+   "p_le_0": 0.0
+  },
+  "xlmr|subword|mean": {
+   "point": 7.08,
+   "lo": 5.79,
+   "hi": 8.36,
+   "p_le_0": 0.0
+  },
+  "muril|char|ur-PK": {
+   "point": 3.92,
+   "lo": 1.99,
+   "hi": 6.02,
+   "p_le_0": 0.0
+  },
+  "muril|char|kn-IN": {
+   "point": 4.61,
+   "lo": 2.9,
+   "hi": 6.22,
+   "p_le_0": 0.0
+  },
+  "muril|char|ml-IN": {
+   "point": 4.55,
+   "lo": 2.8,
+   "hi": 6.33,
+   "p_le_0": 0.0
+  },
+  "muril|char|bn-BD": {
+   "point": 3.02,
+   "lo": 1.16,
+   "hi": 4.91,
+   "p_le_0": 0.0006
+  },
+  "muril|char|te-IN": {
+   "point": 4.29,
+   "lo": 2.28,
+   "hi": 6.05,
+   "p_le_0": 0.0
+  },
+  "muril|char|hi-IN": {
+   "point": 3.22,
+   "lo": 1.57,
+   "hi": 4.81,
+   "p_le_0": 0.0002
+  },
+  "muril|char|ta-IN": {
+   "point": 4.74,
+   "lo": 2.95,
+   "hi": 6.45,
+   "p_le_0": 0.0
+  },
+  "muril|char|mean": {
+   "point": 4.05,
+   "lo": 2.78,
+   "hi": 5.24,
+   "p_le_0": 0.0
+  },
+  "muril|subword|ur-PK": {
+   "point": 4.8,
+   "lo": 2.89,
+   "hi": 6.94,
+   "p_le_0": 0.0
+  },
+  "muril|subword|kn-IN": {
+   "point": 4.86,
+   "lo": 3.13,
+   "hi": 6.79,
+   "p_le_0": 0.0
+  },
+  "muril|subword|ml-IN": {
+   "point": 6.86,
+   "lo": 5.32,
+   "hi": 8.56,
+   "p_le_0": 0.0
+  },
+  "muril|subword|bn-BD": {
+   "point": 4.43,
+   "lo": 2.64,
+   "hi": 6.49,
+   "p_le_0": 0.0
+  },
+  "muril|subword|te-IN": {
+   "point": 5.18,
+   "lo": 3.12,
+   "hi": 7.28,
+   "p_le_0": 0.0
+  },
+  "muril|subword|hi-IN": {
+   "point": 4.61,
+   "lo": 2.93,
+   "hi": 6.25,
+   "p_le_0": 0.0
+  },
+  "muril|subword|ta-IN": {
+   "point": 8.16,
+   "lo": 6.44,
+   "hi": 10.0,
+   "p_le_0": 0.0
+  },
+  "muril|subword|mean": {
+   "point": 5.56,
+   "lo": 4.31,
+   "hi": 6.91,
+   "p_le_0": 0.0
+  }
+ },
+ "diff": {
+  "gemma|ur-PK": {
+   "point": -0.43,
+   "lo": -1.84,
+   "hi": 0.88,
+   "p_le_0": 0.746
+  },
+  "gemma|kn-IN": {
+   "point": -2.29,
+   "lo": -3.74,
+   "hi": -0.78,
+   "p_le_0": 0.9982
+  },
+  "gemma|ml-IN": {
+   "point": -1.99,
+   "lo": -3.39,
+   "hi": -0.6,
+   "p_le_0": 0.9978
+  },
+  "gemma|bn-BD": {
+   "point": -0.97,
+   "lo": -2.57,
+   "hi": 0.48,
+   "p_le_0": 0.9042
+  },
+  "gemma|te-IN": {
+   "point": -0.47,
+   "lo": -2.0,
+   "hi": 1.01,
+   "p_le_0": 0.7482
+  },
+  "gemma|hi-IN": {
+   "point": -2.23,
+   "lo": -3.68,
+   "hi": -0.85,
+   "p_le_0": 0.9998
+  },
+  "gemma|ta-IN": {
+   "point": -0.69,
+   "lo": -2.31,
+   "hi": 0.74,
+   "p_le_0": 0.8444
+  },
+  "gemma|mean": {
+   "point": -1.3,
+   "lo": -2.33,
+   "hi": -0.33,
+   "p_le_0": 0.9944
+  },
+  "gemma|en_f1": {
+   "point": -1.09,
+   "lo": -2.1,
+   "hi": -0.17,
+   "p_le_0": 0.9862
+  },
+  "gemma|target_f1_mean": {
+   "point": 0.21,
+   "lo": -0.28,
+   "hi": 0.7,
+   "p_le_0": 0.1972
+  },
+  "qwen|ur-PK": {
+   "point": -1.88,
+   "lo": -3.26,
+   "hi": -0.49,
+   "p_le_0": 0.9968
+  },
+  "qwen|kn-IN": {
+   "point": -1.49,
+   "lo": -3.01,
+   "hi": -0.12,
+   "p_le_0": 0.982
+  },
+  "qwen|ml-IN": {
+   "point": -0.03,
+   "lo": -1.39,
+   "hi": 1.39,
+   "p_le_0": 0.5182
+  },
+  "qwen|bn-BD": {
+   "point": -0.76,
+   "lo": -2.12,
+   "hi": 0.63,
+   "p_le_0": 0.8558
+  },
+  "qwen|te-IN": {
+   "point": -0.38,
+   "lo": -1.82,
+   "hi": 1.12,
+   "p_le_0": 0.67
+  },
+  "qwen|hi-IN": {
+   "point": -0.51,
+   "lo": -1.93,
+   "hi": 1.06,
+   "p_le_0": 0.7116
+  },
+  "qwen|ta-IN": {
+   "point": -0.8,
+   "lo": -2.33,
+   "hi": 0.67,
+   "p_le_0": 0.8572
+  },
+  "qwen|mean": {
+   "point": -0.84,
+   "lo": -1.81,
+   "hi": 0.23,
+   "p_le_0": 0.9388
+  },
+  "qwen|en_f1": {
+   "point": -0.91,
+   "lo": -1.83,
+   "hi": 0.08,
+   "p_le_0": 0.9656
+  },
+  "qwen|target_f1_mean": {
+   "point": -0.08,
+   "lo": -0.49,
+   "hi": 0.37,
+   "p_le_0": 0.621
+  },
+  "xlmr|ur-PK": {
+   "point": -6.98,
+   "lo": -8.69,
+   "hi": -5.38,
+   "p_le_0": 1.0
+  },
+  "xlmr|kn-IN": {
+   "point": -7.44,
+   "lo": -9.38,
+   "hi": -5.58,
+   "p_le_0": 1.0
+  },
+  "xlmr|ml-IN": {
+   "point": -7.2,
+   "lo": -9.16,
+   "hi": -5.31,
+   "p_le_0": 1.0
+  },
+  "xlmr|bn-BD": {
+   "point": -5.97,
+   "lo": -7.67,
+   "hi": -4.27,
+   "p_le_0": 1.0
+  },
+  "xlmr|te-IN": {
+   "point": -5.86,
+   "lo": -7.8,
+   "hi": -3.99,
+   "p_le_0": 1.0
+  },
+  "xlmr|hi-IN": {
+   "point": -6.57,
+   "lo": -8.53,
+   "hi": -4.72,
+   "p_le_0": 1.0
+  },
+  "xlmr|ta-IN": {
+   "point": -5.35,
+   "lo": -7.53,
+   "hi": -3.28,
+   "p_le_0": 1.0
+  },
+  "xlmr|mean": {
+   "point": -6.48,
+   "lo": -7.97,
+   "hi": -5.07,
+   "p_le_0": 1.0
+  },
+  "xlmr|en_f1": {
+   "point": -10.6,
+   "lo": -12.07,
+   "hi": -9.25,
+   "p_le_0": 1.0
+  },
+  "xlmr|target_f1_mean": {
+   "point": -4.12,
+   "lo": -4.84,
+   "hi": -3.42,
+   "p_le_0": 1.0
+  },
+  "muril|ur-PK": {
+   "point": -0.88,
+   "lo": -2.18,
+   "hi": 0.28,
+   "p_le_0": 0.9344
+  },
+  "muril|kn-IN": {
+   "point": -0.26,
+   "lo": -1.83,
+   "hi": 1.08,
+   "p_le_0": 0.6964
+  },
+  "muril|ml-IN": {
+   "point": -2.31,
+   "lo": -3.87,
+   "hi": -0.94,
+   "p_le_0": 0.9988
+  },
+  "muril|bn-BD": {
+   "point": -1.41,
+   "lo": -3.28,
+   "hi": 0.06,
+   "p_le_0": 0.9682
+  },
+  "muril|te-IN": {
+   "point": -0.89,
+   "lo": -2.32,
+   "hi": 0.18,
+   "p_le_0": 0.9526
+  },
+  "muril|hi-IN": {
+   "point": -1.39,
+   "lo": -2.8,
+   "hi": -0.15,
+   "p_le_0": 0.9858
+  },
+  "muril|ta-IN": {
+   "point": -3.42,
+   "lo": -5.09,
+   "hi": -2.02,
+   "p_le_0": 1.0
+  },
+  "muril|mean": {
+   "point": -1.51,
+   "lo": -2.75,
+   "hi": -0.53,
+   "p_le_0": 0.999
+  },
+  "muril|en_f1": {
+   "point": -0.63,
+   "lo": -1.78,
+   "hi": 0.25,
+   "p_le_0": 0.927
+  },
+  "muril|target_f1_mean": {
+   "point": 0.88,
+   "lo": 0.48,
+   "hi": 1.25,
+   "p_le_0": 0.0
+  }
+ },
+ "f1": {
+  "gemma|char|en-US": 78.88,
+  "gemma|char|ur-PK": 73.04,
+  "gemma|char|kn-IN": 73.68,
+  "gemma|char|ml-IN": 72.55,
+  "gemma|char|bn-BD": 74.28,
+  "gemma|char|te-IN": 72.66,
+  "gemma|char|hi-IN": 75.03,
+  "gemma|char|ta-IN": 72.6,
+  "gemma|subword|en-US": 79.96,
+  "gemma|subword|ur-PK": 73.7,
+  "gemma|subword|kn-IN": 72.47,
+  "gemma|subword|ml-IN": 71.64,
+  "gemma|subword|bn-BD": 74.4,
+  "gemma|subword|te-IN": 73.27,
+  "gemma|subword|hi-IN": 73.88,
+  "gemma|subword|ta-IN": 73.0,
+  "qwen|char|en-US": 79.53,
+  "qwen|char|ur-PK": 74.5,
+  "qwen|char|kn-IN": 74.63,
+  "qwen|char|ml-IN": 72.65,
+  "qwen|char|bn-BD": 74.43,
+  "qwen|char|te-IN": 74.05,
+  "qwen|char|hi-IN": 74.68,
+  "qwen|char|ta-IN": 73.56,
+  "qwen|subword|en-US": 80.45,
+  "qwen|subword|ur-PK": 73.53,
+  "qwen|subword|kn-IN": 74.05,
+  "qwen|subword|ml-IN": 73.53,
+  "qwen|subword|bn-BD": 74.58,
+  "qwen|subword|te-IN": 74.58,
+  "qwen|subword|hi-IN": 75.08,
+  "qwen|subword|ta-IN": 73.67,
+  "xlmr|char|en-US": 71.36,
+  "xlmr|char|ur-PK": 70.51,
+  "xlmr|char|kn-IN": 71.53,
+  "xlmr|char|ml-IN": 70.04,
+  "xlmr|char|bn-BD": 71.13,
+  "xlmr|char|te-IN": 70.55,
+  "xlmr|char|hi-IN": 72.95,
+  "xlmr|char|ta-IN": 68.62,
+  "xlmr|subword|en-US": 81.96,
+  "xlmr|subword|ur-PK": 74.13,
+  "xlmr|subword|kn-IN": 74.69,
+  "xlmr|subword|ml-IN": 73.44,
+  "xlmr|subword|bn-BD": 75.76,
+  "xlmr|subword|te-IN": 75.29,
+  "xlmr|subword|hi-IN": 76.98,
+  "xlmr|subword|ta-IN": 73.87,
+  "muril|char|en-US": 79.42,
+  "muril|char|ur-PK": 75.5,
+  "muril|char|kn-IN": 74.81,
+  "muril|char|ml-IN": 74.87,
+  "muril|char|bn-BD": 76.4,
+  "muril|char|te-IN": 75.13,
+  "muril|char|hi-IN": 76.2,
+  "muril|char|ta-IN": 74.69,
+  "muril|subword|en-US": 80.05,
+  "muril|subword|ur-PK": 75.25,
+  "muril|subword|kn-IN": 75.18,
+  "muril|subword|ml-IN": 73.19,
+  "muril|subword|bn-BD": 75.62,
+  "muril|subword|te-IN": 74.87,
+  "muril|subword|hi-IN": 75.43,
+  "muril|subword|ta-IN": 71.89
+ }
+}

@@ -1,0 +1,967 @@
+{
+ "complexity": {
+  "en-US": {
+   "ttr": 0.066497767521196,
+   "oov": 3.5145659782126484,
+   "oov_items": 18.930733019502355,
+   "wordlen": 4.213141420614186
+  },
+  "hi-IN": {
+   "ttr": 0.07406433016105417,
+   "oov": 3.896277782736767,
+   "oov_items": 22.562205783456623,
+   "wordlen": 3.8312059269838437
+  },
+  "bn-BD": {
+   "ttr": 0.10815761448349308,
+   "oov": 6.0607747105966165,
+   "oov_items": 27.26967047747142,
+   "wordlen": 4.816006233303651
+  },
+  "ur-PK": {
+   "ttr": 0.062493221405175596,
+   "oov": 3.2917236662106704,
+   "oov_items": 20.410221923335573,
+   "wordlen": 3.559422024623803
+  },
+  "ta-IN": {
+   "ttr": 0.1692469513197252,
+   "oov": 10.412637008381688,
+   "oov_items": 38.26496301277741,
+   "wordlen": 7.251579626047711
+  },
+  "te-IN": {
+   "ttr": 0.15306122448979592,
+   "oov": 9.040009331622535,
+   "oov_items": 37.457969065232014,
+   "wordlen": 5.791671526886738
+  },
+  "kn-IN": {
+   "ttr": 0.16158644988201828,
+   "oov": 10.217226572366759,
+   "oov_items": 39.20645595158037,
+   "wordlen": 6.402121747916141
+  },
+  "ml-IN": {
+   "ttr": 0.18489505866798875,
+   "oov": 11.760508562532435,
+   "oov_items": 42.33355749831876,
+   "wordlen": 7.4822911261027505
+  },
+  "de-DE": {
+   "ttr": 0.097202214968216,
+   "oov": 5.794344473007712,
+   "oov_items": 28.681909885675857,
+   "wordlen": 5.2
+  },
+  "ru-RU": {
+   "ttr": 0.13565330418599156,
+   "oov": 8.175554397545017,
+   "oov_items": 32.91862811028917,
+   "wordlen": 5.436975276475016
+  }
+ },
+ "gaps": {
+  "gemma|A": {
+   "hi-IN": 3.51,
+   "bn-BD": 4.95,
+   "ur-PK": 8.66,
+   "ta-IN": 7.23,
+   "te-IN": 6.28,
+   "kn-IN": 8.16,
+   "ml-IN": 8.23
+  },
+  "gemma|B": {
+   "hi-IN": 6.87,
+   "bn-BD": 5.05,
+   "ur-PK": 4.61,
+   "ta-IN": 8.37,
+   "te-IN": 6.89,
+   "kn-IN": 7.39,
+   "ml-IN": 5.34
+  },
+  "gemma|C": {
+   "hi-IN": 6.16,
+   "bn-BD": 6.13,
+   "ur-PK": 5.95,
+   "ta-IN": 12.87,
+   "te-IN": 11.31,
+   "kn-IN": 10.42,
+   "ml-IN": 10.18
+  },
+  "gemma|A+": {
+   "hi-IN": 4.16,
+   "bn-BD": 3.76,
+   "ur-PK": 7.53,
+   "ta-IN": 5.14,
+   "te-IN": 5.62,
+   "kn-IN": 7.09,
+   "ml-IN": 7.24,
+   "de-DE": 6.43,
+   "ru-RU": 2.91
+  },
+  "gemma|B+": {
+   "hi-IN": 4.55,
+   "bn-BD": 3.04,
+   "ur-PK": 4.57,
+   "ta-IN": 5.75,
+   "te-IN": 3.73,
+   "kn-IN": 4.26,
+   "ml-IN": 3.38,
+   "de-DE": 4.36,
+   "ru-RU": 1.96
+  },
+  "gemma|C+": {
+   "hi-IN": 4.65,
+   "bn-BD": 4.0,
+   "ur-PK": 4.47,
+   "ta-IN": 5.53,
+   "te-IN": 6.27,
+   "kn-IN": 6.43,
+   "ml-IN": 6.84,
+   "de-DE": 4.38,
+   "ru-RU": 2.96
+  },
+  "qwen|A": {
+   "hi-IN": 5.6,
+   "bn-BD": 6.31,
+   "ur-PK": 8.55,
+   "ta-IN": 8.42,
+   "te-IN": 8.21,
+   "kn-IN": 9.42,
+   "ml-IN": 8.43
+  },
+  "qwen|B": {
+   "hi-IN": 7.32,
+   "bn-BD": 8.14,
+   "ur-PK": 6.54,
+   "ta-IN": 6.43,
+   "te-IN": 5.31,
+   "kn-IN": 6.19,
+   "ml-IN": 4.33
+  },
+  "qwen|C": {
+   "hi-IN": 7.01,
+   "bn-BD": 7.02,
+   "ur-PK": 6.56,
+   "ta-IN": 11.88,
+   "te-IN": 11.04,
+   "kn-IN": 9.32,
+   "ml-IN": 10.56
+  },
+  "qwen|A+": {
+   "hi-IN": 4.5,
+   "bn-BD": 5.4,
+   "ur-PK": 7.35,
+   "ta-IN": 5.51,
+   "te-IN": 6.85,
+   "kn-IN": 6.82,
+   "ml-IN": 7.12,
+   "de-DE": 4.73,
+   "ru-RU": 1.93
+  },
+  "qwen|B+": {
+   "hi-IN": 5.86,
+   "bn-BD": 7.43,
+   "ur-PK": 5.66,
+   "ta-IN": 6.53,
+   "te-IN": 6.06,
+   "kn-IN": 4.53,
+   "ml-IN": 3.35,
+   "de-DE": 2.97,
+   "ru-RU": 0.13
+  },
+  "qwen|C+": {
+   "hi-IN": 3.37,
+   "bn-BD": 4.77,
+   "ur-PK": 5.12,
+   "ta-IN": 6.0,
+   "te-IN": 6.02,
+   "kn-IN": 5.68,
+   "ml-IN": 5.49,
+   "de-DE": 4.38,
+   "ru-RU": 2.76
+  },
+  "xlmr|A": {
+   "hi-IN": 4.35,
+   "bn-BD": 8.51,
+   "ur-PK": 8.88,
+   "ta-IN": 8.4,
+   "te-IN": 6.99,
+   "kn-IN": 6.68,
+   "ml-IN": 7.28
+  },
+  "xlmr|B": {
+   "hi-IN": 5.38,
+   "bn-BD": 5.65,
+   "ur-PK": 4.12,
+   "ta-IN": 8.03,
+   "te-IN": 7.82,
+   "kn-IN": 6.43,
+   "ml-IN": 5.46
+  },
+  "xlmr|C": {
+   "hi-IN": 5.09,
+   "bn-BD": 4.8,
+   "ur-PK": 3.09,
+   "ta-IN": 9.37,
+   "te-IN": 8.79,
+   "kn-IN": 8.32,
+   "ml-IN": 8.04
+  },
+  "xlmr|A+": {
+   "hi-IN": 2.78,
+   "bn-BD": 5.79,
+   "ur-PK": 6.16,
+   "ta-IN": 5.64,
+   "te-IN": 4.26,
+   "kn-IN": 5.61,
+   "ml-IN": 4.7,
+   "de-DE": 2.9,
+   "ru-RU": 2.35
+  },
+  "xlmr|B+": {
+   "hi-IN": 6.36,
+   "bn-BD": 7.75,
+   "ur-PK": 7.71,
+   "ta-IN": 10.01,
+   "te-IN": 8.0,
+   "kn-IN": 6.61,
+   "ml-IN": 7.33,
+   "de-DE": 5.34,
+   "ru-RU": 4.22
+  },
+  "xlmr|C+": {
+   "hi-IN": 4.98,
+   "bn-BD": 6.2,
+   "ur-PK": 7.82,
+   "ta-IN": 8.09,
+   "te-IN": 6.67,
+   "kn-IN": 7.27,
+   "ml-IN": 8.52,
+   "de-DE": 5.23,
+   "ru-RU": 4.08
+  },
+  "muril|A": {
+   "hi-IN": 1.38,
+   "bn-BD": 3.03,
+   "ur-PK": 2.71,
+   "ta-IN": 5.71,
+   "te-IN": 4.41,
+   "kn-IN": 5.32,
+   "ml-IN": 3.02
+  },
+  "muril|B": {
+   "hi-IN": 5.19,
+   "bn-BD": 4.94,
+   "ur-PK": 3.97,
+   "ta-IN": 7.58,
+   "te-IN": 7.18,
+   "kn-IN": 7.2,
+   "ml-IN": 6.11
+  },
+  "muril|C": {
+   "hi-IN": 5.22,
+   "bn-BD": 4.52,
+   "ur-PK": 3.02,
+   "ta-IN": 8.69,
+   "te-IN": 8.92,
+   "kn-IN": 8.05,
+   "ml-IN": 7.01
+  },
+  "muril|A+": {
+   "hi-IN": 1.91,
+   "bn-BD": 3.4,
+   "ur-PK": 3.14,
+   "ta-IN": 4.51,
+   "te-IN": 3.19,
+   "kn-IN": 2.88,
+   "ml-IN": 3.06,
+   "de-DE": 39.98,
+   "ru-RU": 49.17
+  },
+  "muril|B+": {
+   "hi-IN": 4.2,
+   "bn-BD": 3.48,
+   "ur-PK": 4.66,
+   "ta-IN": 5.79,
+   "te-IN": 5.43,
+   "kn-IN": 5.93,
+   "ml-IN": 4.83,
+   "de-DE": 3.27,
+   "ru-RU": 24.63
+  },
+  "muril|C+": {
+   "hi-IN": 4.61,
+   "bn-BD": 4.43,
+   "ur-PK": 4.8,
+   "ta-IN": 8.16,
+   "te-IN": 5.18,
+   "kn-IN": 4.86,
+   "ml-IN": 6.86,
+   "de-DE": 3.29,
+   "ru-RU": 0.25
+  },
+  "tfidf|word": {
+   "hi-IN": 5.63,
+   "bn-BD": 4.41,
+   "ta-IN": 11.24,
+   "kn-IN": 8.27,
+   "ml-IN": 10.97,
+   "de-DE": 7.2
+  },
+  "tfidf|char": {
+   "hi-IN": 2.51,
+   "bn-BD": 3.26,
+   "ur-PK": 3.72,
+   "ta-IN": 2.67,
+   "te-IN": 4.23,
+   "kn-IN": 1.56,
+   "ml-IN": 2.81,
+   "de-DE": 1.02,
+   "ru-RU": -1.88
+  }
+ },
+ "spearman": {
+  "gemma|A|ttr": {
+   "rho": 0.21,
+   "p": 0.661,
+   "n": 7
+  },
+  "gemma|A|oov": {
+   "rho": 0.21,
+   "p": 0.661,
+   "n": 7
+  },
+  "gemma|A|oov_items": {
+   "rho": 0.25,
+   "p": 0.592,
+   "n": 7
+  },
+  "gemma|A|wordlen": {
+   "rho": 0.21,
+   "p": 0.661,
+   "n": 7
+  },
+  "gemma|A|fertility": {
+   "rho": 0.43,
+   "p": 0.353,
+   "n": 7
+  },
+  "gemma|B|ttr": {
+   "rho": 0.57,
+   "p": 0.201,
+   "n": 7
+  },
+  "gemma|B|oov": {
+   "rho": 0.57,
+   "p": 0.201,
+   "n": 7
+  },
+  "gemma|B|oov_items": {
+   "rho": 0.54,
+   "p": 0.235,
+   "n": 7
+  },
+  "gemma|B|wordlen": {
+   "rho": 0.57,
+   "p": 0.201,
+   "n": 7
+  },
+  "gemma|B|fertility": {
+   "rho": 0.36,
+   "p": 0.445,
+   "n": 7
+  },
+  "gemma|C|ttr": {
+   "rho": 0.71,
+   "p": 0.089,
+   "n": 7
+  },
+  "gemma|C|oov": {
+   "rho": 0.71,
+   "p": 0.089,
+   "n": 7
+  },
+  "gemma|C|oov_items": {
+   "rho": 0.64,
+   "p": 0.141,
+   "n": 7
+  },
+  "gemma|C|wordlen": {
+   "rho": 0.71,
+   "p": 0.089,
+   "n": 7
+  },
+  "gemma|C|fertility": {
+   "rho": 0.54,
+   "p": 0.236,
+   "n": 7
+  },
+  "gemma|A+|ttr": {
+   "rho": 0.07,
+   "p": 0.879,
+   "n": 9
+  },
+  "gemma|A+|oov": {
+   "rho": 0.07,
+   "p": 0.879,
+   "n": 9
+  },
+  "gemma|A+|oov_items": {
+   "rho": 0.18,
+   "p": 0.647,
+   "n": 9
+  },
+  "gemma|A+|wordlen": {
+   "rho": 0.13,
+   "p": 0.746,
+   "n": 9
+  },
+  "gemma|A+|fertility": {
+   "rho": 0.39,
+   "p": 0.397,
+   "n": 7
+  },
+  "gemma|B+|ttr": {
+   "rho": -0.23,
+   "p": 0.547,
+   "n": 9
+  },
+  "gemma|B+|oov": {
+   "rho": -0.23,
+   "p": 0.547,
+   "n": 9
+  },
+  "gemma|B+|oov_items": {
+   "rho": -0.23,
+   "p": 0.546,
+   "n": 9
+  },
+  "gemma|B+|wordlen": {
+   "rho": -0.17,
+   "p": 0.676,
+   "n": 9
+  },
+  "gemma|B+|fertility": {
+   "rho": -0.39,
+   "p": 0.39,
+   "n": 7
+  },
+  "gemma|C+|ttr": {
+   "rho": 0.63,
+   "p": 0.076,
+   "n": 9
+  },
+  "gemma|C+|oov": {
+   "rho": 0.63,
+   "p": 0.076,
+   "n": 9
+  },
+  "gemma|C+|oov_items": {
+   "rho": 0.68,
+   "p": 0.05,
+   "n": 9
+  },
+  "gemma|C+|wordlen": {
+   "rho": 0.65,
+   "p": 0.067,
+   "n": 9
+  },
+  "gemma|C+|fertility": {
+   "rho": 0.86,
+   "p": 0.024,
+   "n": 7
+  },
+  "qwen|A|ttr": {
+   "rho": 0.29,
+   "p": 0.559,
+   "n": 7
+  },
+  "qwen|A|oov": {
+   "rho": 0.29,
+   "p": 0.559,
+   "n": 7
+  },
+  "qwen|A|oov_items": {
+   "rho": 0.39,
+   "p": 0.397,
+   "n": 7
+  },
+  "qwen|A|wordlen": {
+   "rho": 0.29,
+   "p": 0.559,
+   "n": 7
+  },
+  "qwen|A|fertility": {
+   "rho": 0.36,
+   "p": 0.446,
+   "n": 7
+  },
+  "qwen|B|ttr": {
+   "rho": -0.71,
+   "p": 0.091,
+   "n": 7
+  },
+  "qwen|B|oov": {
+   "rho": -0.71,
+   "p": 0.091,
+   "n": 7
+  },
+  "qwen|B|oov_items": {
+   "rho": -0.75,
+   "p": 0.068,
+   "n": 7
+  },
+  "qwen|B|wordlen": {
+   "rho": -0.71,
+   "p": 0.091,
+   "n": 7
+  },
+  "qwen|B|fertility": {
+   "rho": -0.82,
+   "p": 0.035,
+   "n": 7
+  },
+  "qwen|C|ttr": {
+   "rho": 0.82,
+   "p": 0.033,
+   "n": 7
+  },
+  "qwen|C|oov": {
+   "rho": 0.82,
+   "p": 0.033,
+   "n": 7
+  },
+  "qwen|C|oov_items": {
+   "rho": 0.71,
+   "p": 0.088,
+   "n": 7
+  },
+  "qwen|C|wordlen": {
+   "rho": 0.82,
+   "p": 0.033,
+   "n": 7
+  },
+  "qwen|C|fertility": {
+   "rho": 0.68,
+   "p": 0.109,
+   "n": 7
+  },
+  "qwen|A+|ttr": {
+   "rho": 0.23,
+   "p": 0.555,
+   "n": 9
+  },
+  "qwen|A+|oov": {
+   "rho": 0.23,
+   "p": 0.555,
+   "n": 9
+  },
+  "qwen|A+|oov_items": {
+   "rho": 0.23,
+   "p": 0.559,
+   "n": 9
+  },
+  "qwen|A+|wordlen": {
+   "rho": 0.22,
+   "p": 0.583,
+   "n": 9
+  },
+  "qwen|A+|fertility": {
+   "rho": 0.21,
+   "p": 0.666,
+   "n": 7
+  },
+  "qwen|B+|ttr": {
+   "rho": 0.0,
+   "p": 1.0,
+   "n": 9
+  },
+  "qwen|B+|oov": {
+   "rho": 0.0,
+   "p": 1.0,
+   "n": 9
+  },
+  "qwen|B+|oov_items": {
+   "rho": -0.18,
+   "p": 0.639,
+   "n": 9
+  },
+  "qwen|B+|wordlen": {
+   "rho": -0.12,
+   "p": 0.774,
+   "n": 9
+  },
+  "qwen|B+|fertility": {
+   "rho": -0.43,
+   "p": 0.353,
+   "n": 7
+  },
+  "qwen|C+|ttr": {
+   "rho": 0.58,
+   "p": 0.106,
+   "n": 9
+  },
+  "qwen|C+|oov": {
+   "rho": 0.58,
+   "p": 0.106,
+   "n": 9
+  },
+  "qwen|C+|oov_items": {
+   "rho": 0.55,
+   "p": 0.132,
+   "n": 9
+  },
+  "qwen|C+|wordlen": {
+   "rho": 0.57,
+   "p": 0.12,
+   "n": 9
+  },
+  "qwen|C+|fertility": {
+   "rho": 0.57,
+   "p": 0.2,
+   "n": 7
+  },
+  "xlmr|A|ttr": {
+   "rho": -0.18,
+   "p": 0.712,
+   "n": 7
+  },
+  "xlmr|A|oov": {
+   "rho": -0.18,
+   "p": 0.712,
+   "n": 7
+  },
+  "xlmr|A|oov_items": {
+   "rho": -0.29,
+   "p": 0.553,
+   "n": 7
+  },
+  "xlmr|A|wordlen": {
+   "rho": -0.18,
+   "p": 0.712,
+   "n": 7
+  },
+  "xlmr|A|fertility": {
+   "rho": -0.29,
+   "p": 0.553,
+   "n": 7
+  },
+  "xlmr|B|ttr": {
+   "rho": 0.61,
+   "p": 0.165,
+   "n": 7
+  },
+  "xlmr|B|oov": {
+   "rho": 0.61,
+   "p": 0.165,
+   "n": 7
+  },
+  "xlmr|B|oov_items": {
+   "rho": 0.54,
+   "p": 0.237,
+   "n": 7
+  },
+  "xlmr|B|wordlen": {
+   "rho": 0.61,
+   "p": 0.165,
+   "n": 7
+  },
+  "xlmr|B|fertility": {
+   "rho": 0.54,
+   "p": 0.237,
+   "n": 7
+  },
+  "xlmr|C|ttr": {
+   "rho": 0.71,
+   "p": 0.089,
+   "n": 7
+  },
+  "xlmr|C|oov": {
+   "rho": 0.71,
+   "p": 0.089,
+   "n": 7
+  },
+  "xlmr|C|oov_items": {
+   "rho": 0.64,
+   "p": 0.141,
+   "n": 7
+  },
+  "xlmr|C|wordlen": {
+   "rho": 0.71,
+   "p": 0.089,
+   "n": 7
+  },
+  "xlmr|C|fertility": {
+   "rho": 0.64,
+   "p": 0.141,
+   "n": 7
+  },
+  "xlmr|A+|ttr": {
+   "rho": 0.02,
+   "p": 0.981,
+   "n": 9
+  },
+  "xlmr|A+|oov": {
+   "rho": 0.02,
+   "p": 0.981,
+   "n": 9
+  },
+  "xlmr|A+|oov_items": {
+   "rho": -0.08,
+   "p": 0.841,
+   "n": 9
+  },
+  "xlmr|A+|wordlen": {
+   "rho": -0.07,
+   "p": 0.881,
+   "n": 9
+  },
+  "xlmr|A+|fertility": {
+   "rho": -0.25,
+   "p": 0.592,
+   "n": 7
+  },
+  "xlmr|B+|ttr": {
+   "rho": 0.32,
+   "p": 0.407,
+   "n": 9
+  },
+  "xlmr|B+|oov": {
+   "rho": 0.32,
+   "p": 0.407,
+   "n": 9
+  },
+  "xlmr|B+|oov_items": {
+   "rho": 0.15,
+   "p": 0.708,
+   "n": 9
+  },
+  "xlmr|B+|wordlen": {
+   "rho": 0.23,
+   "p": 0.549,
+   "n": 9
+  },
+  "xlmr|B+|fertility": {
+   "rho": 0.04,
+   "p": 0.963,
+   "n": 7
+  },
+  "xlmr|C+|ttr": {
+   "rho": 0.55,
+   "p": 0.135,
+   "n": 9
+  },
+  "xlmr|C+|oov": {
+   "rho": 0.55,
+   "p": 0.135,
+   "n": 9
+  },
+  "xlmr|C+|oov_items": {
+   "rho": 0.5,
+   "p": 0.177,
+   "n": 9
+  },
+  "xlmr|C+|wordlen": {
+   "rho": 0.53,
+   "p": 0.149,
+   "n": 9
+  },
+  "xlmr|C+|fertility": {
+   "rho": 0.57,
+   "p": 0.197,
+   "n": 7
+  },
+  "muril|A|ttr": {
+   "rho": 0.61,
+   "p": 0.162,
+   "n": 7
+  },
+  "muril|A|oov": {
+   "rho": 0.61,
+   "p": 0.162,
+   "n": 7
+  },
+  "muril|A|oov_items": {
+   "rho": 0.57,
+   "p": 0.199,
+   "n": 7
+  },
+  "muril|A|wordlen": {
+   "rho": 0.61,
+   "p": 0.162,
+   "n": 7
+  },
+  "muril|A|fertility": {
+   "rho": 0.5,
+   "p": 0.267,
+   "n": 7
+  },
+  "muril|B|ttr": {
+   "rho": 0.75,
+   "p": 0.068,
+   "n": 7
+  },
+  "muril|B|oov": {
+   "rho": 0.75,
+   "p": 0.068,
+   "n": 7
+  },
+  "muril|B|oov_items": {
+   "rho": 0.71,
+   "p": 0.09,
+   "n": 7
+  },
+  "muril|B|wordlen": {
+   "rho": 0.75,
+   "p": 0.068,
+   "n": 7
+  },
+  "muril|B|fertility": {
+   "rho": 0.54,
+   "p": 0.235,
+   "n": 7
+  },
+  "muril|C|ttr": {
+   "rho": 0.64,
+   "p": 0.14,
+   "n": 7
+  },
+  "muril|C|oov": {
+   "rho": 0.64,
+   "p": 0.14,
+   "n": 7
+  },
+  "muril|C|oov_items": {
+   "rho": 0.61,
+   "p": 0.169,
+   "n": 7
+  },
+  "muril|C|wordlen": {
+   "rho": 0.64,
+   "p": 0.14,
+   "n": 7
+  },
+  "muril|C|fertility": {
+   "rho": 0.64,
+   "p": 0.136,
+   "n": 7
+  },
+  "muril|A+|ttr": {
+   "rho": 0.02,
+   "p": 0.981,
+   "n": 9
+  },
+  "muril|A+|oov": {
+   "rho": 0.02,
+   "p": 0.981,
+   "n": 9
+  },
+  "muril|A+|oov_items": {
+   "rho": -0.03,
+   "p": 0.949,
+   "n": 9
+  },
+  "muril|A+|wordlen": {
+   "rho": 0.05,
+   "p": 0.908,
+   "n": 9
+  },
+  "muril|A+|fertility": {
+   "rho": 0.14,
+   "p": 0.778,
+   "n": 7
+  },
+  "muril|B+|ttr": {
+   "rho": 0.57,
+   "p": 0.121,
+   "n": 9
+  },
+  "muril|B+|oov": {
+   "rho": 0.57,
+   "p": 0.121,
+   "n": 9
+  },
+  "muril|B+|oov_items": {
+   "rho": 0.57,
+   "p": 0.121,
+   "n": 9
+  },
+  "muril|B+|wordlen": {
+   "rho": 0.55,
+   "p": 0.133,
+   "n": 9
+  },
+  "muril|B+|fertility": {
+   "rho": 0.57,
+   "p": 0.199,
+   "n": 7
+  },
+  "muril|C+|ttr": {
+   "rho": 0.65,
+   "p": 0.067,
+   "n": 9
+  },
+  "muril|C+|oov": {
+   "rho": 0.65,
+   "p": 0.067,
+   "n": 9
+  },
+  "muril|C+|oov_items": {
+   "rho": 0.58,
+   "p": 0.106,
+   "n": 9
+  },
+  "muril|C+|wordlen": {
+   "rho": 0.63,
+   "p": 0.075,
+   "n": 9
+  },
+  "muril|C+|fertility": {
+   "rho": 0.68,
+   "p": 0.11,
+   "n": 7
+  },
+  "tfidf|word|ttr": {
+   "rho": 0.77,
+   "p": 0.104,
+   "n": 6
+  },
+  "tfidf|word|oov": {
+   "rho": 0.77,
+   "p": 0.104,
+   "n": 6
+  },
+  "tfidf|word|oov_items": {
+   "rho": 0.77,
+   "p": 0.103,
+   "n": 6
+  },
+  "tfidf|word|wordlen": {
+   "rho": 0.89,
+   "p": 0.034,
+   "n": 6
+  },
+  "tfidf|char|ttr": {
+   "rho": -0.02,
+   "p": 0.982,
+   "n": 9
+  },
+  "tfidf|char|oov": {
+   "rho": -0.02,
+   "p": 0.982,
+   "n": 9
+  },
+  "tfidf|char|oov_items": {
+   "rho": -0.13,
+   "p": 0.747,
+   "n": 9
+  },
+  "tfidf|char|wordlen": {
+   "rho": -0.1,
+   "p": 0.812,
+   "n": 9
+  }
+ }
+}
