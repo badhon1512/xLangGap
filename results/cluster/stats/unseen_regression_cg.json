@@ -1,0 +1,855 @@
+{
+ "bootstrap_samples": 2000,
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "outcome": "100*(acc_EN - acc_target), item level",
+ "covariates": [
+  "unseen",
+  "unseen_en",
+  "rare_intent",
+  "mid_intent",
+  "flagged",
+  "log_words_target",
+  "log_words_en"
+ ],
+ "association": {
+  "ur-PK": {
+   "unseen_pct": 20.4,
+   "flagged_pct_unseen": 7.6,
+   "flagged_pct_seen": 4.3,
+   "rare_pct_unseen": 7.2,
+   "rare_pct_seen": 11.9,
+   "mean_words_unseen": 9.01,
+   "mean_words_seen": 7.57
+  },
+  "kn-IN": {
+   "unseen_pct": 39.2,
+   "flagged_pct_unseen": 10.9,
+   "flagged_pct_seen": 5.1,
+   "rare_pct_unseen": 7.4,
+   "rare_pct_seen": 13.2,
+   "mean_words_unseen": 6.0,
+   "mean_words_seen": 4.89
+  },
+  "ml-IN": {
+   "unseen_pct": 42.3,
+   "flagged_pct_unseen": 26.0,
+   "flagged_pct_seen": 15.4,
+   "rare_pct_unseen": 9.3,
+   "rare_pct_seen": 12.1,
+   "mean_words_unseen": 5.77,
+   "mean_words_seen": 4.75
+  },
+  "bn-BD": {
+   "unseen_pct": 27.3,
+   "flagged_pct_unseen": 41.3,
+   "flagged_pct_seen": 25.6,
+   "rare_pct_unseen": 7.3,
+   "rare_pct_seen": 12.3,
+   "mean_words_unseen": 7.13,
+   "mean_words_seen": 5.63
+  },
+  "te-IN": {
+   "unseen_pct": 37.5,
+   "flagged_pct_unseen": 48.7,
+   "flagged_pct_seen": 38.4,
+   "rare_pct_unseen": 9.2,
+   "rare_pct_seen": 11.9,
+   "mean_words_unseen": 6.4,
+   "mean_words_seen": 5.39
+  },
+  "hi-IN": {
+   "unseen_pct": 22.6,
+   "flagged_pct_unseen": 57.8,
+   "flagged_pct_seen": 44.9,
+   "rare_pct_unseen": 7.2,
+   "rare_pct_seen": 12.0,
+   "mean_words_unseen": 8.81,
+   "mean_words_seen": 7.16
+  },
+  "ta-IN": {
+   "unseen_pct": 38.3,
+   "flagged_pct_unseen": 57.1,
+   "flagged_pct_seen": 44.1,
+   "rare_pct_unseen": 9.2,
+   "rare_pct_seen": 12.0,
+   "mean_words_unseen": 5.91,
+   "mean_words_seen": 4.79
+  }
+ },
+ "pooled": {
+  "gemma|A": {
+   "unadjusted": {
+    "unseen": {
+     "point": 5.27,
+     "low": 4.14,
+     "high": 6.44,
+     "significant": true
+    }
+   },
+   "adjusted": {
+    "unseen": {
+     "point": 6.51,
+     "low": 5.41,
+     "high": 7.68,
+     "significant": true
+    },
+    "unseen_en": {
+     "point": -1.6,
+     "low": -3.58,
+     "high": 0.49,
+     "significant": false
+    },
+    "rare_intent": {
+     "point": 4.33,
+     "low": 2.0,
+     "high": 6.68,
+     "significant": true
+    },
+    "mid_intent": {
+     "point": 0.99,
+     "low": -0.66,
+     "high": 2.67,
+     "significant": false
+    },
+    "flagged": {
+     "point": 2.96,
+     "low": 1.99,
+     "high": 3.89,
+     "significant": true
+    },
+    "log_words_target": {
+     "point": -3.69,
+     "low": -6.03,
+     "high": -1.5,
+     "significant": true
+    },
+    "log_words_en": {
+     "point": -0.69,
+     "low": -3.2,
+     "high": 1.77,
+     "significant": false
+    }
+   }
+  },
+  "gemma|A_plus": {
+   "unadjusted": {
+    "unseen": {
+     "point": 5.28,
+     "low": 4.12,
+     "high": 6.45,
+     "significant": true
+    }
+   },
+   "adjusted": {
+    "unseen": {
+     "point": 6.29,
+     "low": 5.14,
+     "high": 7.47,
+     "significant": true
+    },
+    "unseen_en": {
+     "point": -1.29,
+     "low": -3.28,
+     "high": 0.87,
+     "significant": false
+    },
+    "rare_intent": {
+     "point": 3.67,
+     "low": 1.5,
+     "high": 6.06,
+     "significant": true
+    },
+    "mid_intent": {
+     "point": 3.01,
+     "low": 1.39,
+     "high": 4.65,
+     "significant": true
+    },
+    "flagged": {
+     "point": 3.35,
+     "low": 2.33,
+     "high": 4.28,
+     "significant": true
+    },
+    "log_words_target": {
+     "point": -3.37,
+     "low": -5.55,
+     "high": -1.27,
+     "significant": true
+    },
+    "log_words_en": {
+     "point": -0.28,
+     "low": -2.59,
+     "high": 2.05,
+     "significant": false
+    }
+   }
+  },
+  "gemma|B_plus": {
+   "unadjusted": {
+    "unseen": {
+     "point": 3.99,
+     "low": 2.6,
+     "high": 5.47,
+     "significant": true
+    }
+   },
+   "adjusted": {
+    "unseen": {
+     "point": 6.42,
+     "low": 4.97,
+     "high": 7.96,
+     "significant": true
+    },
+    "unseen_en": {
+     "point": -7.43,
+     "low": -10.15,
+     "high": -4.65,
+     "significant": true
+    },
+    "rare_intent": {
+     "point": 3.64,
+     "low": 0.62,
+     "high": 6.67,
+     "significant": true
+    },
+    "mid_intent": {
+     "point": 0.19,
+     "low": -2.04,
+     "high": 2.43,
+     "significant": false
+    },
+    "flagged": {
+     "point": 3.87,
+     "low": 2.63,
+     "high": 5.08,
+     "significant": true
+    },
+    "log_words_target": {
+     "point": -0.21,
+     "low": -3.13,
+     "high": 2.76,
+     "significant": false
+    },
+    "log_words_en": {
+     "point": -1.53,
+     "low": -4.73,
+     "high": 1.59,
+     "significant": false
+    }
+   }
+  },
+  "gemma|C_plus": {
+   "unadjusted": {
+    "unseen": {
+     "point": 6.82,
+     "low": 5.42,
+     "high": 8.28,
+     "significant": true
+    }
+   },
+   "adjusted": {
+    "unseen": {
+     "point": 9.27,
+     "low": 7.82,
+     "high": 10.7,
+     "significant": true
+    },
+    "unseen_en": {
+     "point": -6.94,
+     "low": -9.32,
+     "high": -4.36,
+     "significant": true
+    },
+    "rare_intent": {
+     "point": 3.39,
+     "low": 0.56,
+     "high": 6.3,
+     "significant": true
+    },
+    "mid_intent": {
+     "point": 0.13,
+     "low": -1.98,
+     "high": 2.16,
+     "significant": false
+    },
+    "flagged": {
+     "point": 3.52,
+     "low": 2.38,
+     "high": 4.61,
+     "significant": true
+    },
+    "log_words_target": {
+     "point": -0.99,
+     "low": -3.58,
+     "high": 1.69,
+     "significant": false
+    },
+    "log_words_en": {
+     "point": -1.5,
+     "low": -4.32,
+     "high": 1.39,
+     "significant": false
+    }
+   }
+  },
+  "qwen|A": {
+   "unadjusted": {
+    "unseen": {
+     "point": 7.86,
+     "low": 6.67,
+     "high": 9.14,
+     "significant": true
+    }
+   },
+   "adjusted": {
+    "unseen": {
+     "point": 7.73,
+     "low": 6.53,
+     "high": 8.95,
+     "significant": true
+    },
+    "unseen_en": {
+     "point": 1.26,
+     "low": -0.73,
+     "high": 3.38,
+     "significant": false
+    },
+    "rare_intent": {
+     "point": 5.46,
+     "low": 3.0,
+     "high": 8.13,
+     "significant": true
+    },
+    "mid_intent": {
+     "point": 2.41,
+     "low": 0.64,
+     "high": 4.17,
+     "significant": true
+    },
+    "flagged": {
+     "point": 2.84,
+     "low": 1.85,
+     "high": 3.88,
+     "significant": true
+    },
+    "log_words_target": {
+     "point": -3.45,
+     "low": -5.86,
+     "high": -1.08,
+     "significant": true
+    },
+    "log_words_en": {
+     "point": 1.81,
+     "low": -0.89,
+     "high": 4.39,
+     "significant": false
+    }
+   }
+  },
+  "qwen|A_plus": {
+   "unadjusted": {
+    "unseen": {
+     "point": 6.68,
+     "low": 5.46,
+     "high": 7.94,
+     "significant": true
+    }
+   },
+   "adjusted": {
+    "unseen": {
+     "point": 6.65,
+     "low": 5.47,
+     "high": 7.9,
+     "significant": true
+    },
+    "unseen_en": {
+     "point": 0.35,
+     "low": -1.7,
+     "high": 2.43,
+     "significant": false
+    },
+    "rare_intent": {
+     "point": 4.11,
+     "low": 1.65,
+     "high": 6.87,
+     "significant": true
+    },
+    "mid_intent": {
+     "point": 2.56,
+     "low": 0.8,
+     "high": 4.27,
+     "significant": true
+    },
+    "flagged": {
+     "point": 2.31,
+     "low": 1.29,
+     "high": 3.3,
+     "significant": true
+    },
+    "log_words_target": {
+     "point": -3.02,
+     "low": -5.45,
+     "high": -0.68,
+     "significant": true
+    },
+    "log_words_en": {
+     "point": 2.33,
+     "low": -0.39,
+     "high": 5.02,
+     "significant": false
+    }
+   }
+  },
+  "qwen|B_plus": {
+   "unadjusted": {
+    "unseen": {
+     "point": 4.25,
+     "low": 2.79,
+     "high": 5.72,
+     "significant": true
+    }
+   },
+   "adjusted": {
+    "unseen": {
+     "point": 6.24,
+     "low": 4.74,
+     "high": 7.68,
+     "significant": true
+    },
+    "unseen_en": {
+     "point": -6.58,
+     "low": -9.27,
+     "high": -3.94,
+     "significant": true
+    },
+    "rare_intent": {
+     "point": 3.07,
+     "low": -0.33,
+     "high": 6.26,
+     "significant": false
+    },
+    "mid_intent": {
+     "point": -0.54,
+     "low": -2.76,
+     "high": 1.72,
+     "significant": false
+    },
+    "flagged": {
+     "point": 3.82,
+     "low": 2.63,
+     "high": 5.04,
+     "significant": true
+    },
+    "log_words_target": {
+     "point": -0.88,
+     "low": -3.76,
+     "high": 2.04,
+     "significant": false
+    },
+    "log_words_en": {
+     "point": -0.39,
+     "low": -3.6,
+     "high": 2.71,
+     "significant": false
+    }
+   }
+  },
+  "qwen|C_plus": {
+   "unadjusted": {
+    "unseen": {
+     "point": 4.74,
+     "low": 3.36,
+     "high": 6.17,
+     "significant": true
+    }
+   },
+   "adjusted": {
+    "unseen": {
+     "point": 7.2,
+     "low": 5.83,
+     "high": 8.65,
+     "significant": true
+    },
+    "unseen_en": {
+     "point": -6.51,
+     "low": -8.95,
+     "high": -4.0,
+     "significant": true
+    },
+    "rare_intent": {
+     "point": 3.47,
+     "low": 0.53,
+     "high": 6.54,
+     "significant": true
+    },
+    "mid_intent": {
+     "point": 1.14,
+     "low": -0.78,
+     "high": 3.08,
+     "significant": false
+    },
+    "flagged": {
+     "point": 3.45,
+     "low": 2.34,
+     "high": 4.6,
+     "significant": true
+    },
+    "log_words_target": {
+     "point": 0.58,
+     "low": -2.07,
+     "high": 3.27,
+     "significant": false
+    },
+    "log_words_en": {
+     "point": -3.31,
+     "low": -6.37,
+     "high": -0.52,
+     "significant": true
+    }
+   }
+  }
+ },
+ "per_language": {
+  "gemma|A|ur-PK": {
+   "point": 9.59,
+   "low": 6.59,
+   "high": 12.58,
+   "significant": true
+  },
+  "gemma|A|kn-IN": {
+   "point": 5.47,
+   "low": 3.21,
+   "high": 7.9,
+   "significant": true
+  },
+  "gemma|A|ml-IN": {
+   "point": 7.04,
+   "low": 4.76,
+   "high": 9.47,
+   "significant": true
+  },
+  "gemma|A|bn-BD": {
+   "point": 4.89,
+   "low": 2.37,
+   "high": 7.42,
+   "significant": true
+  },
+  "gemma|A|te-IN": {
+   "point": 5.04,
+   "low": 2.48,
+   "high": 7.62,
+   "significant": true
+  },
+  "gemma|A|hi-IN": {
+   "point": 6.89,
+   "low": 4.03,
+   "high": 9.8,
+   "significant": true
+  },
+  "gemma|A|ta-IN": {
+   "point": 7.24,
+   "low": 4.88,
+   "high": 9.6,
+   "significant": true
+  },
+  "gemma|A_plus|ur-PK": {
+   "point": 9.65,
+   "low": 6.53,
+   "high": 12.75,
+   "significant": true
+  },
+  "gemma|A_plus|kn-IN": {
+   "point": 6.04,
+   "low": 3.82,
+   "high": 8.39,
+   "significant": true
+  },
+  "gemma|A_plus|ml-IN": {
+   "point": 7.12,
+   "low": 4.82,
+   "high": 9.49,
+   "significant": true
+  },
+  "gemma|A_plus|bn-BD": {
+   "point": 4.17,
+   "low": 1.49,
+   "high": 6.76,
+   "significant": true
+  },
+  "gemma|A_plus|te-IN": {
+   "point": 4.47,
+   "low": 2.2,
+   "high": 6.86,
+   "significant": true
+  },
+  "gemma|A_plus|hi-IN": {
+   "point": 6.13,
+   "low": 3.32,
+   "high": 9.05,
+   "significant": true
+  },
+  "gemma|A_plus|ta-IN": {
+   "point": 7.02,
+   "low": 4.6,
+   "high": 9.43,
+   "significant": true
+  },
+  "gemma|B_plus|ur-PK": {
+   "point": 9.19,
+   "low": 5.56,
+   "high": 12.84,
+   "significant": true
+  },
+  "gemma|B_plus|kn-IN": {
+   "point": 4.26,
+   "low": 1.43,
+   "high": 7.17,
+   "significant": true
+  },
+  "gemma|B_plus|ml-IN": {
+   "point": 5.4,
+   "low": 2.69,
+   "high": 8.21,
+   "significant": true
+  },
+  "gemma|B_plus|bn-BD": {
+   "point": 5.62,
+   "low": 2.33,
+   "high": 8.85,
+   "significant": true
+  },
+  "gemma|B_plus|te-IN": {
+   "point": 4.91,
+   "low": 2.0,
+   "high": 7.9,
+   "significant": true
+  },
+  "gemma|B_plus|hi-IN": {
+   "point": 9.37,
+   "low": 5.68,
+   "high": 13.05,
+   "significant": true
+  },
+  "gemma|B_plus|ta-IN": {
+   "point": 7.42,
+   "low": 4.54,
+   "high": 10.35,
+   "significant": true
+  },
+  "gemma|C_plus|ur-PK": {
+   "point": 10.84,
+   "low": 7.4,
+   "high": 14.43,
+   "significant": true
+  },
+  "gemma|C_plus|kn-IN": {
+   "point": 6.54,
+   "low": 3.58,
+   "high": 9.4,
+   "significant": true
+  },
+  "gemma|C_plus|ml-IN": {
+   "point": 9.22,
+   "low": 6.73,
+   "high": 11.86,
+   "significant": true
+  },
+  "gemma|C_plus|bn-BD": {
+   "point": 7.9,
+   "low": 4.98,
+   "high": 10.91,
+   "significant": true
+  },
+  "gemma|C_plus|te-IN": {
+   "point": 8.58,
+   "low": 5.84,
+   "high": 11.41,
+   "significant": true
+  },
+  "gemma|C_plus|hi-IN": {
+   "point": 13.7,
+   "low": 10.16,
+   "high": 17.34,
+   "significant": true
+  },
+  "gemma|C_plus|ta-IN": {
+   "point": 9.54,
+   "low": 6.76,
+   "high": 12.46,
+   "significant": true
+  },
+  "qwen|A|ur-PK": {
+   "point": 7.98,
+   "low": 5.08,
+   "high": 11.04,
+   "significant": true
+  },
+  "qwen|A|kn-IN": {
+   "point": 7.73,
+   "low": 5.24,
+   "high": 10.34,
+   "significant": true
+  },
+  "qwen|A|ml-IN": {
+   "point": 8.74,
+   "low": 6.44,
+   "high": 11.21,
+   "significant": true
+  },
+  "qwen|A|bn-BD": {
+   "point": 6.54,
+   "low": 4.01,
+   "high": 9.1,
+   "significant": true
+  },
+  "qwen|A|te-IN": {
+   "point": 6.18,
+   "low": 3.73,
+   "high": 8.67,
+   "significant": true
+  },
+  "qwen|A|hi-IN": {
+   "point": 7.4,
+   "low": 4.63,
+   "high": 10.09,
+   "significant": true
+  },
+  "qwen|A|ta-IN": {
+   "point": 9.35,
+   "low": 6.75,
+   "high": 11.94,
+   "significant": true
+  },
+  "qwen|A_plus|ur-PK": {
+   "point": 7.74,
+   "low": 4.77,
+   "high": 10.69,
+   "significant": true
+  },
+  "qwen|A_plus|kn-IN": {
+   "point": 6.89,
+   "low": 4.39,
+   "high": 9.4,
+   "significant": true
+  },
+  "qwen|A_plus|ml-IN": {
+   "point": 7.54,
+   "low": 5.31,
+   "high": 9.93,
+   "significant": true
+  },
+  "qwen|A_plus|bn-BD": {
+   "point": 5.7,
+   "low": 3.09,
+   "high": 8.38,
+   "significant": true
+  },
+  "qwen|A_plus|te-IN": {
+   "point": 4.36,
+   "low": 2.13,
+   "high": 6.67,
+   "significant": true
+  },
+  "qwen|A_plus|hi-IN": {
+   "point": 6.9,
+   "low": 4.02,
+   "high": 9.98,
+   "significant": true
+  },
+  "qwen|A_plus|ta-IN": {
+   "point": 7.56,
+   "low": 5.09,
+   "high": 10.14,
+   "significant": true
+  },
+  "qwen|B_plus|ur-PK": {
+   "point": 8.58,
+   "low": 4.82,
+   "high": 12.25,
+   "significant": true
+  },
+  "qwen|B_plus|kn-IN": {
+   "point": 5.29,
+   "low": 2.47,
+   "high": 8.21,
+   "significant": true
+  },
+  "qwen|B_plus|ml-IN": {
+   "point": 5.48,
+   "low": 2.85,
+   "high": 8.24,
+   "significant": true
+  },
+  "qwen|B_plus|bn-BD": {
+   "point": 6.59,
+   "low": 2.96,
+   "high": 10.05,
+   "significant": true
+  },
+  "qwen|B_plus|te-IN": {
+   "point": 3.88,
+   "low": 0.99,
+   "high": 6.74,
+   "significant": true
+  },
+  "qwen|B_plus|hi-IN": {
+   "point": 11.98,
+   "low": 8.25,
+   "high": 15.54,
+   "significant": true
+  },
+  "qwen|B_plus|ta-IN": {
+   "point": 4.46,
+   "low": 1.35,
+   "high": 7.37,
+   "significant": true
+  },
+  "qwen|C_plus|ur-PK": {
+   "point": 8.75,
+   "low": 5.27,
+   "high": 12.25,
+   "significant": true
+  },
+  "qwen|C_plus|kn-IN": {
+   "point": 6.49,
+   "low": 3.65,
+   "high": 9.28,
+   "significant": true
+  },
+  "qwen|C_plus|ml-IN": {
+   "point": 6.6,
+   "low": 3.84,
+   "high": 9.48,
+   "significant": true
+  },
+  "qwen|C_plus|bn-BD": {
+   "point": 6.11,
+   "low": 3.06,
+   "high": 9.13,
+   "significant": true
+  },
+  "qwen|C_plus|te-IN": {
+   "point": 4.2,
+   "low": 1.39,
+   "high": 7.06,
+   "significant": true
+  },
+  "qwen|C_plus|hi-IN": {
+   "point": 11.21,
+   "low": 7.66,
+   "high": 14.72,
+   "significant": true
+  },
+  "qwen|C_plus|ta-IN": {
+   "point": 8.36,
+   "low": 5.41,
+   "high": 11.22,
+   "significant": true
+  }
+ }
+}
