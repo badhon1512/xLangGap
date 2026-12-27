@@ -133,13 +133,15 @@ def contrast(sc) -> dict:
 
 
 def main() -> None:
+    bg.PAPER = "--cg" in sys.argv  # rerun on the paper's main-grid runs; writes <name>_cg.json
     rng = np.random.default_rng(bg.SEED + 71)
     ref = bg.read(bg.ROOT / "results/cluster/tfidf/full" / f"word_{EN}.jsonl")
     ids = sorted(ref)
     sc = bg.Scorer(ids, [ref[i][0] for i in ids], rng)
     labels = {v: k for k, v in sc.index.items()}
-    res = {"contrast_shared_lr_seed42": contrast(sc), **errors(sc, ids, labels)}
-    (bg.ROOT / "results/cluster/stats/error_analysis.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
+    res = ({} if bg.PAPER else {"contrast_shared_lr_seed42": contrast(sc)})  # the shared-rate contrast has fixed runs
+    res.update(errors(sc, ids, labels))
+    (bg.ROOT / f"results/cluster/stats/error_analysis{'_cg' if bg.PAPER else ''}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
 
 
 if __name__ == "__main__":
