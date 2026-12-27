@@ -6,6 +6,8 @@ English-minus-target Macro-F1 gap (seed mean) on all test items and on the langu
 scored on the same items). Reports shrink counts, mean gaps, the median Spearman correlation between the full and
 approved orders, and Kendall's W across settings for both orders.
 Output: results/cluster/stats/approved_order_cg.json
+With --all: all 23 settings of the ranking analysis (4 models x 6 conditions, MuRIL A excluded);
+output results/cluster/stats/approved_order_all_cg.json
 """
 from __future__ import annotations
 
@@ -36,10 +38,16 @@ def f1(runs, ids) -> float:
 
 def main() -> None:
     sub = json.loads((R / "stats/test_subsets.json").read_text(encoding="utf-8"))
-    settings = [(f, "A") for f in ("gemma", "qwen", "xlmr")] + [(f, "C_plus") for f in t3.FAMS]
+    all_mode = "--all" in sys.argv
+    if all_mode:
+        settings = [(f, c) for f in t3.FAMS for c in ("A", "A_plus", "B", "B_plus", "C", "C_plus")
+                    if not (f == "muril" and c == "A")]
+    else:
+        settings = [(f, "A") for f in ("gemma", "qwen", "xlmr")] + [(f, "C_plus") for f in t3.FAMS]
     G, A = {}, {}
     for fam, cond in settings:
-        runs = {l: t3.preds(t3.model_dir(t3.main_dir(fam, cond), l, fam)) for l in [EN, *SA]}
+        rel = (("fp32/C_ne" if fam in t3.DEC else "full/C") if cond == "C" else t3.main_dir(fam, cond))
+        runs = {l: t3.preds(t3.model_dir(rel, l, fam)) for l in [EN, *SA]}
         all_ids = sorted(runs[EN][0])
         G[fam, cond] = np.array([f1(runs[EN], all_ids) - f1(runs[l], all_ids) for l in SA])
         A[fam, cond] = np.array([f1(runs[EN], sorted(set(sub[l]["strict"]) & set(all_ids)))
@@ -54,7 +62,8 @@ def main() -> None:
            "W_full": round(kendall_w(np.stack([rankdata(x) for x in full])), 2),
            "W_approved": round(kendall_w(np.stack([rankdata(x) for x in appr])), 2)}
     print(json.dumps(out, indent=1))
-    (R / "stats/approved_order_cg.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    name = "approved_order_all_cg.json" if all_mode else "approved_order_cg.json"
+    (R / "stats" / name).write_text(json.dumps(out, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
