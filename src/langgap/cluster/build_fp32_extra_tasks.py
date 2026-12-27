@@ -1,7 +1,7 @@
 """Precision check, part 2: every other decoder experiment of the paper with FP32 master weights.
 
-Covers the common learning-rate grid (A+/B+ cg), character-level tokenizers,
-the slot-delexicalized data, the learning curve (25%, 50%), and clean/control training (original design).
+Covers the common learning-rate grid (A+/B+ cg), the slot-delexicalized data, the learning curve (25%, 50%), and
+clean/control training (original design).
 Configs are copies with load_in_mixed_precision = false (configs/cluster_fp32/<original path>); common-grid configs
 keep their reuse_from link, which now points at the FP32 A+/B+ runs. Outputs: results/cluster/fp32/... with the
 scope as an extra path level for non-full scopes. Writes cluster/tasks_fp32b.tsv in priority order.
@@ -24,8 +24,6 @@ def priority(scope: str, cond: str, loc: str) -> int | None:
         return 0
     if scope == "delex":
         return 2
-    if scope == "full" and cond == "C_char_plus":
-        return 3
     if scope in ("lc25", "lc50"):
         return 4
     if re.fullmatch(r"q_.+_(clean|control)", scope):
