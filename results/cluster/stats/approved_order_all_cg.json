@@ -1,0 +1,43 @@
+{
+ "settings": [
+  "gemma|A",
+  "gemma|A_plus",
+  "gemma|B",
+  "gemma|B_plus",
+  "gemma|C",
+  "gemma|C_plus",
+  "qwen|A",
+  "qwen|A_plus",
+  "qwen|B",
+  "qwen|B_plus",
+  "qwen|C",
+  "qwen|C_plus",
+  "xlmr|A",
+  "xlmr|A_plus",
+  "xlmr|B",
+  "xlmr|B_plus",
+  "xlmr|C",
+  "xlmr|C_plus",
+  "muril|A_plus",
+  "muril|B",
+  "muril|B_plus",
+  "muril|C",
+  "muril|C_plus"
+ ],
+ "shrink": 153,
+ "cases": 161,
+ "mean_full": 6.15,
+ "mean_approved": 4.87,
+ "shrink_by_lang": {
+  "ur-PK": 0.48,
+  "kn-IN": 0.19,
+  "ml-IN": 0.74,
+  "bn-BD": 1.67,
+  "te-IN": 1.67,
+  "hi-IN": 2.07,
+  "ta-IN": 2.2
+ },
+ "median_spearman": 0.71,
+ "W_full": 0.27,
+ "W_approved": 0.42
+}
