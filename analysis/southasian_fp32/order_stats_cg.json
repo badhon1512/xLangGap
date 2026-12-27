@@ -1,0 +1,33 @@
+{
+ "tokens_fig": {
+  "rho": 0.17,
+  "p": 0.204,
+  "rho_centered": -0.24,
+  "p_centered": 0.07,
+  "n": 56
+ },
+ "n_settings": 23,
+ "rho_meangap_fertility": {
+  "gemma": 0.61,
+  "qwen": 0.54,
+  "xlmr": 0.57,
+  "muril": 0.64,
+  "controlled": 0.64
+ },
+ "rho_extgap_unseen_token_rate": [
+  0.39,
+  0.383
+ ],
+ "rho_extgap_type_token_ratio": [
+  0.39,
+  0.383
+ ],
+ "rho_extgap_words_per_utterance": [
+  -0.39,
+  0.383
+ ],
+ "rho_extgap_flagged_share": [
+  -0.18,
+  0.702
+ ]
+}
