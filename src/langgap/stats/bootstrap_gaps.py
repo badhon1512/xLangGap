@@ -30,6 +30,26 @@ def read(path: Path) -> dict[str, tuple[str, str]]:
         return {(r := json.loads(line))["id"]: (r["gold_label"], r["predicted_label"]) for line in handle}
 
 
+class R2(float):
+    """A value rounded to two decimals, as written to the JSON outputs, that keeps the unrounded value in .raw.
+    Tables printed with one decimal use the unrounded value, so they are not rounded twice."""
+
+    def __new__(cls, x, ndigits: int = 2):
+        obj = super().__new__(cls, round(float(x), ndigits))
+        obj.raw = float(x)
+        return obj
+
+
+def unrounded(x) -> float:
+    return getattr(x, "raw", x)
+
+
+def fmt1(x) -> str:
+    """One decimal from the unrounded value; values that round to zero print as 0.0."""
+    v = round(unrounded(x), 1)
+    return "0.0" if v == 0 else f"{v:.1f}"
+
+
 class Scorer:
     """Vectorized Macro-F1 over shared bootstrap index sets for one test-ID list."""
 
@@ -71,7 +91,7 @@ class Scorer:
         point = float(fn(None)[0])
         reps = fn(self.samples)
         lo, hi = np.percentile(reps, [2.5, 97.5])
-        return {"point": round(point, 2), "lo": round(float(lo), 2), "hi": round(float(hi), 2),
+        return {"point": R2(point), "lo": R2(lo), "hi": R2(hi),
                 "p_le_0": round(float((reps <= 0).mean()), 4)}
 
 
@@ -142,10 +162,29 @@ def resolve(scope: str, condition: str, family: str) -> tuple[str, str]:
     return scope, condition
 
 
+PAPER = False  # map the main conditions to the runs reported in the paper (see paper_dir)
+
+
+def paper_dir(family: str, condition: str) -> tuple[str, str] | None:
+    """Runs of the paper's main grid: decoders in FP32 (A+/B+ on the common grid, C and C+ without the end token),
+    encoders under full/ (A+/B+/C+ on the common grid). Same mapping as table3_cg.main_dir."""
+    dec = family in DECODERS
+    if condition in ("A", "B"):
+        return ("fp32" if dec else "full"), condition
+    if condition == "C":
+        return ("fp32", "C_ne") if dec else ("full", "C")
+    if condition == "C_plus":
+        return ("fp32", "C_plus_ne") if dec else ("full", "C_plus_cg")
+    if condition in ("A_plus", "B_plus"):
+        return ("fp32" if dec else "full"), condition + "_cg"
+    return None
+
+
 def neural_preds(scope: str, condition: str, locale: str, family: str):
     """Predictions of every seed in RUN_SEEDS, or None if any seed is missing (keeps comparisons paired)."""
     out = []
-    scope, condition = resolve(scope, condition, family)
+    mapped = paper_dir(family, condition) if PAPER and scope in ("full", "fp32") else None
+    scope, condition = mapped if mapped else resolve(scope, condition, family)
     for seed in RUN_SEEDS:
         hits = list((ROOT / "results/cluster" / scope / condition / locale / family).glob(f"*/final/seed{seed}/test_metrics.json"))
         if not hits:
