@@ -4,7 +4,8 @@ Mean English-minus-target Macro-F1 gap over the seven languages for: character a
 deterministic fit), the decoders (Gemma, Qwen3; A+ and B+, FP32, original grids), and the encoders (XLM-R, MuRIL;
 A+ and B+ on the common grid). Differences model gap - character TF-IDF gap, seed-aware paired bootstrap
 (the TF-IDF fit has one "seed", so only its test items are resampled). Also log-odds gaps of each learner.
-Output: results/cluster/stats/tfidf_vs_models.json
+For Qwen3 B+ on the common grid see qwen_bplus_minus_char_cg.py.
+Output: analysis/southasian_fp32/tfidf_vs_models.json
 """
 from __future__ import annotations
 
@@ -65,7 +66,7 @@ def main() -> None:
         if k != "tfidf_char":
             out["minus_char"][k] = sc.stat(lambda r, k=k: G[k](r) - G["tfidf_char"](r))
         print(k, out["en_f1"][k], out["tgt_f1"][k], out["gap"][k], out["minus_char"].get(k), flush=True)
-    path = bg.ROOT / "results/cluster/stats/tfidf_vs_models.json"
+    path = bg.ROOT / "analysis/southasian_fp32/tfidf_vs_models.json"
     path.write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("wrote", path)
 
