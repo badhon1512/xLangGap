@@ -21,6 +21,7 @@ SA, EN = bg.SOUTH_ASIAN, bg.EN
 
 
 def main():
+    bg.PAPER = "--cg" in sys.argv  # rerun on the paper's main-grid runs; writes <name>_cg.json
     rng = np.random.default_rng(bg.SEED + 1213)
     ref = bg.read(bg.ROOT / "results/cluster/tfidf/full" / f"word_{EN}.jsonl")
     ids = sorted(ref)
@@ -53,7 +54,7 @@ def main():
                 out["rows"][f"{fam}|{cond}|diff|{l}"] = sc.stat(lambda r, l=l: gap(l, "localized", r) - gap(l, "translated", r))
             for k in ("localized", "translated", "diff"):
                 print(fam, cond, k, out["rows"][f"{fam}|{cond}|{k}"], flush=True)
-    (bg.ROOT / "results/cluster/stats/slot_method.json").write_text(json.dumps(out, indent=1))
+    (bg.ROOT / f"results/cluster/stats/slot_method{'_cg' if bg.PAPER else ''}.json").write_text(json.dumps(out, indent=1))
 
 
 if __name__ == "__main__":
