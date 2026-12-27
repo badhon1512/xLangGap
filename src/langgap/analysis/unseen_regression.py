@@ -52,6 +52,7 @@ def fit(X: np.ndarray, y: np.ndarray, w: np.ndarray | None = None) -> np.ndarray
 
 
 def main() -> None:
+    bg.PAPER = "--cg" in sys.argv  # rerun on the paper's main-grid runs; writes <name>_cg.json
     rng = np.random.default_rng(bg.SEED + 31)
     ref = bg.read(bg.ROOT / "results/cluster/tfidf/full" / f"word_{EN}.jsonl")
     ids = sorted(ref)
@@ -136,7 +137,7 @@ def main() -> None:
                 out["per_language"][f"{key}|{loc}"] = stat(pt[0], reps)
             print("done", key, out["pooled"][key]["unadjusted"]["unseen"], out["pooled"][key]["adjusted"]["unseen"],
                   flush=True)
-    target = bg.ROOT / "results/cluster/stats/unseen_regression.json"
+    target = bg.ROOT / f"results/cluster/stats/unseen_regression{'_cg' if bg.PAPER else ''}.json"
     target.write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("written", target)
 

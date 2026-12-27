@@ -31,6 +31,7 @@ def unseen_mask(loc: str, ids: list[str]) -> np.ndarray:
 
 
 def main() -> None:
+    bg.PAPER = "--cg" in sys.argv  # paper setups (common grid, C+ without end token)
     rng = np.random.default_rng(bg.SEED + 47)
     ref = bg.read(bg.ROOT / "results/cluster/tfidf/full" / f"word_{EN}.jsonl")
     ids = sorted(ref)
@@ -51,7 +52,7 @@ def main() -> None:
             out["diff"][f"{key}|mean"] = sc.stat(lambda r: np.mean([pen(l, r) for l in LANGS], axis=0) - pen(EN, r))
             print("done", key, out["en_penalty"][key]["point"], out["target_penalty"][f"{key}|mean"]["point"],
                   flush=True)
-    target = bg.ROOT / "results/cluster/stats/unseen_english.json"
+    target = bg.ROOT / f"results/cluster/stats/unseen_english{'_cg' if bg.PAPER else ''}.json"
     target.write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("written", target)
 
