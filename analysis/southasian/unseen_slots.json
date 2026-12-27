@@ -1,0 +1,95 @@
+{
+  "hi-IN": {
+    "unseen_test_token_occurrences": 870,
+    "unseen_slot_token_occurrences": 410,
+    "unseen_occurrences_in_slots_pct": 47.13,
+    "distinct_unseen_word_forms": 802,
+    "distinct_unseen_slot_word_forms": 384,
+    "distinct_unseen_forms_in_slots_pct": 47.88,
+    "test_items_with_unseen_words": 668,
+    "unseen_items_with_any_unseen_slot_word_pct": 51.95,
+    "unseen_items_with_all_unseen_words_in_slots_pct": 46.11,
+    "annotation_reconstruction_mismatches": 0
+  },
+  "bn-BD": {
+    "unseen_test_token_occurrences": 1048,
+    "unseen_slot_token_occurrences": 497,
+    "unseen_occurrences_in_slots_pct": 47.42,
+    "distinct_unseen_word_forms": 982,
+    "distinct_unseen_slot_word_forms": 477,
+    "distinct_unseen_forms_in_slots_pct": 48.57,
+    "test_items_with_unseen_words": 783,
+    "unseen_items_with_any_unseen_slot_word_pct": 53.51,
+    "unseen_items_with_all_unseen_words_in_slots_pct": 46.87,
+    "annotation_reconstruction_mismatches": 0
+  },
+  "ur-PK": {
+    "unseen_test_token_occurrences": 765,
+    "unseen_slot_token_occurrences": 352,
+    "unseen_occurrences_in_slots_pct": 46.01,
+    "distinct_unseen_word_forms": 712,
+    "distinct_unseen_slot_word_forms": 332,
+    "distinct_unseen_forms_in_slots_pct": 46.63,
+    "test_items_with_unseen_words": 604,
+    "unseen_items_with_any_unseen_slot_word_pct": 48.68,
+    "unseen_items_with_all_unseen_words_in_slots_pct": 44.21,
+    "annotation_reconstruction_mismatches": 0
+  },
+  "ta-IN": {
+    "unseen_test_token_occurrences": 1609,
+    "unseen_slot_token_occurrences": 698,
+    "unseen_occurrences_in_slots_pct": 43.38,
+    "distinct_unseen_word_forms": 1522,
+    "distinct_unseen_slot_word_forms": 677,
+    "distinct_unseen_forms_in_slots_pct": 44.48,
+    "test_items_with_unseen_words": 1133,
+    "unseen_items_with_any_unseen_slot_word_pct": 50.13,
+    "unseen_items_with_all_unseen_words_in_slots_pct": 40.86,
+    "annotation_reconstruction_mismatches": 0
+  },
+  "te-IN": {
+    "unseen_test_token_occurrences": 1549,
+    "unseen_slot_token_occurrences": 675,
+    "unseen_occurrences_in_slots_pct": 43.58,
+    "distinct_unseen_word_forms": 1452,
+    "distinct_unseen_slot_word_forms": 645,
+    "distinct_unseen_forms_in_slots_pct": 44.42,
+    "test_items_with_unseen_words": 1114,
+    "unseen_items_with_any_unseen_slot_word_pct": 49.28,
+    "unseen_items_with_all_unseen_words_in_slots_pct": 40.39,
+    "annotation_reconstruction_mismatches": 0
+  },
+  "kn-IN": {
+    "unseen_test_token_occurrences": 1604,
+    "unseen_slot_token_occurrences": 762,
+    "unseen_occurrences_in_slots_pct": 47.51,
+    "distinct_unseen_word_forms": 1502,
+    "distinct_unseen_slot_word_forms": 729,
+    "distinct_unseen_forms_in_slots_pct": 48.54,
+    "test_items_with_unseen_words": 1156,
+    "unseen_items_with_any_unseen_slot_word_pct": 53.2,
+    "unseen_items_with_all_unseen_words_in_slots_pct": 44.12,
+    "annotation_reconstruction_mismatches": 0
+  },
+  "ml-IN": {
+    "unseen_test_token_occurrences": 1805,
+    "unseen_slot_token_occurrences": 789,
+    "unseen_occurrences_in_slots_pct": 43.71,
+    "distinct_unseen_word_forms": 1706,
+    "distinct_unseen_slot_word_forms": 753,
+    "distinct_unseen_forms_in_slots_pct": 44.14,
+    "test_items_with_unseen_words": 1255,
+    "unseen_items_with_any_unseen_slot_word_pct": 51.0,
+    "unseen_items_with_all_unseen_words_in_slots_pct": 40.4,
+    "annotation_reconstruction_mismatches": 0
+  },
+  "aggregate": {
+    "unseen_test_token_occurrences": 9250,
+    "unseen_slot_token_occurrences": 4183,
+    "distinct_unseen_word_forms": 8678,
+    "distinct_unseen_slot_word_forms": 3997,
+    "test_items_with_unseen_words": 6713,
+    "unseen_occurrences_in_slots_pct": 45.22,
+    "distinct_unseen_forms_in_slots_pct": 46.06
+  }
+}
