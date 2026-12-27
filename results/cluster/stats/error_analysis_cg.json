@@ -1,0 +1,432 @@
+{
+ "gemma|A_plus": {
+  "target_only_errors": 5759,
+  "english_only_errors": 2463,
+  "same_scenario_target_only_pct": 33.0,
+  "same_scenario_english_only_pct": 29.2,
+  "unseen_share_of_target_only_pct": 48.1,
+  "unseen_share_of_items_pct": 32.5,
+  "flagged_share_of_target_only_pct": 36.4,
+  "flagged_share_of_items_pct": 28.8,
+  "top_confusions": [
+   [
+    "calendar_set",
+    "calendar_query",
+    114
+   ],
+   [
+    "general_quirky",
+    "qa_factoid",
+    106
+   ],
+   [
+    "calendar_query",
+    "calendar_set",
+    100
+   ],
+   [
+    "play_game",
+    "play_music",
+    72
+   ],
+   [
+    "play_radio",
+    "play_music",
+    72
+   ],
+   [
+    "qa_factoid",
+    "general_quirky",
+    70
+   ],
+   [
+    "general_quirky",
+    "calendar_query",
+    61
+   ],
+   [
+    "general_quirky",
+    "calendar_set",
+    61
+   ],
+   [
+    "datetime_query",
+    "calendar_query",
+    56
+   ],
+   [
+    "email_sendemail",
+    "email_query",
+    56
+   ]
+  ]
+ },
+ "gemma|B_plus": {
+  "target_only_errors": 7056,
+  "english_only_errors": 4996,
+  "same_scenario_target_only_pct": 33.5,
+  "same_scenario_english_only_pct": 26.2,
+  "unseen_share_of_target_only_pct": 45.0,
+  "unseen_share_of_items_pct": 32.5,
+  "flagged_share_of_target_only_pct": 36.5,
+  "flagged_share_of_items_pct": 28.8,
+  "top_confusions": [
+   [
+    "calendar_set",
+    "calendar_query",
+    172
+   ],
+   [
+    "calendar_query",
+    "calendar_set",
+    135
+   ],
+   [
+    "email_sendemail",
+    "email_query",
+    130
+   ],
+   [
+    "general_quirky",
+    "qa_factoid",
+    105
+   ],
+   [
+    "qa_factoid",
+    "general_quirky",
+    90
+   ],
+   [
+    "play_radio",
+    "play_music",
+    71
+   ],
+   [
+    "play_music",
+    "music_likeness",
+    63
+   ],
+   [
+    "cooking_recipe",
+    "general_quirky",
+    60
+   ],
+   [
+    "weather_query",
+    "general_quirky",
+    59
+   ],
+   [
+    "general_quirky",
+    "calendar_query",
+    57
+   ]
+  ]
+ },
+ "qwen|A_plus": {
+  "target_only_errors": 5970,
+  "english_only_errors": 2481,
+  "same_scenario_target_only_pct": 33.2,
+  "same_scenario_english_only_pct": 26.6,
+  "unseen_share_of_target_only_pct": 49.2,
+  "unseen_share_of_items_pct": 32.5,
+  "flagged_share_of_target_only_pct": 36.6,
+  "flagged_share_of_items_pct": 28.8,
+  "top_confusions": [
+   [
+    "general_quirky",
+    "qa_factoid",
+    138
+   ],
+   [
+    "calendar_set",
+    "calendar_query",
+    129
+   ],
+   [
+    "qa_factoid",
+    "general_quirky",
+    120
+   ],
+   [
+    "calendar_query",
+    "calendar_set",
+    98
+   ],
+   [
+    "general_quirky",
+    "calendar_query",
+    83
+   ],
+   [
+    "play_radio",
+    "play_music",
+    78
+   ],
+   [
+    "cooking_recipe",
+    "general_quirky",
+    64
+   ],
+   [
+    "email_sendemail",
+    "email_query",
+    55
+   ],
+   [
+    "general_quirky",
+    "news_query",
+    53
+   ],
+   [
+    "play_game",
+    "play_music",
+    51
+   ]
+  ]
+ },
+ "qwen|B_plus": {
+  "target_only_errors": 7468,
+  "english_only_errors": 4800,
+  "same_scenario_target_only_pct": 34.4,
+  "same_scenario_english_only_pct": 28.5,
+  "unseen_share_of_target_only_pct": 43.3,
+  "unseen_share_of_items_pct": 32.5,
+  "flagged_share_of_target_only_pct": 37.0,
+  "flagged_share_of_items_pct": 28.8,
+  "top_confusions": [
+   [
+    "calendar_set",
+    "calendar_query",
+    160
+   ],
+   [
+    "calendar_query",
+    "calendar_set",
+    153
+   ],
+   [
+    "email_sendemail",
+    "email_query",
+    134
+   ],
+   [
+    "general_quirky",
+    "qa_factoid",
+    116
+   ],
+   [
+    "play_radio",
+    "play_music",
+    113
+   ],
+   [
+    "qa_factoid",
+    "general_quirky",
+    108
+   ],
+   [
+    "general_quirky",
+    "calendar_query",
+    85
+   ],
+   [
+    "lists_query",
+    "lists_createoradd",
+    62
+   ],
+   [
+    "play_music",
+    "play_radio",
+    60
+   ],
+   [
+    "email_query",
+    "email_sendemail",
+    59
+   ]
+  ]
+ },
+ "examples": [
+  {
+   "id": "10957",
+   "n_langs": 6,
+   "langs": [
+    "ur-PK",
+    "kn-IN",
+    "bn-BD",
+    "te-IN",
+    "hi-IN",
+    "ta-IN"
+   ],
+   "gold": "lists_query",
+   "english": "remind me of how many lists i have",
+   "english_annot": "remind me of how many lists i have",
+   "gemma_pred_seed42": [
+    [
+     "calendar_set",
+     3
+    ],
+    [
+     "calendar_query",
+     1
+    ],
+    [
+     "social_query",
+     1
+    ]
+   ],
+   "unseen_langs": [
+    "kn-IN",
+    "bn-BD"
+   ],
+   "flagged_langs": [
+    "bn-BD",
+    "te-IN",
+    "hi-IN"
+   ]
+  },
+  {
+   "id": "11932",
+   "n_langs": 6,
+   "langs": [
+    "ur-PK",
+    "kn-IN",
+    "ml-IN",
+    "bn-BD",
+    "te-IN",
+    "hi-IN"
+   ],
+   "gold": "recommendation_movies",
+   "english": "what should i watch today",
+   "english_annot": "what should i watch [date : today]",
+   "gemma_pred_seed42": [
+    [
+     "general_quirky",
+     5
+    ],
+    [
+     "recommendation_events",
+     1
+    ]
+   ],
+   "unseen_langs": [
+    "hi-IN"
+   ],
+   "flagged_langs": [
+    "bn-BD",
+    "hi-IN"
+   ]
+  },
+  {
+   "id": "31",
+   "n_langs": 6,
+   "langs": [
+    "ur-PK",
+    "ml-IN",
+    "bn-BD",
+    "te-IN",
+    "hi-IN",
+    "ta-IN"
+   ],
+   "gold": "iot_cleaning",
+   "english": "hoover the hallway",
+   "english_annot": "hoover the [house_place : hallway]",
+   "gemma_pred_seed42": [
+    [
+     "email_querycontact",
+     2
+    ],
+    [
+     "general_quirky",
+     1
+    ],
+    [
+     "social_post",
+     1
+    ]
+   ],
+   "unseen_langs": [
+    "ur-PK",
+    "ml-IN",
+    "bn-BD",
+    "te-IN",
+    "hi-IN",
+    "ta-IN"
+   ],
+   "flagged_langs": [
+    "ml-IN"
+   ]
+  },
+  {
+   "id": "122",
+   "n_langs": 5,
+   "langs": [
+    "kn-IN",
+    "bn-BD",
+    "te-IN",
+    "hi-IN",
+    "ta-IN"
+   ],
+   "gold": "general_joke",
+   "english": "send a giggle my way",
+   "english_annot": "send a giggle my way",
+   "gemma_pred_seed42": [
+    [
+     "email_sendemail",
+     2
+    ],
+    [
+     "transport_query",
+     1
+    ],
+    [
+     "alarm_set",
+     1
+    ]
+   ],
+   "unseen_langs": [
+    "kn-IN",
+    "te-IN",
+    "hi-IN"
+   ],
+   "flagged_langs": [
+    "bn-BD",
+    "te-IN",
+    "hi-IN"
+   ]
+  },
+  {
+   "id": "16275",
+   "n_langs": 5,
+   "langs": [
+    "kn-IN",
+    "ml-IN",
+    "bn-BD",
+    "hi-IN",
+    "ta-IN"
+   ],
+   "gold": "email_query",
+   "english": "initiate polling for new email",
+   "english_annot": "initiate polling for new email",
+   "gemma_pred_seed42": [
+    [
+     "email_sendemail",
+     5
+    ]
+   ],
+   "unseen_langs": [
+    "kn-IN",
+    "bn-BD",
+    "ta-IN"
+   ],
+   "flagged_langs": [
+    "bn-BD",
+    "hi-IN",
+    "ta-IN"
+   ]
+  }
+ ],
+ "n_items_consistent_ge5": 5,
+ "n_items": 2974
+}
