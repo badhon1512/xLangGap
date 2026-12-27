@@ -34,6 +34,7 @@ def lr_of(cond: str, loc: str, fam: str):
 
 
 def main() -> None:
+    bg.PAPER = "--cg" in sys.argv  # rerun on the paper's main-grid runs; writes <name>_cg.json
     rng = np.random.default_rng(bg.SEED + 23)
     mask_rng = np.random.default_rng(bg.SEED + 29)
     ref = bg.read(bg.ROOT / "results/cluster/tfidf/full" / f"word_{EN}.jsonl")
@@ -42,8 +43,8 @@ def main() -> None:
     out: dict = {"common_grid": {}, "common_grid_seedaware": {}, "lr_changes": {}, "sparsity_quality": {},
                  "sparsity_quality_means": {}, "overlap": {}}
 
-    # ---- 1. common grid ----
-    for fam in FAMS:
+    # ---- 1. common grid ---- (names its runs explicitly, so --cg skips it)
+    for fam in ([] if bg.PAPER else FAMS):
         enc = {}
         for c in ("A_plus_cg", "B_plus_cg"):
             for l in [EN, *LANGS]:
@@ -121,7 +122,7 @@ def main() -> None:
                 "unseen_minus_seen_within_clean": sc.stat(lambda r, d=unseen_in_clean: np.mean([x(r) for x in d], axis=0)),
                 "excess_vs_random_within_seen": sc.stat(lambda r, d=excess_in_seen: np.mean([x(r) for x in d], axis=0))}
             print("sparsity x quality done", fam, cond, flush=True)
-    target = bg.ROOT / "results/cluster/stats/robust_analyses.json"
+    target = bg.ROOT / f"results/cluster/stats/robust_analyses{'_cg' if bg.PAPER else ''}.json"
     target.write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("written", target)
 
