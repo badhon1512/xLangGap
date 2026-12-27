@@ -1,0 +1,8 @@
+{
+ "qwen|B_plus_cg_minus_char": {
+  "point": 2.67,
+  "lo": -0.16,
+  "hi": 5.66,
+  "p_le_0": 0.0338
+ }
+}
