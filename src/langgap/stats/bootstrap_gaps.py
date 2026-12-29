@@ -566,7 +566,7 @@ if __name__ == "__main__":
         RUN_SEEDS = (42, 43, 44)
     if kind == "neural3s":  # seed-aware intervals
         RUN_SEEDS, SEED_BOOT, FAMILIES = (42, 43, 44), True, ("gemma", "qwen")
-    if kind.endswith("f"):
+    if kind.endswith("f") and kind != "tfidf":  # "tfidf" is a kind of its own, not the fixed variant of "tfid"
         FIXED = True
         FAMILIES = (*FAMILIES, "muril")
         CONDITIONS = (*CONDITIONS, "A_lr1e4")
