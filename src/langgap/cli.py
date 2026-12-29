@@ -40,6 +40,27 @@ def _doc_line(group: str, name: str) -> str:
     return doc.strip().splitlines()[0][:90] if doc.strip() else ""
 
 
+def _source(group: str, name: str) -> str:
+    path = os.path.join(os.path.dirname(langgap.__file__), group, f"{name}.py")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return fh.read()
+    except OSError:
+        return ""
+
+
+def _doc(group: str, name: str) -> str:
+    import ast
+    try:
+        return (ast.get_docstring(ast.parse(_source(group, name))) or "").strip()
+    except SyntaxError:
+        return ""
+
+
+def _has_parser(group: str, name: str) -> bool:
+    return "argparse" in _source(group, name)
+
+
 def _usage() -> str:
     lines = [__doc__.strip(), "", "groups: " + ", ".join(GROUPS), "aliases: train -> models classifier",
              "", "repository root: " + str(REPO_ROOT)]
@@ -79,6 +100,10 @@ def main(argv: list[str] | None = None) -> None:
         rest = argv[2:]
         if name not in _commands(group):
             sys.exit(f"unknown command {group} {name!r}; see `langgap list {group}`")
+    if ("-h" in rest or "--help" in rest) and not _has_parser(group, name):
+        # commands without an argument parser would run in full on --help; show their description instead
+        print(_doc(group, name) or f"langgap {group} {name}: no description")
+        return
     if not os.environ.get("LANGGAP_NO_CHDIR"):
         os.chdir(REPO_ROOT)
     sys.argv = [f"langgap {group} {name}", *rest]

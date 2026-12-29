@@ -66,6 +66,10 @@ langgap cluster worker --help                         # GPU worker: pulls tasks 
 # 3. classical reference
 langgap classical run_tfidf_grid
 
+# 3b. second benchmark: TF-IDF on SIB-200 topic classification (205 languages; data/README.md says where to put it)
+langgap classical tfidf_sib200
+langgap analysis sib200_gaps
+
 # 4. statistics and paper tables
 langgap stats bootstrap_gaps tfidf
 langgap stats table3_cg
