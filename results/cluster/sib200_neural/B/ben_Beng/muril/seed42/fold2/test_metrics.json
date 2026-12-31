@@ -1,0 +1,168 @@
+{
+  "examples": 201,
+  "observed_gold_labels": 7,
+  "accuracy": 0.18407960199004975,
+  "balanced_accuracy": 0.13697478991596637,
+  "macro_precision": 0.052732882334625954,
+  "macro_recall": 0.13697478991596637,
+  "macro_f1": 0.07487078194046959,
+  "weighted_precision": 0.0764160177909738,
+  "weighted_recall": 0.18407960199004975,
+  "weighted_f1": 0.10627088607022916,
+  "invalid_count": 0,
+  "invalid_rate": 0.0,
+  "parse_status_distribution": {
+    "native_classifier": 201
+  },
+  "per_intent": {
+    "entertainment": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 18
+    },
+    "geography": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 17
+    },
+    "health": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 22
+    },
+    "politics": {
+      "precision": 0.1650485436893204,
+      "recall": 0.5666666666666667,
+      "f1": 0.2556390977443609,
+      "support": 30
+    },
+    "science/technology": {
+      "precision": 0.20408163265306123,
+      "recall": 0.39215686274509803,
+      "f1": 0.26845637583892623,
+      "support": 51
+    },
+    "sports": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 24
+    },
+    "travel": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 39
+    }
+  },
+  "macro_f1_std_across_intents": 0.11843065246649637,
+  "confusion_matrix": {
+    "entertainment": {
+      "politics": 8,
+      "science/technology": 10
+    },
+    "geography": {
+      "politics": 11,
+      "science/technology": 6
+    },
+    "health": {
+      "politics": 12,
+      "science/technology": 10
+    },
+    "politics": {
+      "politics": 17,
+      "science/technology": 13
+    },
+    "science/technology": {
+      "politics": 31,
+      "science/technology": 20
+    },
+    "sports": {
+      "politics": 13,
+      "science/technology": 11
+    },
+    "travel": {
+      "politics": 11,
+      "science/technology": 28
+    }
+  },
+  "top_confusions": [
+    {
+      "gold_label": "science/technology",
+      "predicted_label": "politics",
+      "count": 31
+    },
+    {
+      "gold_label": "travel",
+      "predicted_label": "science/technology",
+      "count": 28
+    },
+    {
+      "gold_label": "sports",
+      "predicted_label": "politics",
+      "count": 13
+    },
+    {
+      "gold_label": "politics",
+      "predicted_label": "science/technology",
+      "count": 13
+    },
+    {
+      "gold_label": "health",
+      "predicted_label": "politics",
+      "count": 12
+    },
+    {
+      "gold_label": "sports",
+      "predicted_label": "science/technology",
+      "count": 11
+    },
+    {
+      "gold_label": "geography",
+      "predicted_label": "politics",
+      "count": 11
+    },
+    {
+      "gold_label": "travel",
+      "predicted_label": "politics",
+      "count": 11
+    },
+    {
+      "gold_label": "entertainment",
+      "predicted_label": "science/technology",
+      "count": 10
+    },
+    {
+      "gold_label": "health",
+      "predicted_label": "science/technology",
+      "count": 10
+    },
+    {
+      "gold_label": "entertainment",
+      "predicted_label": "politics",
+      "count": 8
+    },
+    {
+      "gold_label": "geography",
+      "predicted_label": "science/technology",
+      "count": 6
+    }
+  ],
+  "loss": 1.8975435495376587,
+  "timing": {
+    "total_seconds": 1.2121341999736615,
+    "seconds_per_example": 0.006030518407829161,
+    "examples_per_second": 165.82322320776655
+  },
+  "parameters": {
+    "total": 237561607,
+    "trainable": 237561607
+  },
+  "preprocessing": {
+    "name": "none"
+  },
+  "peak_gpu_allocated_bytes": 2137942016
+}

@@ -1,0 +1,195 @@
+{
+  "examples": 200,
+  "observed_gold_labels": 7,
+  "accuracy": 0.67,
+  "balanced_accuracy": 0.5509882071951038,
+  "macro_precision": 0.5489972691585595,
+  "macro_recall": 0.5509882071951038,
+  "macro_f1": 0.5209341079088978,
+  "weighted_precision": 0.5995415173237754,
+  "weighted_recall": 0.67,
+  "weighted_f1": 0.6027474339386104,
+  "invalid_count": 0,
+  "invalid_rate": 0.0,
+  "parse_status_distribution": {
+    "native_classifier": 200
+  },
+  "per_intent": {
+    "entertainment": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 19
+    },
+    "geography": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 16
+    },
+    "health": {
+      "precision": 0.875,
+      "recall": 0.3181818181818182,
+      "f1": 0.4666666666666667,
+      "support": 22
+    },
+    "politics": {
+      "precision": 0.9259259259259259,
+      "recall": 0.8620689655172413,
+      "f1": 0.8928571428571429,
+      "support": 29
+    },
+    "science/technology": {
+      "precision": 0.5161290322580645,
+      "recall": 0.96,
+      "f1": 0.6713286713286712,
+      "support": 50
+    },
+    "sports": {
+      "precision": 0.8148148148148148,
+      "recall": 0.9166666666666666,
+      "f1": 0.8627450980392156,
+      "support": 24
+    },
+    "travel": {
+      "precision": 0.7111111111111111,
+      "recall": 0.8,
+      "f1": 0.7529411764705882,
+      "support": 40
+    }
+  },
+  "macro_f1_std_across_intents": 0.3540171396602253,
+  "confusion_matrix": {
+    "entertainment": {
+      "politics": 1,
+      "science/technology": 6,
+      "sports": 3,
+      "travel": 9
+    },
+    "geography": {
+      "politics": 1,
+      "science/technology": 13,
+      "travel": 2
+    },
+    "health": {
+      "health": 7,
+      "science/technology": 15
+    },
+    "politics": {
+      "politics": 25,
+      "science/technology": 2,
+      "sports": 1,
+      "travel": 1
+    },
+    "science/technology": {
+      "science/technology": 48,
+      "sports": 1,
+      "travel": 1
+    },
+    "sports": {
+      "science/technology": 2,
+      "sports": 22
+    },
+    "travel": {
+      "health": 1,
+      "science/technology": 7,
+      "travel": 32
+    }
+  },
+  "top_confusions": [
+    {
+      "gold_label": "health",
+      "predicted_label": "science/technology",
+      "count": 15
+    },
+    {
+      "gold_label": "geography",
+      "predicted_label": "science/technology",
+      "count": 13
+    },
+    {
+      "gold_label": "entertainment",
+      "predicted_label": "travel",
+      "count": 9
+    },
+    {
+      "gold_label": "travel",
+      "predicted_label": "science/technology",
+      "count": 7
+    },
+    {
+      "gold_label": "entertainment",
+      "predicted_label": "science/technology",
+      "count": 6
+    },
+    {
+      "gold_label": "entertainment",
+      "predicted_label": "sports",
+      "count": 3
+    },
+    {
+      "gold_label": "sports",
+      "predicted_label": "science/technology",
+      "count": 2
+    },
+    {
+      "gold_label": "geography",
+      "predicted_label": "travel",
+      "count": 2
+    },
+    {
+      "gold_label": "politics",
+      "predicted_label": "science/technology",
+      "count": 2
+    },
+    {
+      "gold_label": "entertainment",
+      "predicted_label": "politics",
+      "count": 1
+    },
+    {
+      "gold_label": "politics",
+      "predicted_label": "sports",
+      "count": 1
+    },
+    {
+      "gold_label": "travel",
+      "predicted_label": "health",
+      "count": 1
+    },
+    {
+      "gold_label": "politics",
+      "predicted_label": "travel",
+      "count": 1
+    },
+    {
+      "gold_label": "science/technology",
+      "predicted_label": "sports",
+      "count": 1
+    },
+    {
+      "gold_label": "science/technology",
+      "predicted_label": "travel",
+      "count": 1
+    },
+    {
+      "gold_label": "geography",
+      "predicted_label": "politics",
+      "count": 1
+    }
+  ],
+  "loss": 1.8014843463897705,
+  "timing": {
+    "total_seconds": 1.186403700034134,
+    "seconds_per_example": 0.00593201850017067,
+    "examples_per_second": 168.5766826201282
+  },
+  "parameters": {
+    "total": 237561607,
+    "trainable": 237561607
+  },
+  "preprocessing": {
+    "name": "none"
+  },
+  "peak_gpu_allocated_bytes": 2143087616
+}
