@@ -10,8 +10,10 @@
 !/data/
 /data/*
 !/data/README.md
+!/data/translations/
 !/results/
 /results/*
+!/results/predictions/
 !/results/cluster/
 /results/cluster/*
 !/results/cluster/stats/
