@@ -8,6 +8,9 @@ analysis/southasian/tokens_words.json and flagged shares from analysis/southasia
                          (released tokenizer) and C+ (per-language tokenizer), raw and centered within language
   rho_meangap_fertility  mean gap over all 23 settings (MuRIL A excluded) vs each tokenizer's tokens per word
   rho_extgap_*           mean extended-schedule gap (A+, B+, C+) vs word statistics and flagged share
+  rho_meangap_*          the same with the mean gap over all 23 settings
+  rho_owngap_fertility   mean gap over the settings that use a tokenizer vs that tokenizer's tokens per word
+  rho_model_mean_ttr     gap averaged over the four models vs type-token ratio, B+ and C+
 
 Writes analysis/southasian_fp32/order_stats_cg.json.
 """
@@ -71,6 +74,18 @@ def main() -> None:
                        ("flagged_share", [fail[l] for l in L])):
         r, p = spearmanr(ext, vals)
         out[f"rho_extgap_{name}"] = (round(float(r), 2), round(float(p), 3))
+        r, p = spearmanr(meangap, vals)
+        out[f"rho_meangap_{name}"] = (round(float(r), 2), round(float(p), 3))
+
+    own = {}
+    for t in (*MODELS, "controlled"):
+        use = [(m, c) for m, c in settings if (c[0] == "C" if t == "controlled" else m == t and c[0] != "C")]
+        gap = np.mean([g(*k) for k in use], axis=0)
+        own[t] = round(float(spearmanr(gap, [fert[f"{t}|{l}"]["tokens_per_word"] for l in L])[0]), 2)
+    out["rho_owngap_fertility"] = own
+    ttr = [ws[l]["train_type_token_ratio"] for l in L]
+    out["rho_model_mean_ttr"] = {c: round(float(spearmanr(np.mean([g(m, c) for m in MODELS], axis=0), ttr)[0]), 2)
+                                 for c in ("B+", "C+")}
 
     (f / "order_stats_cg.json").write_text(json.dumps(out, indent=1))
     print(json.dumps(out, indent=1))
