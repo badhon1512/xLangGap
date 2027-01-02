@@ -8,7 +8,8 @@ rate from {2e-5, 1e-4, 3e-4}.
   logodds    A+ - B+ on logit(accuracy)   (scale check)
   shared     A+ - B+ with one shared rate per condition and model (majority rate; tie -> 1e-4)
   tokenizer  B+ - C+  (decoders: C+ without end token; encoders: C+)
-  bt         B+: F1(back-translated English) - F1(target), mean over the seven targets
+  bt         B+: F1(back-translated English) - F1(target), mean over the seven targets (encoders; decoders
+             come from translation_cells_cg and bt_analysis_cg)
 Missing runs give null (cell shown as "..."). Output: results/cluster/stats/table3_cg.json and LaTeX tables
 paper/submission_v2/tables_sa/summary_cg.tex (main, point estimates and intervals).
 """
@@ -140,7 +141,9 @@ def main() -> None:
         row[f"shared|{fam}"] = diff(f1_gap(sa) if sa else None, f1_gap(sb) if sb else None)
         row[f"tokenizer|{fam}"] = diff(g["B+"], g["C+"])
         bt_rel = "fp32/bt/B_plus_cg"
-        bt = enc_dirs({l: model_dir(bt_rel, l, fam) for l in SA})
+        # decoders: filled in by translation_cells_cg and bt_analysis_cg; computing them here would shift the
+        # seed draws of the later models
+        bt = None if fam in DEC else enc_dirs({l: model_dir(bt_rel, l, fam) for l in SA})
         if bt is not None and Bp is not None:
             row[f"bt|{fam}"] = sc.stat(lambda r: np.mean(
                 [bg.seed_mean_f1(sc, bt[l], r) - bg.seed_mean_f1(sc, Bp[l], r) for l in SA], axis=0))
