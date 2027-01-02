@@ -1,73 +1,96 @@
-"""Export anonymized per-run test predictions for the seven-language paper.
+"""Export the test predictions and scores of the neural models in a compact form.
 
-Keeps only: id, locale, condition, model, seed, gold_label, predicted_label (no utterances, paths, or host names).
-Decoders: FP32 runs A, B, C, A+, B+, C+ for English and the seven South Asian languages, seeds 42-44.
-TF-IDF: word and char linear SVMs (one run).
-Writes release/predictions/decoder_predictions.csv.gz and tfidf_predictions.csv.gz plus a README.
+Reads the training runs under ``results/cluster/`` and writes to ``results/predictions/``:
+
+  runs.csv                      one row per run: setting, language, model, seed, learning rate, best epoch, scores
+  <scope>/<condition>.csv.gz    one row per test item (``id``, ``gold_label``) and one column per run
+                                (``<locale>/<family>/<seed>``) with the predicted intent
+
+``langgap data unpack_predictions`` turns these files back into the run folders that the statistics read.
 """
 from __future__ import annotations
 
-from langgap.paths import REPO_ROOT
-
+import argparse
 import csv
 import gzip
 import io
 import json
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-ROOT = REPO_ROOT
-OUT = ROOT / "release/predictions"
-LOCS = ["en-US", "bn-BD", "hi-IN", "ur-PK", "kn-IN", "ml-IN", "ta-IN", "te-IN"]
-CONDS = ["A", "B", "C", "A_plus", "B_plus", "C_plus"]
-FAMS = {"gemma": "Gemma-3-270M", "qwen": "Qwen3-0.6B"}
-FIELDS = ["id", "locale", "condition", "model", "seed", "gold_label", "predicted_label"]
+from langgap.paths import REPO_ROOT
+
+RUNS = REPO_ROOT / "results/cluster"
+OUT = REPO_ROOT / "results/predictions"
+LOCALES = ["en-US", "hi-IN", "bn-BD", "ur-PK", "ta-IN", "te-IN", "kn-IN", "ml-IN"]
+FAMILIES = ["gemma", "qwen", "xlmr", "muril"]
+SEEDS = [42, 43, 44]
+FIELDS = ["setting", "locale", "family", "model_key", "seed", "model_id", "revision", "learning_rate", "best_epoch",
+          "dev_macro_f1", "test_macro_f1", "test_accuracy", "test_items"]
 
 
-def rows_from(path: Path):
-    with path.open(encoding="utf-8") as h:
-        for line in h:
-            r = json.loads(line)
-            yield r["id"], r["gold_label"], r["predicted_label"]
+def load(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
-def write(name: str, records) -> int:
-    OUT.mkdir(parents=True, exist_ok=True)
-    n = 0
-    with gzip.open(OUT / name, "wt", encoding="utf-8", newline="") as h:
-        w = csv.writer(h)
-        w.writerow(FIELDS)
-        for rec in records:
-            w.writerow(rec); n += 1
-    return n
+def read_setting(folder: Path) -> tuple[list[dict], dict, dict]:
+    """Scores, gold labels and predictions of every finished run in one setting."""
+    setting = folder.relative_to(RUNS).as_posix()
+    rows, gold, columns = [], {}, {}
+    for locale in LOCALES:
+        for family in FAMILIES:
+            for seed in SEEDS:
+                hits = list((folder / locale / family).glob(f"*/final/seed{seed}/test_metrics.json"))
+                if not hits:
+                    continue
+                if len(hits) > 1:
+                    raise ValueError(f"more than one run for {setting} {locale} {family} {seed}")
+                run = hits[0].parent
+                metrics, manifest = load(hits[0]), load(run / "run_manifest.json")
+                with (run / "test_predictions.jsonl").open(encoding="utf-8") as handle:
+                    items = [json.loads(line) for line in handle]
+                labels = {str(r["id"]): r["gold_label"] for r in items}
+                if gold and labels != gold:
+                    raise ValueError(f"test items differ in {setting} {locale} {family} {seed}")
+                gold = gold or labels
+                columns[f"{locale}/{family}/{seed}"] = {str(r["id"]): r["predicted_label"] for r in items}
+                best = manifest["best"]
+                rows.append({
+                    "setting": setting, "locale": locale, "family": family, "model_key": run.parents[1].name,
+                    "seed": seed, "model_id": manifest["model_id"], "revision": manifest["requested_revision"],
+                    "learning_rate": manifest["learning_rate"], "best_epoch": best["epoch"],
+                    "dev_macro_f1": best["macro_f1"], "test_macro_f1": metrics["macro_f1"],
+                    "test_accuracy": metrics["accuracy"], "test_items": len(items)})
+    return rows, gold, columns
 
 
-def decoder_records():
-    for cond in CONDS:
-        for fam, mname in FAMS.items():
-            for loc in LOCS:
-                for seed in (42, 43, 44):
-                    p = next((ROOT / "results/cluster/fp32" / cond / loc / fam).glob(f"*/final/seed{seed}/test_predictions.jsonl"))
-                    for i, g, pr in rows_from(p):
-                        yield [i, loc, cond.replace("_plus", "+"), mname, seed, g, pr]
+def write_setting(setting: str, out: Path) -> list[dict]:
+    rows, gold, columns = read_setting(RUNS / setting)
+    path = out / f"{setting}.csv.gz"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    buffer = io.StringIO(newline="")
+    writer = csv.writer(buffer, lineterminator="\n")
+    writer.writerow(["id", "gold_label", *columns])
+    for item, label in gold.items():
+        writer.writerow([item, label, *(c[item] for c in columns.values())])
+    path.write_bytes(gzip.compress(buffer.getvalue().encode("utf-8"), 9, mtime=0))
+    return rows
 
 
-def tfidf_records():
-    for feat in ("word", "char"):
-        for loc in LOCS:
-            p = ROOT / "results/cluster/tfidf/full" / f"{feat}_{loc}.jsonl"
-            for i, g, pr in rows_from(p):
-                yield [i, loc, "-", f"TF-IDF {feat}", "-", g, pr]
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("settings", nargs="+", help="run settings, for example fp32/A_plus_cg full/A_plus_cg")
+    ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--workers", type=int, default=4)
+    args = ap.parse_args()
+    with ProcessPoolExecutor(args.workers) as pool:
+        rows = [r for part in pool.map(write_setting, args.settings, [args.out] * len(args.settings)) for r in part]
+    with (args.out / "runs.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, FIELDS, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"{len(rows)} runs in {len(args.settings)} settings written to {args.out}")
 
 
 if __name__ == "__main__":
-    n1 = write("decoder_predictions.csv.gz", decoder_records())
-    n2 = write("tfidf_predictions.csv.gz", tfidf_records())
-    (OUT / "README.md").write_text(
-        "# Per-run test predictions\n\n"
-        "MASSIVE 1.1 test split (2,974 items per locale), English and seven South Asian locales.\n\n"
-        "- `decoder_predictions.csv.gz`: Gemma-3-270M and Qwen3-0.6B, conditions A, B, C (5 epochs) and A+, B+, C+ "
-        "(15 epochs), seeds 42-44, FP32 master weights.\n"
-        "- `tfidf_predictions.csv.gz`: linear SVMs on word or character TF-IDF features.\n\n"
-        "Columns: " + ", ".join(FIELDS) + ". Item `id`s are the MASSIVE IDs, shared across locales, so rows pair "
-        "across languages for the paired bootstrap and McNemar tests.\n", encoding="utf-8")
-    print(n1, n2)
+    main()
