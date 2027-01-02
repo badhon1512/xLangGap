@@ -1,0 +1,98 @@
+{
+ "without_tuning_seed": {
+  "gemma": {
+   "point": 1.63,
+   "lo": -0.0,
+   "hi": 3.14,
+   "p_two_sided": 0.0508
+  },
+  "qwen": {
+   "point": 0.21,
+   "lo": -1.61,
+   "hi": 2.11,
+   "p_two_sided": 0.8044
+  },
+  "xlmr": {
+   "point": -2.53,
+   "lo": -3.87,
+   "hi": -1.2,
+   "p_two_sided": 0.0008
+  },
+  "muril": {
+   "point": -1.88,
+   "lo": -3.55,
+   "hi": -0.06,
+   "p_two_sided": 0.0424
+  }
+ },
+ "all_seeds": {
+  "gemma": {
+   "point": 1.61,
+   "lo": -0.31,
+   "hi": 3.32,
+   "p_two_sided": 0.0984
+  },
+  "qwen": {
+   "point": 0.59,
+   "lo": -1.84,
+   "hi": 3.0,
+   "p_two_sided": 0.644
+  },
+  "xlmr": {
+   "point": -2.69,
+   "lo": -4.28,
+   "hi": -1.01,
+   "p_two_sided": 0.0028
+  },
+  "muril": {
+   "point": -1.75,
+   "lo": -3.82,
+   "hi": 0.42,
+   "p_two_sided": 0.1168
+  }
+ },
+ "between_models": {
+  "gemma-qwen": {
+   "point": 1.02,
+   "lo": -1.76,
+   "hi": 3.69,
+   "p_two_sided": 0.496,
+   "holm": false
+  },
+  "gemma-xlmr": {
+   "point": 4.3,
+   "lo": 1.8,
+   "hi": 6.58,
+   "p_two_sided": 0.0004,
+   "holm": true
+  },
+  "gemma-muril": {
+   "point": 3.36,
+   "lo": 0.67,
+   "hi": 5.84,
+   "p_two_sided": 0.0132,
+   "holm": false
+  },
+  "qwen-xlmr": {
+   "point": 3.28,
+   "lo": 0.41,
+   "hi": 6.14,
+   "p_two_sided": 0.026,
+   "holm": false
+  },
+  "qwen-muril": {
+   "point": 2.34,
+   "lo": -0.99,
+   "hi": 5.45,
+   "p_two_sided": 0.164,
+   "holm": false
+  },
+  "xlmr-muril": {
+   "point": -0.94,
+   "lo": -3.52,
+   "hi": 1.61,
+   "p_two_sided": 0.442,
+   "holm": false
+  }
+ }
+}
