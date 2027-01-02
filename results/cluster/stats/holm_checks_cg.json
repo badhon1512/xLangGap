@@ -1,0 +1,29 @@
+{
+ "tfidf45": {
+  "word": {
+   "n": 45,
+   "english_leads": 42,
+   "target_leads": [],
+   "english_leads_holm": 35,
+   "target_leads_holm": 0
+  },
+  "char": {
+   "n": 45,
+   "english_leads": 10,
+   "target_leads": [
+    "ms-MY"
+   ],
+   "english_leads_holm": 5,
+   "target_leads_holm": 0
+  }
+ },
+ "delex": {
+  "p_two_sided": {
+   "gemma": 0.3592,
+   "qwen": 0.8688,
+   "xlmr": 0.0188,
+   "muril": 0.6552
+  },
+  "holm_survivors": []
+ }
+}
