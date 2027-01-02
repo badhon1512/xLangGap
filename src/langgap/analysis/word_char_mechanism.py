@@ -76,7 +76,7 @@ def unseen_mask(loc, ids):
 
 
 def main() -> None:
-    rng = np.random.default_rng(bg.SEED + 961)
+    rng = np.random.default_rng(bg.TFIDF_DRAW)
     ref = bg.read(bg.ROOT / "results/cluster/tfidf/full" / f"word_{EN}.jsonl")
     ids = sorted(ref)
     sc = bg.Scorer(ids, [ref[i][0] for i in ids], rng)

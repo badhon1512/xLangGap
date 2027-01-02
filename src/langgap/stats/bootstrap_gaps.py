@@ -23,6 +23,10 @@ EN = "en-US"
 SOUTH_ASIAN = ["ur-PK", "kn-IN", "ml-IN", "bn-BD", "te-IN", "hi-IN", "ta-IN"]
 B = 5000
 SEED = 20261218
+# Item resamples shared by every table that reports the main word and character TF-IDF gaps (learners, translation
+# and feature-sweep tables). A Scorer draws its resamples when it is built, so the same generator seed gives the same
+# draw and the same interval for the same gap.
+TFIDF_DRAW = SEED + 1202
 
 
 def read(path: Path) -> dict[str, tuple[str, str]]:

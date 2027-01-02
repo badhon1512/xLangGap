@@ -64,6 +64,8 @@ def main() -> None:
     raw = sum(s["lo"] > 0 or s["hi"] < 0 for s in gap)
     raw_neg = sum(s["hi"] < 0 for s in gap)
     hg = holm(sel, "gap_change")
+    alt = R["xlmr|A_plus_cg|hi-IN|controlcd"]  # same cell with the control selected on the clean development set: no diverged seed
+    alt_cell = f"{num(alt['target_change'])} / {num(alt['gap_change'])}"
     t = "\n".join([
         "\\centering", "\\scriptsize", "\\setlength{\\tabcolsep}{3pt}",
         "\\begin{tabular}{@{}llccccccc@{}}", "\\toprule",
@@ -73,7 +75,8 @@ def main() -> None:
         "test items: change in the target language's Macro-F1 / change in the English-minus-target gap (percentage "
         "points; three seeds; item-only intervals). Bold: the 95\\% paired bootstrap interval excludes zero. --: not run "
         "(Urdu and Kannada clean and control sets differ in only 4.5\\% and 6.3\\% of training items, so only "
-        "C\\textsuperscript{+} was trained). $^\\dagger$One control seed diverged (test Macro-F1 below 1). "
+        "C\\textsuperscript{+} was trained). $^\\dagger$One control seed diverged (test Macro-F1 below 1); with the "
+        f"control selected on the clean development set, where no seed diverged for this cell, the changes are {alt_cell}. "
         "$^\\ddagger$Control selected on the clean development set, the only control variant trained for MuRIL; for "
         "XLM-R, which has both variants, they give similar changes except where a seed diverged.}",
         "\\label{tab:quality-detail}"])
