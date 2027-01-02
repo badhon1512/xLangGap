@@ -84,16 +84,6 @@ langgap stats table3_cg
 
 Workers share one task list and resume interrupted runs, so several can run on the same GPU.
 
-### Second benchmark
-
-The TF-IDF classifiers can also be run on SIB-200 topic classification in 205 languages. See
-[data/README.md](data/README.md) for the expected files.
-
-```bash
-langgap classical tfidf_sib200
-langgap analysis sib200_gaps
-```
-
 ## Results
 
 The repository contains the computed statistics, the TF-IDF predictions and the per-language tokenizers. Model

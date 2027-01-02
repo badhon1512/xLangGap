@@ -14,13 +14,3 @@ experiments:
 Further derived sets (back-translated `massive8_bt`, round-trip `massive8_rt`, delexicalized `massive8_delex`,
 NFKC `massive8_nfkc`, learning-curve `massive_lc`) are written by the commands in `langgap translation` and
 `langgap data`.
-
-## SIB-200 (second benchmark)
-
-`langgap classical tfidf_sib200` expects SIB-200 (Adelani et al., 2024; CC BY-SA 4.0; `Davlan/sib200` on the Hugging
-Face Hub, revision `38977a667f6fc264d5c26ec57a01e16db040b358`) as
-
-    data/raw/sib200/<lang>/{train,dev,test}.tsv
-
-for all 205 languages (for example `eng_Latn`, `ben_Beng`). It writes `processed/sib200/<lang>.jsonl` in the format of
-the MASSIVE splits.
