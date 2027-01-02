@@ -5,7 +5,7 @@
 2. Feature sweep with the same SVM protocol (C from {0.1, 1, 10} on dev): word unigrams, word 1-2-grams, character
    n-grams within word boundaries of lengths 1-2, 2-4, 3-5, 5-8, and word+char combined. Mean gap over the seven
    languages, overall and on unseen-word items, with item-bootstrap intervals (deterministic fits).
-Output: results/cluster/stats/word_char_mechanism.json
+Output: analysis/southasian_fp32/word_char_mechanism.json
 """
 from __future__ import annotations
 
@@ -60,7 +60,7 @@ def fit(job):
     ytr, ydv = [y for *_, y in s["train"]], [y for *_, y in s["dev"]]
     best = None
     for c in (0.1, 1.0, 10.0):
-        clf = LinearSVC(C=c, max_iter=20000).fit(xtr, ytr)
+        clf = LinearSVC(C=c, max_iter=20000, random_state=42).fit(xtr, ytr)
         f = f1_score(ydv, clf.predict(xdv), labels=np.unique(ydv), average="macro", zero_division=0)
         if best is None or f > best[0]:
             best = (f, clf)
@@ -113,7 +113,7 @@ def main() -> None:
                               "unseen": sc.stat(gaps(enc, lambda l: unseen[l])),
                               "seen": sc.stat(gaps(enc, lambda l: ~unseen[l]))}
         print(name, out["sweep"][name], flush=True)
-    path = bg.ROOT / "results/cluster/stats/word_char_mechanism.json"
+    path = bg.ROOT / "analysis/southasian_fp32/word_char_mechanism.json"
     path.write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("wrote", path)
 
