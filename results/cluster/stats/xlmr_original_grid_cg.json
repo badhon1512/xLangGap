@@ -1,0 +1,85 @@
+{
+ "gap": {
+  "A_plus|common": {
+   "point": 4.99,
+   "lo": 3.82,
+   "hi": 6.43
+  },
+  "A_plus|original": {
+   "point": 4.99,
+   "lo": 3.85,
+   "hi": 6.41
+  },
+  "B_plus|common": {
+   "point": 7.68,
+   "lo": 6.16,
+   "hi": 9.24
+  },
+  "B_plus|original": {
+   "point": 7.06,
+   "lo": 5.23,
+   "hi": 8.94
+  }
+ },
+ "contrast": {
+  "common": {
+   "point": -2.69,
+   "lo": -4.34,
+   "hi": -1.0
+  },
+  "original": {
+   "point": -2.07,
+   "lo": -4.05,
+   "hi": -0.04
+  }
+ },
+ "gemma_minus_xlmr": {
+  "common": {
+   "point": 4.3,
+   "lo": 1.85,
+   "hi": 6.64
+  },
+  "original": {
+   "point": 3.68,
+   "lo": 1.18,
+   "hi": 6.12
+  }
+ },
+ "selected": {
+  "A_plus": {},
+  "B_plus": {
+   "en-US": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "ur-PK": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "kn-IN": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "ml-IN": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "bn-BD": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "te-IN": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "hi-IN": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "ta-IN": {
+    "common": 2e-05,
+    "original": 0.0001
+   }
+  }
+ }
+}
