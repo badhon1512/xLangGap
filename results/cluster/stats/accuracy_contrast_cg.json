@@ -1,0 +1,330 @@
+{
+ "gemma": {
+  "f1_points": {
+   "A_plus": {
+    "point": 5.79,
+    "lo": 4.41,
+    "hi": 7.01,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 4.18,
+    "lo": 2.64,
+    "hi": 5.86,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 1.61,
+    "lo": -0.3,
+    "hi": 3.31,
+    "p_le_0": 0.053
+   }
+  },
+  "f1_logodds": {
+   "A_plus": {
+    "point": 0.39,
+    "lo": 0.28,
+    "hi": 0.48,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 0.22,
+    "lo": 0.13,
+    "hi": 0.31,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 0.17,
+    "lo": 0.05,
+    "hi": 0.28,
+    "p_le_0": 0.0026
+   }
+  },
+  "accuracy_points": {
+   "A_plus": {
+    "point": 5.28,
+    "lo": 4.43,
+    "hi": 6.12,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 3.3,
+    "lo": 2.15,
+    "hi": 4.41,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 1.98,
+    "lo": 0.7,
+    "hi": 3.28,
+    "p_le_0": 0.0018
+   }
+  },
+  "accuracy_logodds": {
+   "A_plus": {
+    "point": 0.41,
+    "lo": 0.34,
+    "hi": 0.49,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 0.19,
+    "lo": 0.12,
+    "hi": 0.26,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 0.22,
+    "lo": 0.13,
+    "hi": 0.31,
+    "p_le_0": 0.0
+   }
+  }
+ },
+ "qwen": {
+  "f1_points": {
+   "A_plus": {
+    "point": 6.22,
+    "lo": 4.8,
+    "hi": 7.65,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 5.63,
+    "lo": 3.53,
+    "hi": 7.93,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 0.59,
+    "lo": -1.91,
+    "hi": 2.99,
+    "p_le_0": 0.3106
+   }
+  },
+  "f1_logodds": {
+   "A_plus": {
+    "point": 0.42,
+    "lo": 0.31,
+    "hi": 0.53,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 0.28,
+    "lo": 0.17,
+    "hi": 0.41,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 0.13,
+    "lo": -0.02,
+    "hi": 0.28,
+    "p_le_0": 0.037
+   }
+  },
+  "accuracy_points": {
+   "A_plus": {
+    "point": 5.59,
+    "lo": 4.76,
+    "hi": 6.46,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 4.27,
+    "lo": 3.08,
+    "hi": 5.39,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 1.31,
+    "lo": -0.06,
+    "hi": 2.73,
+    "p_le_0": 0.0308
+   }
+  },
+  "accuracy_logodds": {
+   "A_plus": {
+    "point": 0.43,
+    "lo": 0.36,
+    "hi": 0.51,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 0.24,
+    "lo": 0.17,
+    "hi": 0.31,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 0.2,
+    "lo": 0.1,
+    "hi": 0.29,
+    "p_le_0": 0.0
+   }
+  }
+ },
+ "xlmr": {
+  "f1_points": {
+   "A_plus": {
+    "point": 4.99,
+    "lo": 3.87,
+    "hi": 6.39,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 7.68,
+    "lo": 6.21,
+    "hi": 9.2,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": -2.69,
+    "lo": -4.3,
+    "hi": -1.05,
+    "p_le_0": 0.999
+   }
+  },
+  "f1_logodds": {
+   "A_plus": {
+    "point": 0.36,
+    "lo": 0.27,
+    "hi": 0.48,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 0.47,
+    "lo": 0.37,
+    "hi": 0.58,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": -0.11,
+    "lo": -0.22,
+    "hi": 0.02,
+    "p_le_0": 0.9542
+   }
+  },
+  "accuracy_points": {
+   "A_plus": {
+    "point": 3.86,
+    "lo": 3.18,
+    "hi": 4.55,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 4.4,
+    "lo": 3.47,
+    "hi": 5.3,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": -0.53,
+    "lo": -1.54,
+    "hi": 0.46,
+    "p_le_0": 0.8464
+   }
+  },
+  "accuracy_logodds": {
+   "A_plus": {
+    "point": 0.33,
+    "lo": 0.27,
+    "hi": 0.4,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 0.3,
+    "lo": 0.23,
+    "hi": 0.36,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 0.04,
+    "lo": -0.04,
+    "hi": 0.12,
+    "p_le_0": 0.1906
+   }
+  }
+ },
+ "muril": {
+  "f1_points": {
+   "A_plus": {
+    "point": 3.16,
+    "lo": 1.68,
+    "hi": 4.59,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 4.9,
+    "lo": 3.1,
+    "hi": 6.6,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": -1.75,
+    "lo": -3.84,
+    "hi": 0.42,
+    "p_le_0": 0.9424
+   }
+  },
+  "f1_logodds": {
+   "A_plus": {
+    "point": 0.22,
+    "lo": 0.11,
+    "hi": 0.32,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 0.28,
+    "lo": 0.17,
+    "hi": 0.39,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": -0.07,
+    "lo": -0.2,
+    "hi": 0.08,
+    "p_le_0": 0.8168
+   }
+  },
+  "accuracy_points": {
+   "A_plus": {
+    "point": 2.81,
+    "lo": 1.9,
+    "hi": 3.62,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 3.35,
+    "lo": 2.43,
+    "hi": 4.27,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": -0.54,
+    "lo": -1.66,
+    "hi": 0.49,
+    "p_le_0": 0.8456
+   }
+  },
+  "accuracy_logodds": {
+   "A_plus": {
+    "point": 0.22,
+    "lo": 0.15,
+    "hi": 0.3,
+    "p_le_0": 0.0
+   },
+   "B_plus": {
+    "point": 0.22,
+    "lo": 0.15,
+    "hi": 0.28,
+    "p_le_0": 0.0
+   },
+   "A_plus-B_plus": {
+    "point": 0.01,
+    "lo": -0.08,
+    "hi": 0.09,
+    "p_le_0": 0.4236
+   }
+  }
+ }
+}
