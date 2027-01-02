@@ -26,7 +26,7 @@ EP30_FIRST_PASS = ("gemma",)
 
 def main() -> None:
     bg.SEED_BOOT = True
-    rng = np.random.default_rng(bg.SEED + 1202)
+    rng = np.random.default_rng(bg.TFIDF_DRAW)
     ref = bg.read(R / "tfidf/full" / f"word_{EN}.jsonl")
     ids = sorted(ref)
     sc = bg.Scorer(ids, [ref[i][0] for i in ids], rng)

@@ -46,7 +46,7 @@ def main() -> None:
         list(pool.map(run, jobs))
     ref = bg.read(ROOT / "results/cluster/tfidf/full" / f"word_{EN}.jsonl")
     ids = sorted(ref)
-    sc = bg.Scorer(ids, [ref[i][0] for i in ids], np.random.default_rng(bg.SEED + 1240))
+    sc = bg.Scorer(ids, [ref[i][0] for i in ids], np.random.default_rng(bg.TFIDF_DRAW))
     n = len(ids)
     W = np.stack([np.ones(n)] + [np.bincount(r, minlength=n) for r in sc.samples]).astype(np.float32)
     G = np.eye(sc.k, dtype=np.float32)[sc.gold]
@@ -94,7 +94,7 @@ def main() -> None:
           "original English in Macro-F1 points for the main word and character TF-IDF classifiers, trained and tested on "
           "each text (means over the seven targets, item-only 95\\% intervals; bold intervals exclude zero), training "
           "type-token ratio (TTR), and share of test items with an unseen word form (Uns., \\%). "
-          "The bootstrap draw differs from that of Table~\\ref{tab:core}.}",
+          "Same bootstrap draw as Table~\\ref{tab:core}.}",
           "\\label{tab:translation-tfidf}", "\\end{table}"]
     TEX.write_text("\n".join(L) + "\n", encoding="utf-8")
     print(json.dumps(out, indent=0).replace("\n", " "))
