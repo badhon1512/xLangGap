@@ -1,0 +1,88 @@
+{
+ "checkpoint_vs_random_same_model": {
+  "gemma": {
+   "point": 0.57,
+   "lo": 0.53,
+   "hi": 0.61
+  },
+  "qwen": {
+   "point": 0.49,
+   "lo": 0.45,
+   "hi": 0.53
+  },
+  "xlmr": {
+   "point": 0.49,
+   "lo": 0.45,
+   "hi": 0.53
+  },
+  "muril": {
+   "point": 0.64,
+   "lo": 0.6,
+   "hi": 0.69
+  }
+ },
+ "random_vs_random": {
+  "gemma~qwen": {
+   "point": 0.57,
+   "lo": 0.53,
+   "hi": 0.61
+  },
+  "gemma~xlmr": {
+   "point": 0.57,
+   "lo": 0.53,
+   "hi": 0.61
+  },
+  "gemma~muril": {
+   "point": 0.63,
+   "lo": 0.59,
+   "hi": 0.67
+  },
+  "qwen~xlmr": {
+   "point": 0.48,
+   "lo": 0.44,
+   "hi": 0.51
+  },
+  "qwen~muril": {
+   "point": 0.46,
+   "lo": 0.42,
+   "hi": 0.5
+  },
+  "xlmr~muril": {
+   "point": 0.77,
+   "lo": 0.74,
+   "hi": 0.8
+  }
+ },
+ "checkpoint_vs_checkpoint": {
+  "gemma~qwen": {
+   "point": 0.78,
+   "lo": 0.74,
+   "hi": 0.82
+  },
+  "gemma~xlmr": {
+   "point": 0.61,
+   "lo": 0.56,
+   "hi": 0.66
+  },
+  "gemma~muril": {
+   "point": 0.65,
+   "lo": 0.6,
+   "hi": 0.7
+  },
+  "qwen~xlmr": {
+   "point": 0.54,
+   "lo": 0.49,
+   "hi": 0.58
+  },
+  "qwen~muril": {
+   "point": 0.56,
+   "lo": 0.51,
+   "hi": 0.61
+  },
+  "xlmr~muril": {
+   "point": 0.62,
+   "lo": 0.57,
+   "hi": 0.67
+  }
+ }
+}
