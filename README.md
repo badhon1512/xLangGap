@@ -86,8 +86,25 @@ Workers share one task list and resume interrupted runs, so several can run on t
 
 ## Results
 
-The repository contains the computed statistics, the TF-IDF predictions and the per-language tokenizers. Model
-checkpoints are not included.
+The repository contains the test predictions and scores of the reported runs, the computed statistics, the
+machine-translated data and the per-language tokenizers. Model checkpoints are not included.
+
+| Path | Content |
+|---|---|
+| `results/predictions/runs.csv` | One row per neural run: model revision, seed, learning rate, best epoch and scores |
+| `results/predictions/<setting>.csv.gz` | Gold and predicted intent for every test item, one column per run |
+| `results/cluster/tfidf/` | Predictions of the TF-IDF classifiers |
+| `results/cluster/stats/` | Gaps, contrasts and intervals |
+| `configs/runs.csv` | The training configuration behind each setting and model |
+| `data/translations/` | Back-translated and round-trip English |
+
+The main statistics can be recomputed without training. Unpack the predictions first, then run a command from the
+table below:
+
+```bash
+langgap data unpack_predictions      # restores the run folders under results/cluster/
+langgap stats table3_cg
+```
 
 | Result | Command | Output |
 |---|---|---|
@@ -100,8 +117,7 @@ checkpoints are not included.
 | Item overlap between conditions | `langgap analysis item_overlap_cg` | `results/cluster/stats/item_overlap_cg.json` |
 | TF-IDF gaps in 45 languages | `langgap analysis tfidf45_robustness` | `analysis/southasian_fp32/tfidf45_robustness.json` |
 
-Recomputing the neural results requires the predictions written by the training runs under `results/cluster/`. Files
-ending in `_cg` use the common learning-rate grid given above.
+Settings and files ending in `_cg` use the common learning-rate grid given above.
 
 ## Repository structure
 
@@ -109,9 +125,9 @@ ending in `_cg` use the common learning-rate grid given above.
 src/langgap/    Python package, one module per command
 configs/        training configurations
 artifacts/      per-language tokenizers
-results/        statistics and TF-IDF predictions
+results/        predictions, scores and statistics
 analysis/       further analyses and diagnostics
-data/           instructions for obtaining the data
+data/           translated data and instructions for obtaining MASSIVE
 tests/          unit tests
 ```
 
@@ -120,4 +136,5 @@ Run the tests with `pytest`.
 ## License
 
 The code is released under the [MIT License](LICENSE). Datasets and models keep their own licenses: MASSIVE 1.1 is
-released under CC BY 4.0 and NLLB-200, used for back-translation, under CC BY-NC 4.0.
+released under CC BY 4.0 and NLLB-200, used for back-translation, under CC BY-NC 4.0. The translated data in
+`data/translations/` are released under CC BY-NC 4.0.
