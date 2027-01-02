@@ -53,11 +53,27 @@ def build(lang: str) -> None:
 CV_FOLDS, CV_SEED = 5, 20261228
 
 
+def cv_rows(lang: str) -> list[dict]:
+    """All sentences of one language in the order the folds are drawn on (by sentence ID)."""
+    return sorted((json.loads(line) for line in (g.ROOT / PROCESSED / f"{lang}.jsonl").open(encoding="utf-8")),
+                  key=lambda r: int(r["id"]))
+
+
+def cv_folds(y: np.ndarray):
+    """Yield (fold, fit, dev, test) index arrays: 70% fit, 10% dev, 20% scored, over rows in cv_rows order.
+
+    ids and labels are identical in every language, so every language gets the same folds (also used by the neural
+    runs in langgap.models.sib200_neural)."""
+    for fold, (rest, test) in enumerate(StratifiedKFold(CV_FOLDS, shuffle=True, random_state=CV_SEED).split(y, y)):
+        inner = StratifiedShuffleSplit(1, test_size=0.125, random_state=CV_SEED + fold)
+        fit, dev = next(inner.split(y[rest], y[rest]))
+        yield fold, rest[fit], rest[dev], test
+
+
 def run_cv(job: tuple[str, str]) -> dict:
     """Five-fold cross-validation over all sentences of one language; same features, classifier and C grid as g.run."""
     feat, lang, normalized = job
-    rows = sorted((json.loads(line) for line in (g.ROOT / PROCESSED / f"{lang}.jsonl").open(encoding="utf-8")),
-                  key=lambda r: int(r["id"]))
+    rows = cv_rows(lang)
     ids = [r["id"] for r in rows]
     # MASSIVE text is lowercased and has almost no punctuation; SIB-200 text is cased and punctuated, which splits
     # word forms in scripts with letter case. The normalized pass lowercases and strips punctuation (fc.normalize).
@@ -66,11 +82,7 @@ def run_cv(job: tuple[str, str]) -> dict:
     y = np.array([r["intent"] for r in rows])
     pred = np.empty(len(rows), dtype=object)
     chosen = []
-    # ids and labels are identical in every language, so every language gets the same folds
-    for fold, (rest, test) in enumerate(StratifiedKFold(CV_FOLDS, shuffle=True, random_state=CV_SEED).split(text, y)):
-        inner = StratifiedShuffleSplit(1, test_size=0.125, random_state=CV_SEED + fold)
-        fit, dev = next(inner.split(text[rest], y[rest]))
-        fit, dev = rest[fit], rest[dev]
+    for fold, fit, dev, test in cv_folds(y):
         vec = TfidfVectorizer(sublinear_tf=True, lowercase=False, **g.FEATURES[feat])
         try:
             xfit, xdev = vec.fit_transform(text[fit]), vec.transform(text[dev])

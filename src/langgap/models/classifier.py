@@ -100,6 +100,7 @@ class EncoderDataset(Dataset):
         tokenizer: Any,
         max_length: int,
         preprocess: Callable[[str], str] | None = None,
+        label_names: tuple[str, ...] = LABEL_NAMES,
     ) -> None:
         self.rows = rows
         transform = preprocess or (lambda text: text)
@@ -109,7 +110,7 @@ class EncoderDataset(Dataset):
             max_length=max_length,
             padding=False,
         )
-        label_to_id = {label: index for index, label in enumerate(LABEL_NAMES)}
+        label_to_id = {label: index for index, label in enumerate(label_names)}
         self.labels = [label_to_id[row.intent] for row in rows]
 
     def __len__(self) -> int:
@@ -121,23 +122,29 @@ class EncoderDataset(Dataset):
         return item
 
 
-def _compute_metrics(evaluation_prediction: Any) -> dict[str, float]:
-    predictions = evaluation_prediction.predictions
-    if isinstance(predictions, tuple):
-        predictions = predictions[0]
-    predicted_ids = predictions.argmax(axis=-1).tolist()
-    labels = evaluation_prediction.label_ids.tolist()
-    pseudo_rows = [
-        Example(str(index), "", LABEL_NAMES[label], "", "dev", "bn-BD")
-        for index, label in enumerate(labels)
-    ]
-    metrics = classification_metrics(pseudo_rows, [LABEL_NAMES[index] for index in predicted_ids])
-    return {
-        "macro_f1": metrics["macro_f1"],
-        "balanced_accuracy": metrics["balanced_accuracy"],
-        "accuracy": metrics["accuracy"],
-        "weighted_f1": metrics["weighted_f1"],
-    }
+def _metrics_for(label_names: tuple[str, ...]) -> Callable[[Any], dict[str, float]]:
+    def compute(evaluation_prediction: Any) -> dict[str, float]:
+        predictions = evaluation_prediction.predictions
+        if isinstance(predictions, tuple):
+            predictions = predictions[0]
+        predicted_ids = predictions.argmax(axis=-1).tolist()
+        labels = evaluation_prediction.label_ids.tolist()
+        pseudo_rows = [
+            Example(str(index), "", label_names[label], "", "dev", "bn-BD")
+            for index, label in enumerate(labels)
+        ]
+        metrics = classification_metrics(pseudo_rows, [label_names[index] for index in predicted_ids])
+        return {
+            "macro_f1": metrics["macro_f1"],
+            "balanced_accuracy": metrics["balanced_accuracy"],
+            "accuracy": metrics["accuracy"],
+            "weighted_f1": metrics["weighted_f1"],
+        }
+
+    return compute
+
+
+_compute_metrics = _metrics_for(LABEL_NAMES)
 
 
 def _best_saver(output_dir: Path, tokenizer: Any):
@@ -180,6 +187,7 @@ def _train_encoder_run(
     train_rows: list[Example],
     dev_rows: list[Example],
     output_dir: Path,
+    label_names: tuple[str, ...] = LABEL_NAMES,
 ) -> dict[str, Any]:
     from transformers import (
         AutoConfig,
@@ -202,12 +210,12 @@ def _train_encoder_run(
         revision=tokenizer_revision,
         use_fast=tokenizer_use_fast,
     )
-    label_to_id = {label: index for index, label in enumerate(LABEL_NAMES)}
+    label_to_id = {label: index for index, label in enumerate(label_names)}
     id_to_label = {index: label for label, index in label_to_id.items()}
     model_config = AutoConfig.from_pretrained(
         model_spec["model_id"],
         revision=model_spec.get("revision"),
-        num_labels=len(LABEL_NAMES),
+        num_labels=len(label_names),
         label2id=label_to_id,
         id2label=id_to_label,
     )
@@ -267,10 +275,12 @@ def _train_encoder_run(
     if bool(shared.get("gradient_checkpointing", True)):
         model.gradient_checkpointing_enable()
     train_dataset = EncoderDataset(
-        train_rows, tokenizer, int(shared["max_length"]), preprocess=preprocess
+        train_rows, tokenizer, int(shared["max_length"]), preprocess=preprocess,
+        label_names=label_names,
     )
     dev_dataset = EncoderDataset(
-        dev_rows, tokenizer, int(shared["max_length"]), preprocess=preprocess
+        dev_rows, tokenizer, int(shared["max_length"]), preprocess=preprocess,
+        label_names=label_names,
     )
     batch_size = int(shared["batch_size"])
     accumulation = int(shared["gradient_accumulation_steps"])
@@ -314,7 +324,7 @@ def _train_encoder_run(
         eval_dataset=dev_dataset,
         data_collator=DataCollatorWithPadding(tokenizer=tokenizer),
         processing_class=tokenizer,
-        compute_metrics=_compute_metrics,
+        compute_metrics=_metrics_for(label_names),
         callbacks=[
             _best_saver(output_dir, tokenizer),
             persistent_trainer_callback(output_dir),
@@ -391,6 +401,7 @@ def _predict_encoder(
     model_spec: dict[str, Any],
     seed: int,
     output_dir: Path,
+    label_names: tuple[str, ...] = LABEL_NAMES,
 ) -> dict[str, Any]:
     from transformers import (
         AutoModelForSequenceClassification,
@@ -407,7 +418,7 @@ def _predict_encoder(
     if getattr(model.config, "pad_token_id", None) is None and tokenizer.pad_token_id is not None:
         model.config.pad_token_id = tokenizer.pad_token_id
     preprocess, preprocessing_metadata = build_text_preprocessor(model_key, model_spec)
-    dataset = EncoderDataset(rows, tokenizer, max_length, preprocess=preprocess)
+    dataset = EncoderDataset(rows, tokenizer, max_length, preprocess=preprocess, label_names=label_names)
     arguments = TrainingArguments(
         output_dir=str(output_dir / "prediction_tmp"),
         per_device_eval_batch_size=batch_size,
@@ -430,7 +441,7 @@ def _predict_encoder(
         torch.cuda.synchronize()
     elapsed = time.perf_counter() - started
     logits = output.predictions[0] if isinstance(output.predictions, tuple) else output.predictions
-    predictions = [LABEL_NAMES[index] for index in logits.argmax(axis=-1).tolist()]
+    predictions = [label_names[index] for index in logits.argmax(axis=-1).tolist()]
     metrics = classification_metrics(rows, predictions)
     metrics.update(
         {
