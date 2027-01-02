@@ -1,0 +1,110 @@
+{
+ "ckpt|xlmr": {
+  "point": -2.69,
+  "lo": -4.66,
+  "hi": -0.58,
+  "survives": true
+ },
+ "logodds|gemma": {
+  "point": 0.22,
+  "lo": 0.11,
+  "hi": 0.34,
+  "survives": true
+ },
+ "logodds|qwen": {
+  "point": 0.2,
+  "lo": 0.08,
+  "hi": 0.31,
+  "survives": true
+ },
+ "shared|xlmr": {
+  "point": -3.1,
+  "lo": -5.04,
+  "hi": -0.99,
+  "survives": true
+ },
+ "shared|muril": {
+  "point": -2.8,
+  "lo": -5.67,
+  "hi": 0.54,
+  "survives": false
+ },
+ "grids with 1e-5|gemma": {
+  "point": 3.11,
+  "lo": 0.97,
+  "hi": 5.39,
+  "survives": true
+ },
+ "grids with 1e-5|xlmr": {
+  "point": -2.69,
+  "lo": -4.8,
+  "hi": -0.57,
+  "survives": true
+ },
+ "preferred schedule|gemma": {
+  "point": 2.57,
+  "lo": 0.27,
+  "hi": 4.75,
+  "survives": true
+ },
+ "preferred schedule|xlmr": {
+  "point": -2.69,
+  "lo": -4.75,
+  "hi": -0.6,
+  "survives": true
+ },
+ "accuracy points|gemma": {
+  "point": 1.98,
+  "lo": 0.41,
+  "hi": 3.57,
+  "survives": true
+ },
+ "same content|gemma": {
+  "point": 1.54,
+  "lo": 0.27,
+  "hi": 2.91,
+  "survives": true
+ },
+ "same content|xlmr": {
+  "point": -1.26,
+  "lo": -2.64,
+  "hi": 0.04,
+  "survives": false
+ },
+ "same content|muril": {
+  "point": -2.54,
+  "lo": -3.75,
+  "hi": -1.27,
+  "survives": true
+ },
+ "against 30 epochs|gemma": {
+  "point": 2.16,
+  "lo": -0.11,
+  "hi": 4.23,
+  "survives": false
+ },
+ "slot values replaced|gemma": {
+  "point": 2.67,
+  "lo": -0.07,
+  "hi": 5.79,
+  "survives": false
+ },
+ "slot values replaced minus original|xlmr": {
+  "point": 2.54,
+  "lo": -0.11,
+  "hi": 5.0,
+  "survives": false
+ },
+ "difference between models|gemma-xlmr": {
+  "point": 4.3,
+  "lo": 1.24,
+  "hi": 7.09,
+  "survives": true
+ },
+ "original grid|xlmr": {
+  "point": -2.07,
+  "lo": -4.49,
+  "hi": 0.42,
+  "survives": false
+ }
+}
