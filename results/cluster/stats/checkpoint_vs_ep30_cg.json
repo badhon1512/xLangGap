@@ -1,0 +1,58 @@
+{
+ "gemma": {
+  "A_plus-B_plus": {
+   "point": 1.61,
+   "lo": -0.31,
+   "hi": 3.32,
+   "p_two_sided": 0.0984
+  },
+  "A_plus-B_plus_ep30": {
+   "point": 2.16,
+   "lo": 0.31,
+   "hi": 3.85,
+   "p_two_sided": 0.0244
+  }
+ },
+ "qwen": {
+  "A_plus-B_plus": {
+   "point": 0.59,
+   "lo": -1.84,
+   "hi": 3.0,
+   "p_two_sided": 0.644
+  },
+  "A_plus-B_plus_ep30": {
+   "point": 0.29,
+   "lo": -1.66,
+   "hi": 2.38,
+   "p_two_sided": 0.7108
+  }
+ },
+ "xlmr": {
+  "A_plus-B_plus": {
+   "point": -2.69,
+   "lo": -4.28,
+   "hi": -1.01,
+   "p_two_sided": 0.0028
+  },
+  "A_plus-B_plus_ep30": {
+   "point": -1.76,
+   "lo": -3.55,
+   "hi": 0.19,
+   "p_two_sided": 0.0668
+  }
+ },
+ "muril": {
+  "A_plus-B_plus": {
+   "point": -1.75,
+   "lo": -3.82,
+   "hi": 0.42,
+   "p_two_sided": 0.1168
+  },
+  "A_plus-B_plus_ep30": {
+   "point": -2.19,
+   "lo": -4.61,
+   "hi": 0.62,
+   "p_two_sided": 0.1288
+  }
+ }
+}
