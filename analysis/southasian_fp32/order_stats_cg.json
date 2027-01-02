@@ -18,16 +18,43 @@
   0.39,
   0.383
  ],
+ "rho_meangap_unseen_token_rate": [
+  0.64,
+  0.119
+ ],
  "rho_extgap_type_token_ratio": [
   0.39,
   0.383
+ ],
+ "rho_meangap_type_token_ratio": [
+  0.64,
+  0.119
  ],
  "rho_extgap_words_per_utterance": [
   -0.39,
   0.383
  ],
+ "rho_meangap_words_per_utterance": [
+  -0.64,
+  0.119
+ ],
  "rho_extgap_flagged_share": [
   -0.18,
   0.702
- ]
+ ],
+ "rho_meangap_flagged_share": [
+  0.21,
+  0.645
+ ],
+ "rho_owngap_fertility": {
+  "gemma": 0.43,
+  "qwen": -0.54,
+  "xlmr": -0.04,
+  "muril": 0.64,
+  "controlled": 0.82
+ },
+ "rho_model_mean_ttr": {
+  "B+": -0.11,
+  "C+": 0.86
+ }
 }
