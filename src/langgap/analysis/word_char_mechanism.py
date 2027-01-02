@@ -36,6 +36,7 @@ CONFIGS = {
     "word_plus_char": [dict(analyzer="word", token_pattern=r"\S+", ngram_range=(1, 2), min_df=2, max_features=75000),
                        dict(analyzer="char_wb", ngram_range=(3, 5), min_df=2, max_features=150000)],
 }
+MAIN = {"word_1_2": "word", "char_3_5": "char"}  # sweep rows that are the main word and character classifiers
 
 
 def norm(s: str) -> str:
@@ -99,10 +100,13 @@ def main() -> None:
                                  "seen": sc.stat(gaps(enc, lambda l: ~unseen[l]))}
         print(feat, out["existing"][feat], flush=True)
     # 2. sweep
-    jobs = [(n, l) for n in CONFIGS for l in LOCS]
+    # The two main configurations are the classifiers of the main tables: take their stored predictions, so that their
+    # rows equal those tables on every machine (a refit can move a borderline prediction). The others are fitted here.
+    preds: dict = {name: {l: bg.read(bg.ROOT / "results/cluster/tfidf/full" / f"{feat}_{l}.jsonl") for l in LOCS}
+                   for name, feat in MAIN.items()}
+    jobs = [(n, l) for n in CONFIGS if n not in MAIN for l in LOCS]
     with ProcessPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(fit, jobs))
-    preds: dict = {}
     for name, loc, p in results:
         preds.setdefault(name, {})[loc] = p
     for name in CONFIGS:
