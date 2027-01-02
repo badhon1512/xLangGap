@@ -6,6 +6,8 @@ Features: word uni+bigrams (whitespace tokens) and char_wb 3-5 grams; min_df 2, 
 no lowercasing. C in {0.1, 1, 10} selected per language on development Macro-F1; one test evaluation.
 Writes test predictions to results/cluster/tfidf/<scope>/<feature>_<locale>.jsonl and a summary to
 results/cluster/tfidf/summary.json. Statistics are computed later together with the neural results.
+The solver seed was fixed after the stored predictions were made; a rerun changes 11 predictions over all 176 runs
+(this grid and tfidf_all52), at most 0.06 Macro-F1 points per run.
 """
 from __future__ import annotations
 
@@ -62,7 +64,7 @@ def run(job: tuple[str, str, str, str]) -> dict:
     xdv, ydv = vec.transform([u for _, u, _ in split["dev"]]), [y for _, _, y in split["dev"]]
     best = None
     for c in C_GRID:
-        clf = LinearSVC(C=c, max_iter=20000).fit(xtr, ytr)
+        clf = LinearSVC(C=c, max_iter=20000, random_state=42).fit(xtr, ytr)
         f = macro_f1(np.array(ydv), clf.predict(xdv))
         if best is None or f > best[0]:
             best = (f, c, clf)
