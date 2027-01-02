@@ -1,0 +1,27 @@
+{
+ "settings": [
+  "gemma|A",
+  "qwen|A",
+  "xlmr|A",
+  "gemma|C_plus",
+  "qwen|C_plus",
+  "xlmr|C_plus",
+  "muril|C_plus"
+ ],
+ "shrink": 49,
+ "cases": 49,
+ "mean_full": 6.45,
+ "mean_approved": 5.15,
+ "shrink_by_lang": {
+  "ur-PK": 0.6,
+  "kn-IN": 0.19,
+  "ml-IN": 0.61,
+  "bn-BD": 1.63,
+  "te-IN": 1.62,
+  "hi-IN": 2.22,
+  "ta-IN": 2.25
+ },
+ "median_spearman": 0.86,
+ "W_full": 0.51,
+ "W_approved": 0.72
+}
