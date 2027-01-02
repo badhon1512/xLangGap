@@ -5,9 +5,11 @@ Qwen3, XLM-R and C+ for all four models (decoders: C+ without end token) = 7 set
 English-minus-target Macro-F1 gap (seed mean) on all test items and on the language's judge-approved items (English
 scored on the same items). Reports shrink counts, mean gaps, the median Spearman correlation between the full and
 approved orders, and Kendall's W across settings for both orders.
-Output: results/cluster/stats/approved_order_cg.json
+Macro-F1 averages over the intents present in the scored items, as in langgap.stats.bootstrap_gaps.Scorer.
+Output: results/cluster/stats/approved_order_cg_v2.json
 With --all: all 23 settings of the ranking analysis (4 models x 6 conditions, MuRIL A excluded);
-output results/cluster/stats/approved_order_all_cg.json
+output results/cluster/stats/approved_order_all_cg_v2.json
+(the files without _v2 also averaged over intents that were predicted but absent from the scored items)
 """
 from __future__ import annotations
 
@@ -32,7 +34,9 @@ def kendall_w(ranks: np.ndarray) -> float:
 
 
 def f1(runs, ids) -> float:
-    return float(np.mean([100 * f1_score([r[i][0] for i in ids], [r[i][1] for i in ids], average="macro")
+    gold = [runs[0][i][0] for i in ids]
+    labels = sorted(set(gold))
+    return float(np.mean([100 * f1_score(gold, [r[i][1] for i in ids], labels=labels, average="macro", zero_division=0)
                           for r in runs]))
 
 
@@ -62,7 +66,7 @@ def main() -> None:
            "W_full": round(kendall_w(np.stack([rankdata(x) for x in full])), 2),
            "W_approved": round(kendall_w(np.stack([rankdata(x) for x in appr])), 2)}
     print(json.dumps(out, indent=1))
-    name = "approved_order_all_cg.json" if all_mode else "approved_order_cg.json"
+    name = "approved_order_all_cg_v2.json" if all_mode else "approved_order_cg_v2.json"
     (R / "stats" / name).write_text(json.dumps(out, indent=1), encoding="utf-8")
 
 
