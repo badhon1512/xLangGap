@@ -1,0 +1,96 @@
+{
+ "protocol": {
+  "dataset": "MASSIVE 1.1; scope full",
+  "locales": [
+   "en-US",
+   "ur-PK",
+   "kn-IN",
+   "ml-IN",
+   "bn-BD",
+   "te-IN",
+   "hi-IN",
+   "ta-IN"
+  ],
+  "train_split": "train",
+  "train_examples": 11514,
+  "selection_split": "dev",
+  "selection_examples": 2033,
+  "final_split": "test",
+  "test_examples": 2974,
+  "selection_metric": "macro_f1",
+  "selection_tie_breaker": "lower_eval_loss",
+  "evaluation_label_policy": "labels_with_gold_support_in_each_official_split",
+  "reported_metrics": [
+   "macro_f1",
+   "balanced_accuracy",
+   "accuracy",
+   "macro_precision",
+   "macro_recall",
+   "weighted_f1",
+   "per_intent_f1",
+   "latency",
+   "peak_memory",
+   "parameter_count"
+  ],
+  "seeds": [
+   42
+  ],
+  "class_weighting": "none",
+  "test_policy": "For each model and language, evaluate the frozen full-development-selected checkpoint once on the official test split."
+ },
+ "pretrained_encoders": {
+  "shared": {
+   "task": "sequence_classification",
+   "num_labels": 60,
+   "input_format": "raw_utterance_without_instruction_or_label_inventory",
+   "max_length": 256,
+   "batch_size": 16,
+   "gradient_accumulation_steps": 1,
+   "effective_batch_size": 16,
+   "epochs": 15,
+   "maximum_evaluations": 15,
+   "learning_rate_grid": [
+    2e-05
+   ],
+   "optimizer": "adamw_torch",
+   "weight_decay": 0.01,
+   "warmup_ratio": 0.05,
+   "lr_scheduler": "linear_with_warmup",
+   "max_grad_norm": 1.0,
+   "gradient_checkpointing": true,
+   "mixed_precision": "bf16_if_supported_else_fp16",
+   "early_stopping": false,
+   "selection_metric": "macro_f1",
+   "selection_tie_breaker": "lower_eval_loss",
+   "alignment_note": "Random weights, released tokenizer, extended schedule. Identical data, architecture, precision, selection rule, and test policy across languages; seeds 43 and 44 reuse the LR selected with seed 42.",
+   "reuse_from": [
+    "/results/cluster/cgshlr/",
+    "/results/cluster/full/"
+   ]
+  },
+  "muril_base_random_init_classifier": {
+   "enabled": true,
+   "run_by_default": true,
+   "locales": [
+    "en-US",
+    "ur-PK",
+    "kn-IN",
+    "ml-IN",
+    "bn-BD",
+    "te-IN",
+    "hi-IN",
+    "ta-IN"
+   ],
+   "model_id": "google/muril-base-cased",
+   "revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+   "preprocessing": "none",
+   "training_regime": "full_training_from_random_initialization",
+   "weight_initialization": "native_random_from_config",
+   "tokenizer_initialization": "pretrained_from_pinned_muril_checkpoint",
+   "quantization": "none",
+   "adapter": "none",
+   "load_in_mixed_precision": false,
+   "classification_head": "native_transformers_60_way_sequence_classification"
+  }
+ }
+}

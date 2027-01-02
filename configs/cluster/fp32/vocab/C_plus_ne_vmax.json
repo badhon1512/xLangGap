@@ -1,0 +1,191 @@
+{
+ "protocol": {
+  "dataset": "MASSIVE 1.1; scope full",
+  "locales": [
+   "en-US",
+   "ur-PK",
+   "kn-IN",
+   "ml-IN",
+   "bn-BD",
+   "te-IN",
+   "hi-IN",
+   "ta-IN"
+  ],
+  "train_split": "train",
+  "train_examples": 11514,
+  "selection_split": "dev",
+  "selection_examples": 2033,
+  "final_split": "test",
+  "test_examples": 2974,
+  "selection_metric": "macro_f1",
+  "selection_tie_breaker": "lower_eval_loss",
+  "evaluation_label_policy": "labels_with_gold_support_in_each_official_split",
+  "reported_metrics": [
+   "macro_f1",
+   "balanced_accuracy",
+   "accuracy",
+   "macro_precision",
+   "macro_recall",
+   "weighted_f1",
+   "per_intent_f1",
+   "latency",
+   "peak_memory",
+   "parameter_count"
+  ],
+  "seeds": [
+   42
+  ],
+  "class_weighting": "none",
+  "test_policy": "For each model and language, evaluate the frozen full-development-selected checkpoint once on the official test split."
+ },
+ "pretrained_encoders": {
+  "shared": {
+   "task": "sequence_classification",
+   "num_labels": 60,
+   "input_format": "raw_utterance_without_instruction_or_label_inventory",
+   "max_length": 256,
+   "batch_size": 16,
+   "gradient_accumulation_steps": 1,
+   "effective_batch_size": 16,
+   "epochs": 15,
+   "maximum_evaluations": 15,
+   "learning_rate_grid": [
+    2e-05,
+    0.0001,
+    0.0003
+   ],
+   "optimizer": "adamw_torch",
+   "weight_decay": 0.01,
+   "warmup_ratio": 0.05,
+   "lr_scheduler": "linear_with_warmup",
+   "max_grad_norm": 1.0,
+   "gradient_checkpointing": true,
+   "mixed_precision": "bf16_if_supported_else_fp16",
+   "early_stopping": false,
+   "selection_metric": "macro_f1",
+   "selection_tie_breaker": "lower_eval_loss",
+   "alignment_note": "Random weights, controlled 4k tokenizer, extended schedule. Identical data, architecture, precision, selection rule, and test policy across languages; seeds 43 and 44 reuse the LR selected with seed 42. Precision check: weights loaded in float32 (FP32 master weights, bfloat16 autocast). Vocabulary-size sweep: per-language tokenizer vmax."
+  },
+  "gemma_3_270m_controlled_tokenizer_random_classifier": {
+   "enabled": true,
+   "run_by_default": true,
+   "locales": [
+    "en-US",
+    "ur-PK",
+    "kn-IN",
+    "ml-IN",
+    "bn-BD",
+    "te-IN",
+    "hi-IN",
+    "ta-IN"
+   ],
+   "model_id": "google/gemma-3-270m-it",
+   "revision": "ac82b4e820549b854eebf28ce6dedaf9fdfa17b3",
+   "preprocessing": "none",
+   "training_regime": "full_training_from_random_initialization_with_controlled_monolingual_tokenizer",
+   "weight_initialization": "native_random_from_config",
+   "tokenizer_initialization": "independent_train_only_sentencepiece_unigram_vmax_no_eos",
+   "tokenizer_paths": {
+    "en-US": "artifacts/controlled_tokenizers_noeos_vmax/en-US",
+    "ur-PK": "artifacts/controlled_tokenizers_noeos_vmax/ur-PK",
+    "kn-IN": "artifacts/controlled_tokenizers_noeos_vmax/kn-IN",
+    "ml-IN": "artifacts/controlled_tokenizers_noeos_vmax/ml-IN",
+    "bn-BD": "artifacts/controlled_tokenizers_noeos_vmax/bn-BD",
+    "te-IN": "artifacts/controlled_tokenizers_noeos_vmax/te-IN",
+    "hi-IN": "artifacts/controlled_tokenizers_noeos_vmax/hi-IN",
+    "ta-IN": "artifacts/controlled_tokenizers_noeos_vmax/ta-IN"
+   },
+   "tokenizer_use_fast": true,
+   "controlled_vocabulary_size": {
+    "en-US": 4803,
+    "ur-PK": 5141,
+    "hi-IN": 6139,
+    "bn-BD": 6661,
+    "kn-IN": 8665,
+    "ta-IN": 8711,
+    "te-IN": 8954,
+    "ml-IN": 10061
+   },
+   "quantization": "none",
+   "adapter": "none",
+   "load_in_mixed_precision": false,
+   "classification_head": "native_transformers_60_way_sequence_classification"
+  },
+  "qwen3_0_6b_controlled_tokenizer_random_classifier": {
+   "enabled": true,
+   "run_by_default": true,
+   "locales": [
+    "en-US",
+    "ur-PK",
+    "kn-IN",
+    "ml-IN",
+    "bn-BD",
+    "te-IN",
+    "hi-IN",
+    "ta-IN"
+   ],
+   "model_id": "Qwen/Qwen3-0.6B",
+   "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+   "preprocessing": "none",
+   "training_regime": "full_training_from_random_initialization_with_controlled_monolingual_tokenizer",
+   "weight_initialization": "native_random_from_config",
+   "tokenizer_initialization": "independent_train_only_sentencepiece_unigram_vmax_no_eos",
+   "tokenizer_paths": {
+    "en-US": "artifacts/controlled_tokenizers_noeos_vmax/en-US",
+    "ur-PK": "artifacts/controlled_tokenizers_noeos_vmax/ur-PK",
+    "kn-IN": "artifacts/controlled_tokenizers_noeos_vmax/kn-IN",
+    "ml-IN": "artifacts/controlled_tokenizers_noeos_vmax/ml-IN",
+    "bn-BD": "artifacts/controlled_tokenizers_noeos_vmax/bn-BD",
+    "te-IN": "artifacts/controlled_tokenizers_noeos_vmax/te-IN",
+    "hi-IN": "artifacts/controlled_tokenizers_noeos_vmax/hi-IN",
+    "ta-IN": "artifacts/controlled_tokenizers_noeos_vmax/ta-IN"
+   },
+   "tokenizer_use_fast": true,
+   "controlled_vocabulary_size": {
+    "en-US": 4803,
+    "ur-PK": 5141,
+    "hi-IN": 6139,
+    "bn-BD": 6661,
+    "kn-IN": 8665,
+    "ta-IN": 8711,
+    "te-IN": 8954,
+    "ml-IN": 10061
+   },
+   "quantization": "none",
+   "adapter": "none",
+   "load_in_mixed_precision": false,
+   "classification_head": "native_transformers_60_way_sequence_classification"
+  }
+ },
+ "controlled_tokenizer": {
+  "algorithm": "sentencepiece_unigram",
+  "vocabulary_size": {
+   "en-US": 4803,
+   "ur-PK": 5141,
+   "hi-IN": 6139,
+   "bn-BD": 6661,
+   "kn-IN": 8665,
+   "ta-IN": 8711,
+   "te-IN": 8954,
+   "ml-IN": 10061
+  },
+  "normalization": "nfkc",
+  "character_coverage": 1.0,
+  "byte_fallback": true,
+  "training_split": "train_only",
+  "trainer_threads": 1,
+  "shuffle_input_sentence": false,
+  "reuse_policy": "One fixed independently trained tokenizer per language, trained on that language's full official training split, is reused across model families, seeds, and data subsets.",
+  "paths": {
+   "en-US": "artifacts/controlled_tokenizers_noeos_vmax/en-US",
+   "ur-PK": "artifacts/controlled_tokenizers_noeos_vmax/ur-PK",
+   "kn-IN": "artifacts/controlled_tokenizers_noeos_vmax/kn-IN",
+   "ml-IN": "artifacts/controlled_tokenizers_noeos_vmax/ml-IN",
+   "bn-BD": "artifacts/controlled_tokenizers_noeos_vmax/bn-BD",
+   "te-IN": "artifacts/controlled_tokenizers_noeos_vmax/te-IN",
+   "hi-IN": "artifacts/controlled_tokenizers_noeos_vmax/hi-IN",
+   "ta-IN": "artifacts/controlled_tokenizers_noeos_vmax/ta-IN"
+  },
+  "post_processor": "<s> $A (no </s>; decoders pool the last lexical token)"
+ }
+}
