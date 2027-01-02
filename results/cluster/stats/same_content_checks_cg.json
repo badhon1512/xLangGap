@@ -1,0 +1,820 @@
+{
+ "same_content": {
+  "gemma|original_grid|f1": {
+   "point": 0.78,
+   "lo": -0.24,
+   "hi": 1.89,
+   "p_two_sided": 0.1344
+  },
+  "gemma|original_grid|accuracy": {
+   "point": 0.65,
+   "lo": -0.1,
+   "hi": 1.43,
+   "p_two_sided": 0.0848
+  },
+  "gemma|original_grid|log_odds": {
+   "point": 0.05,
+   "lo": 0.0,
+   "hi": 0.09,
+   "p_two_sided": 0.0392
+  },
+  "gemma|original_grid|level|A_plus": {
+   "point": 0.87,
+   "lo": 0.0,
+   "hi": 1.75,
+   "p_two_sided": 0.0488
+  },
+  "gemma|original_grid|level|B_plus": {
+   "point": 0.09,
+   "lo": -0.9,
+   "hi": 1.09,
+   "p_two_sided": 0.8888
+  },
+  "qwen|original_grid|f1": {
+   "point": -0.51,
+   "lo": -1.71,
+   "hi": 0.68,
+   "p_two_sided": 0.3992
+  },
+  "qwen|original_grid|accuracy": {
+   "point": 0.02,
+   "lo": -0.75,
+   "hi": 0.78,
+   "p_two_sided": 0.9496
+  },
+  "qwen|original_grid|log_odds": {
+   "point": 0.03,
+   "lo": -0.02,
+   "hi": 0.07,
+   "p_two_sided": 0.2848
+  },
+  "qwen|original_grid|level|A_plus": {
+   "point": 1.49,
+   "lo": 0.51,
+   "hi": 2.45,
+   "p_two_sided": 0.0012
+  },
+  "qwen|original_grid|level|B_plus": {
+   "point": 2.0,
+   "lo": 0.98,
+   "hi": 3.05,
+   "p_two_sided": 0.0
+  },
+  "gemma|common_grid": {
+   "point": 1.54,
+   "lo": 0.55,
+   "hi": 2.61,
+   "p_two_sided": 0.0032
+  },
+  "gemma|common_grid|without_seed42_item_only": {
+   "point": 1.55,
+   "lo": 0.66,
+   "hi": 2.5,
+   "p_two_sided": 0.0008
+  },
+  "qwen|common_grid": {
+   "point": -0.59,
+   "lo": -1.76,
+   "hi": 0.56,
+   "p_two_sided": 0.2844
+  },
+  "qwen|common_grid|without_seed42_item_only": {
+   "point": -1.22,
+   "lo": -2.14,
+   "hi": -0.36,
+   "p_two_sided": 0.0056
+  },
+  "xlmr|common_grid": {
+   "point": -1.26,
+   "lo": -2.41,
+   "hi": -0.18,
+   "p_two_sided": 0.0244
+  },
+  "xlmr|common_grid|without_seed42_item_only": {
+   "point": -1.16,
+   "lo": -2.27,
+   "hi": -0.07,
+   "p_two_sided": 0.0364
+  },
+  "muril|common_grid": {
+   "point": -2.54,
+   "lo": -3.56,
+   "hi": -1.52,
+   "p_two_sided": 0.0
+  },
+  "muril|common_grid|without_seed42_item_only": {
+   "point": -2.41,
+   "lo": -3.3,
+   "hi": -1.52,
+   "p_two_sided": 0.0
+  }
+ },
+ "same_content_pairs": {
+  "gemma|qwen": {
+   "point": 2.13,
+   "lo": 0.81,
+   "hi": 3.61,
+   "p_two_sided": 0.0008,
+   "holm": true
+  },
+  "gemma|xlmr": {
+   "point": 2.8,
+   "lo": 1.28,
+   "hi": 4.48,
+   "p_two_sided": 0.0,
+   "holm": true
+  },
+  "gemma|muril": {
+   "point": 4.07,
+   "lo": 2.63,
+   "hi": 5.6,
+   "p_two_sided": 0.0,
+   "holm": true
+  },
+  "qwen|xlmr": {
+   "point": 0.67,
+   "lo": -0.99,
+   "hi": 2.34,
+   "p_two_sided": 0.4452,
+   "holm": false
+  },
+  "qwen|muril": {
+   "point": 1.94,
+   "lo": 0.36,
+   "hi": 3.52,
+   "p_two_sided": 0.018,
+   "holm": false
+  },
+  "xlmr|muril": {
+   "point": 1.27,
+   "lo": -0.03,
+   "hi": 2.51,
+   "p_two_sided": 0.0572,
+   "holm": false
+  },
+  "gemma_original_grid|xlmr": {
+   "point": 2.04,
+   "lo": 0.5,
+   "hi": 3.69,
+   "p_two_sided": 0.0096
+  },
+  "gemma_original_grid|muril": {
+   "point": 3.32,
+   "lo": 1.89,
+   "hi": 4.83,
+   "p_two_sided": 0.0
+  },
+  "qwen_original_grid|xlmr": {
+   "point": 0.75,
+   "lo": -0.85,
+   "hi": 2.44,
+   "p_two_sided": 0.342
+  },
+  "qwen_original_grid|muril": {
+   "point": 2.02,
+   "lo": 0.45,
+   "hi": 3.64,
+   "p_two_sided": 0.016
+  }
+ },
+ "rates": {
+  "gemma|A_plus|target": {},
+  "gemma|A_plus|bt": {},
+  "gemma|B_plus|target": {},
+  "gemma|B_plus|bt": {
+   "bn-BD": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "te-IN": {
+    "common": 2e-05,
+    "original": 0.0001
+   }
+  },
+  "qwen|A_plus|target": {},
+  "qwen|A_plus|bt": {},
+  "qwen|B_plus|target": {
+   "ur-PK": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "bn-BD": {
+    "common": 2e-05,
+    "original": 0.0001
+   },
+   "ta-IN": {
+    "common": 2e-05,
+    "original": 0.0001
+   }
+  },
+  "qwen|B_plus|bt": {
+   "hi-IN": {
+    "common": 2e-05,
+    "original": 0.0001
+   }
+  }
+ },
+ "gemma_minus_xlmr": {
+  "main": {
+   "point": 4.3,
+   "lo": 1.82,
+   "hi": 6.55,
+   "p_two_sided": 0.0
+  },
+  "accuracy": {
+   "point": 2.51,
+   "lo": 0.93,
+   "hi": 4.08,
+   "p_two_sided": 0.0008
+  },
+  "log_odds": {
+   "point": 0.19,
+   "lo": 0.07,
+   "hi": 0.3,
+   "p_two_sided": 0.0016
+  },
+  "random_30_epochs": {
+   "point": 3.93,
+   "lo": 1.41,
+   "hi": 6.2,
+   "p_two_sided": 0.0016
+  },
+  "short_schedule": {
+   "point": -0.82,
+   "lo": -3.54,
+   "hi": 1.82,
+   "p_two_sided": 0.5724
+  }
+ },
+ "tfidf45": {
+  "word": {
+   "n": 45,
+   "above_english": [],
+   "detectably_above": [],
+   "n_detectably_below": 42,
+   "gaps": {
+    "af-ZA": {
+     "point": 3.9,
+     "lo": 1.75,
+     "hi": 5.86,
+     "p_two_sided": 0.0008
+    },
+    "am-ET": {
+     "point": 9.94,
+     "lo": 6.86,
+     "hi": 12.72,
+     "p_two_sided": 0.0
+    },
+    "ar-SA": {
+     "point": 10.74,
+     "lo": 7.62,
+     "hi": 13.25,
+     "p_two_sided": 0.0
+    },
+    "az-AZ": {
+     "point": 5.18,
+     "lo": 2.13,
+     "hi": 7.7,
+     "p_two_sided": 0.0004
+    },
+    "bn-BD": {
+     "point": 4.41,
+     "lo": 1.79,
+     "hi": 6.78,
+     "p_two_sided": 0.0004
+    },
+    "ca-ES": {
+     "point": 4.94,
+     "lo": 1.99,
+     "hi": 7.48,
+     "p_two_sided": 0.0008
+    },
+    "cy-GB": {
+     "point": 3.88,
+     "lo": 1.43,
+     "hi": 6.02,
+     "p_two_sided": 0.0016
+    },
+    "da-DK": {
+     "point": 6.1,
+     "lo": 3.62,
+     "hi": 8.36,
+     "p_two_sided": 0.0
+    },
+    "de-DE": {
+     "point": 7.2,
+     "lo": 4.37,
+     "hi": 9.64,
+     "p_two_sided": 0.0
+    },
+    "el-GR": {
+     "point": 4.15,
+     "lo": 1.28,
+     "hi": 6.9,
+     "p_two_sided": 0.0052
+    },
+    "es-ES": {
+     "point": 4.98,
+     "lo": 2.78,
+     "hi": 7.04,
+     "p_two_sided": 0.0
+    },
+    "fa-IR": {
+     "point": 3.54,
+     "lo": 1.0,
+     "hi": 5.96,
+     "p_two_sided": 0.0072
+    },
+    "fi-FI": {
+     "point": 8.87,
+     "lo": 5.92,
+     "hi": 11.33,
+     "p_two_sided": 0.0
+    },
+    "fr-FR": {
+     "point": 3.97,
+     "lo": 1.2,
+     "hi": 6.23,
+     "p_two_sided": 0.0052
+    },
+    "he-IL": {
+     "point": 5.74,
+     "lo": 3.15,
+     "hi": 8.32,
+     "p_two_sided": 0.0004
+    },
+    "hi-IN": {
+     "point": 5.63,
+     "lo": 2.9,
+     "hi": 8.04,
+     "p_two_sided": 0.0
+    },
+    "hu-HU": {
+     "point": 8.42,
+     "lo": 5.9,
+     "hi": 11.04,
+     "p_two_sided": 0.0
+    },
+    "hy-AM": {
+     "point": 8.65,
+     "lo": 6.08,
+     "hi": 11.27,
+     "p_two_sided": 0.0
+    },
+    "id-ID": {
+     "point": 2.5,
+     "lo": -0.3,
+     "hi": 4.51,
+     "p_two_sided": 0.0848
+    },
+    "is-IS": {
+     "point": 4.97,
+     "lo": 2.37,
+     "hi": 7.16,
+     "p_two_sided": 0.0
+    },
+    "it-IT": {
+     "point": 3.31,
+     "lo": 0.32,
+     "hi": 5.77,
+     "p_two_sided": 0.0276
+    },
+    "jv-ID": {
+     "point": 5.71,
+     "lo": 3.01,
+     "hi": 8.1,
+     "p_two_sided": 0.0
+    },
+    "ka-GE": {
+     "point": 12.89,
+     "lo": 9.83,
+     "hi": 15.68,
+     "p_two_sided": 0.0
+    },
+    "kn-IN": {
+     "point": 8.27,
+     "lo": 5.43,
+     "hi": 10.62,
+     "p_two_sided": 0.0
+    },
+    "ko-KR": {
+     "point": 7.04,
+     "lo": 4.33,
+     "hi": 9.52,
+     "p_two_sided": 0.0
+    },
+    "lv-LV": {
+     "point": 4.81,
+     "lo": 2.1,
+     "hi": 7.24,
+     "p_two_sided": 0.0012
+    },
+    "ml-IN": {
+     "point": 10.97,
+     "lo": 8.57,
+     "hi": 13.15,
+     "p_two_sided": 0.0
+    },
+    "mn-MN": {
+     "point": 6.28,
+     "lo": 3.82,
+     "hi": 8.65,
+     "p_two_sided": 0.0
+    },
+    "ms-MY": {
+     "point": 1.69,
+     "lo": -0.83,
+     "hi": 3.86,
+     "p_two_sided": 0.1868
+    },
+    "nb-NO": {
+     "point": 5.64,
+     "lo": 3.38,
+     "hi": 7.69,
+     "p_two_sided": 0.0
+    },
+    "nl-NL": {
+     "point": 4.49,
+     "lo": 2.22,
+     "hi": 6.62,
+     "p_two_sided": 0.0
+    },
+    "pl-PL": {
+     "point": 4.3,
+     "lo": 1.39,
+     "hi": 6.5,
+     "p_two_sided": 0.0028
+    },
+    "pt-PT": {
+     "point": 3.13,
+     "lo": 0.47,
+     "hi": 5.54,
+     "p_two_sided": 0.0192
+    },
+    "ro-RO": {
+     "point": 6.19,
+     "lo": 2.91,
+     "hi": 8.95,
+     "p_two_sided": 0.0004
+    },
+    "ru-RU": {
+     "point": 5.76,
+     "lo": 2.89,
+     "hi": 8.13,
+     "p_two_sided": 0.0
+    },
+    "sl-SL": {
+     "point": 6.51,
+     "lo": 3.81,
+     "hi": 8.86,
+     "p_two_sided": 0.0
+    },
+    "sq-AL": {
+     "point": 3.95,
+     "lo": 1.57,
+     "hi": 6.44,
+     "p_two_sided": 0.0012
+    },
+    "sv-SE": {
+     "point": 7.74,
+     "lo": 5.22,
+     "hi": 9.9,
+     "p_two_sided": 0.0
+    },
+    "sw-KE": {
+     "point": 2.61,
+     "lo": -0.0,
+     "hi": 5.05,
+     "p_two_sided": 0.0504
+    },
+    "ta-IN": {
+     "point": 11.24,
+     "lo": 8.53,
+     "hi": 13.63,
+     "p_two_sided": 0.0
+    },
+    "te-IN": {
+     "point": 10.45,
+     "lo": 7.84,
+     "hi": 12.74,
+     "p_two_sided": 0.0
+    },
+    "tl-PH": {
+     "point": 2.97,
+     "lo": 0.69,
+     "hi": 5.32,
+     "p_two_sided": 0.0124
+    },
+    "tr-TR": {
+     "point": 6.84,
+     "lo": 4.0,
+     "hi": 9.21,
+     "p_two_sided": 0.0
+    },
+    "ur-PK": {
+     "point": 5.5,
+     "lo": 2.66,
+     "hi": 8.2,
+     "p_two_sided": 0.0
+    },
+    "vi-VN": {
+     "point": 2.23,
+     "lo": 0.14,
+     "hi": 4.38,
+     "p_two_sided": 0.0368
+    }
+   }
+  },
+  "char": {
+   "n": 45,
+   "above_english": [
+    "ca-ES",
+    "az-AZ",
+    "ms-MY",
+    "ru-RU",
+    "pl-PL",
+    "lv-LV",
+    "id-ID",
+    "pt-PT",
+    "sv-SE",
+    "cy-GB"
+   ],
+   "detectably_above": [
+    "ms-MY"
+   ],
+   "n_detectably_below": 10,
+   "gaps": {
+    "af-ZA": {
+     "point": 0.2,
+     "lo": -1.62,
+     "hi": 2.14,
+     "p_two_sided": 0.7832
+    },
+    "am-ET": {
+     "point": 4.86,
+     "lo": 2.21,
+     "hi": 7.66,
+     "p_two_sided": 0.0004
+    },
+    "ar-SA": {
+     "point": 6.11,
+     "lo": 3.27,
+     "hi": 8.63,
+     "p_two_sided": 0.0
+    },
+    "az-AZ": {
+     "point": -1.99,
+     "lo": -4.16,
+     "hi": 0.28,
+     "p_two_sided": 0.0824
+    },
+    "bn-BD": {
+     "point": 3.26,
+     "lo": 0.8,
+     "hi": 5.89,
+     "p_two_sided": 0.008
+    },
+    "ca-ES": {
+     "point": -2.11,
+     "lo": -4.52,
+     "hi": 0.01,
+     "p_two_sided": 0.0516
+    },
+    "cy-GB": {
+     "point": -0.32,
+     "lo": -2.37,
+     "hi": 1.84,
+     "p_two_sided": 0.8332
+    },
+    "da-DK": {
+     "point": 0.2,
+     "lo": -1.52,
+     "hi": 2.16,
+     "p_two_sided": 0.7284
+    },
+    "de-DE": {
+     "point": 1.02,
+     "lo": -1.41,
+     "hi": 3.28,
+     "p_two_sided": 0.4512
+    },
+    "el-GR": {
+     "point": 0.26,
+     "lo": -1.82,
+     "hi": 2.33,
+     "p_two_sided": 0.7952
+    },
+    "es-ES": {
+     "point": 1.26,
+     "lo": -1.38,
+     "hi": 4.06,
+     "p_two_sided": 0.3416
+    },
+    "fa-IR": {
+     "point": 0.37,
+     "lo": -2.23,
+     "hi": 2.96,
+     "p_two_sided": 0.7672
+    },
+    "fi-FI": {
+     "point": 0.6,
+     "lo": -1.74,
+     "hi": 3.36,
+     "p_two_sided": 0.6456
+    },
+    "fr-FR": {
+     "point": 1.47,
+     "lo": -0.77,
+     "hi": 3.81,
+     "p_two_sided": 0.1912
+    },
+    "he-IL": {
+     "point": 1.84,
+     "lo": -0.17,
+     "hi": 3.92,
+     "p_two_sided": 0.0692
+    },
+    "hi-IN": {
+     "point": 2.51,
+     "lo": -0.1,
+     "hi": 5.1,
+     "p_two_sided": 0.0644
+    },
+    "hu-HU": {
+     "point": 2.32,
+     "lo": -0.14,
+     "hi": 4.89,
+     "p_two_sided": 0.0728
+    },
+    "hy-AM": {
+     "point": 1.72,
+     "lo": -0.75,
+     "hi": 4.11,
+     "p_two_sided": 0.1812
+    },
+    "id-ID": {
+     "point": -1.13,
+     "lo": -3.37,
+     "hi": 0.83,
+     "p_two_sided": 0.2384
+    },
+    "is-IS": {
+     "point": 0.0,
+     "lo": -2.3,
+     "hi": 2.17,
+     "p_two_sided": 0.9656
+    },
+    "it-IT": {
+     "point": 0.43,
+     "lo": -2.29,
+     "hi": 2.91,
+     "p_two_sided": 0.7744
+    },
+    "jv-ID": {
+     "point": 1.84,
+     "lo": -0.46,
+     "hi": 4.25,
+     "p_two_sided": 0.1188
+    },
+    "ka-GE": {
+     "point": 5.07,
+     "lo": 2.97,
+     "hi": 7.34,
+     "p_two_sided": 0.0
+    },
+    "kn-IN": {
+     "point": 1.56,
+     "lo": -1.21,
+     "hi": 4.31,
+     "p_two_sided": 0.27
+    },
+    "ko-KR": {
+     "point": 2.85,
+     "lo": 0.42,
+     "hi": 5.46,
+     "p_two_sided": 0.0196
+    },
+    "lv-LV": {
+     "point": -1.36,
+     "lo": -3.75,
+     "hi": 0.79,
+     "p_two_sided": 0.2012
+    },
+    "ml-IN": {
+     "point": 2.81,
+     "lo": 0.62,
+     "hi": 5.2,
+     "p_two_sided": 0.008
+    },
+    "mn-MN": {
+     "point": 2.25,
+     "lo": -0.24,
+     "hi": 4.95,
+     "p_two_sided": 0.0764
+    },
+    "ms-MY": {
+     "point": -1.93,
+     "lo": -3.8,
+     "hi": -0.0,
+     "p_two_sided": 0.05
+    },
+    "nb-NO": {
+     "point": 1.39,
+     "lo": -0.75,
+     "hi": 3.56,
+     "p_two_sided": 0.2036
+    },
+    "nl-NL": {
+     "point": 0.57,
+     "lo": -1.5,
+     "hi": 2.73,
+     "p_two_sided": 0.5828
+    },
+    "pl-PL": {
+     "point": -1.57,
+     "lo": -4.0,
+     "hi": 0.83,
+     "p_two_sided": 0.2188
+    },
+    "pt-PT": {
+     "point": -1.02,
+     "lo": -3.24,
+     "hi": 1.29,
+     "p_two_sided": 0.394
+    },
+    "ro-RO": {
+     "point": 0.51,
+     "lo": -2.32,
+     "hi": 3.65,
+     "p_two_sided": 0.7116
+    },
+    "ru-RU": {
+     "point": -1.88,
+     "lo": -4.22,
+     "hi": 0.4,
+     "p_two_sided": 0.1096
+    },
+    "sl-SL": {
+     "point": 1.12,
+     "lo": -1.24,
+     "hi": 3.48,
+     "p_two_sided": 0.3264
+    },
+    "sq-AL": {
+     "point": 1.08,
+     "lo": -1.74,
+     "hi": 4.06,
+     "p_two_sided": 0.4464
+    },
+    "sv-SE": {
+     "point": -0.87,
+     "lo": -3.0,
+     "hi": 1.32,
+     "p_two_sided": 0.4488
+    },
+    "sw-KE": {
+     "point": 1.08,
+     "lo": -0.87,
+     "hi": 3.24,
+     "p_two_sided": 0.2512
+    },
+    "ta-IN": {
+     "point": 2.67,
+     "lo": 0.17,
+     "hi": 4.95,
+     "p_two_sided": 0.0324
+    },
+    "te-IN": {
+     "point": 4.23,
+     "lo": 2.04,
+     "hi": 6.21,
+     "p_two_sided": 0.0
+    },
+    "tl-PH": {
+     "point": 1.15,
+     "lo": -1.17,
+     "hi": 3.54,
+     "p_two_sided": 0.3212
+    },
+    "tr-TR": {
+     "point": 2.59,
+     "lo": -0.43,
+     "hi": 5.43,
+     "p_two_sided": 0.088
+    },
+    "ur-PK": {
+     "point": 3.72,
+     "lo": 1.42,
+     "hi": 6.27,
+     "p_two_sided": 0.0008
+    },
+    "vi-VN": {
+     "point": 3.58,
+     "lo": 1.06,
+     "hi": 6.19,
+     "p_two_sided": 0.0048
+    }
+   }
+  }
+ }
+}
