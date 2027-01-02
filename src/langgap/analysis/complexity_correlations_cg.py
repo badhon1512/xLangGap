@@ -9,7 +9,7 @@ Complexity per language, from the MASSIVE splits (whitespace words, lowercased):
              analysis/southasian/tokens_words.json)
 Gap per language: Macro-F1(English) - Macro-F1(target) on the test split, mean over seeds 42-44 (point estimates).
 Languages: the seven South Asian targets.
-Spearman rho with a two-sided permutation p-value (20,000 permutations). n is 7 to 9, so only strong
+Spearman rho with a two-sided permutation p-value (20,000 permutations). n is 7, so only strong
 associations can be detected. Reads results only; writes analysis/southasian_fp32/complexity_correlations_cg.json.
 """
 from __future__ import annotations
