@@ -1,0 +1,82 @@
+{
+ "gemma": {
+  "original": {
+   "point": 1.61,
+   "lo": -0.26,
+   "hi": 3.36,
+   "p_le_0": 0.0478
+  },
+  "delex": {
+   "point": 2.67,
+   "lo": 0.43,
+   "hi": 5.22,
+   "p_le_0": 0.0092
+  },
+  "delex_minus_original": {
+   "point": 1.06,
+   "lo": -1.38,
+   "hi": 3.89,
+   "p_le_0": 0.1796
+  }
+ },
+ "qwen": {
+  "original": {
+   "point": 0.59,
+   "lo": -1.79,
+   "hi": 3.13,
+   "p_le_0": 0.3138
+  },
+  "delex": {
+   "point": 0.88,
+   "lo": -1.28,
+   "hi": 3.02,
+   "p_le_0": 0.1924
+  },
+  "delex_minus_original": {
+   "point": 0.29,
+   "lo": -2.54,
+   "hi": 3.38,
+   "p_le_0": 0.4344
+  }
+ },
+ "xlmr": {
+  "original": {
+   "point": -2.69,
+   "lo": -4.33,
+   "hi": -1.0,
+   "p_le_0": 0.9996
+  },
+  "delex": {
+   "point": -0.15,
+   "lo": -1.91,
+   "hi": 1.49,
+   "p_le_0": 0.577
+  },
+  "delex_minus_original": {
+   "point": 2.54,
+   "lo": 0.38,
+   "hi": 4.55,
+   "p_le_0": 0.0094
+  }
+ },
+ "muril": {
+  "original": {
+   "point": -1.75,
+   "lo": -3.85,
+   "hi": 0.4,
+   "p_le_0": 0.9452
+  },
+  "delex": {
+   "point": -1.24,
+   "lo": -2.89,
+   "hi": 0.68,
+   "p_le_0": 0.8926
+  },
+  "delex_minus_original": {
+   "point": 0.51,
+   "lo": -1.99,
+   "hi": 3.06,
+   "p_le_0": 0.3276
+  }
+ }
+}
